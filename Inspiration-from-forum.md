@@ -550,3 +550,24 @@ Some owners may want to see the character dressed real nice (Think consort), ins
 (3) Even still others are just real sadists and want to abuse you so they would use the devious devices for the character for clothes.
 
 All sorts of room to grow here, just throwing some grist for the mill.
+
+
+
+---------------------
+ 
+
+Read up on Scenes and radiant stories
+http://www.creationkit.com/Scenes_Tab
+Find tutorials
+
+- Ideas for no death alternative
+
+http://www.nexusmods.com/skyrim/mods/45894/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D45894&pUp=1
+
+
+- Piercings for Sanguine chosen 
+
+http://www.nexusmods.com/skyrim/mods/31188/?tab=1&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmoddescription%2F%3Fid%3D31188%26preview%3D&pUp=1
+
+http://www.nexusmods.com/skyrim/mods/33040/?tab=2&navtag=http%3A%2F%2Fwww.nexusmods.com%2Fskyrim%2Fajax%2Fmodfiles%2F%3Fid%3D33040&pUp=1 
+
