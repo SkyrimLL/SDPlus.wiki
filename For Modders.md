@@ -48,212 +48,212 @@
 
 ### StorageUtil variables
 
-function InitSlaveryState( Actor kSlave )
-; Called during SD initialization - Sanguine is watching
-_SDGVP_enslaved.SetValue( 0 )
-StorageUtil.SetIntValue(kSlave, "_SD_iAPIInit", 1)
+	function InitSlaveryState( Actor kSlave )
+	; Called during SD initialization - Sanguine is watching
+	_SDGVP_enslaved.SetValue( 0 )
+	StorageUtil.SetIntValue(kSlave, "_SD_iAPIInit", 1)
 
-; API variables
-StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 0)
-StorageUtil.SetFloatValue(kSlave, "_SD_fEnslavedGameTime", 0.0)
-StorageUtil.SetFloatValue(kSlave, "_SD_fLastEnslavedGameTime", 0.0)
-StorageUtil.SetFloatValue(kSlave, "_SD_fLastReleasedGameTime", 0.0)
-StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentGameTime", 0.0)
-StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentDuration", 0.0)
-StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryLevel", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryExposure", 1)
+	; API variables
+	StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 0)
+	StorageUtil.SetFloatValue(kSlave, "_SD_fEnslavedGameTime", 0.0)
+	StorageUtil.SetFloatValue(kSlave, "_SD_fLastEnslavedGameTime", 0.0)
+	StorageUtil.SetFloatValue(kSlave, "_SD_fLastReleasedGameTime", 0.0)
+	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentGameTime", 0.0)
+	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentDuration", 0.0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryLevel", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryExposure", 1)
 
-; Gameplay preferences
-StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerMovementWhipping", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerMovementPunishment", 1)
-StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerAutoKneeling", 1)
-StorageUtil.SetIntValue(kSlave, "_SD_iDisableDreamworldOnSleep", 0)
+	; Gameplay preferences
+	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerMovementWhipping", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerMovementPunishment", 1)
+	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerAutoKneeling", 1)
+	StorageUtil.SetIntValue(kSlave, "_SD_iDisableDreamworldOnSleep", 0)
 
-EndFunction
-
-
-function StartSlavery( Actor kMaster, Actor kSlave)
-_SDGVP_enslaved.SetValue( 1 )
-
-; API variables
-StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 1)
-StorageUtil.SetFormValue(kSlave, "_SD_CurrentOwner", kMaster)
-
-StorageUtil.SetFormValue(kSlave, "_SD_LeashCenter", kMaster)
-StorageUtil.SetIntValue(kSlave, "_SD_iLeashLength", 200)
-
-StorageUtil.SetFloatValue(kSlave, "_SD_fLastEnslavedGameTime", StorageUtil.GetFloatValue(kSlave, "_SD_fEnslavedGameTime"))
-StorageUtil.SetFloatValue(kSlave, "_SD_fEnslavedGameTime", _SDGVP_gametime.GetValue())
-StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentGameTime", 0.0)
-StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentDuration", 0.0)
-
-StorageUtil.SetIntValue(kSlave, "_SD_iSexCountToday", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iPunishmentCountToday", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iSubmissiveCountToday", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iAngerCountToday", 0)
-
-StorageUtil.SetIntValue(kSlave, "_SD_iSexCountTotal", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iPunishmentCountTotal", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iSubmissiveCountTotal", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iAngerCountTotal", 0)
-
-; Relationship type with NPC ( -4 to 4 is normal Skyrim relationship rank)
-
-; 7: Slave (submissive)
-; 6: Slave (neutral)
-; 5: Slave (hostile)
-; 4: Lover
-; 3: Ally
-; 2: Confidant
-; 1: Friend
-; 0: Acquaintance
-; -1: Rival
-; -2: Foe
-; -3: Enemy
-; -4: Archnemesis
-; -5: Master (hostile)
-; -6: Master (neutral)
-; -7: Master (submissive)
-
-StorageUtil.SetIntValue(kMaster, "_SD_iOriginalRelationshipRank", kMaster.GetRelationshipRank(kSlave))
-
-If (!StorageUtil.HasIntValue(kMaster, "_SD_iRelationshipType"))
-StorageUtil.SetIntValue(kMaster, "_SD_iRelationshipType", kMaster.GetRelationshipRank(kSlave))
-EndIf
-If (!StorageUtil.HasIntValue(kMaster, "_SD_iForcedSlavery"))
-StorageUtil.SetIntValue(kMaster, "_SD_iForcedSlavery", 1)
-EndIf
-
-If (!StorageUtil.HasIntValue(kSlave, "_SD_iSlaveryLevel"))
-StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryLevel", 0)
-EndIf
+	EndFunction
 
 
-; - Master personality profile
-; 0 - Simple profile. No additional constraints
-; Endgame: Sell slave to slave trader.
-; 1 - Comfortable - Must complete or exceed food goal
-; Endgame: Sell slave to inn-keeper.
-; 2 - Horny - Must complete or exceed sex goal
-; Endgame: Sell slave to soldier barracks.
-; 3 - Sadistic - Must complete or exceed punishment goals
-; Endgame: Kill slave or left for dead.
-; 4 - Gambler - Must complete or exceed gold goals.
-; Endgame: Sell slave to dog fighting ring.
-; 5 - Caring - Seeks full compliance for one goal at least
-; Endgame: Banish slave (get out of my sight).
-; 6 - Perfectionist - Seeks full compliance for all goals
-; Endgame: Hunt, Kill slave or left for dead.
+	function StartSlavery( Actor kMaster, Actor kSlave)
+	_SDGVP_enslaved.SetValue( 1 )
 
-If (!StorageUtil.HasIntValue(kMaster, "_SD_iPersonalityProfile"))
-int profileChance = Utility.RandomInt(0,100)
+	; API variables
+	StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 1)
+	StorageUtil.SetFormValue(kSlave, "_SD_CurrentOwner", kMaster)
 
-if (profileChance >= 95)
-StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 6 )
-elseif (profileChance >= 80)
-StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 5 )
-elseif (profileChance >= 70)
-StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 4 )
-elseif (profileChance >= 60)
-StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 3 )
-elseif (profileChance >= 50)
-StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 2 )
-elseif (profileChance >= 40)
-StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 1 )
-else
-StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 0 )
-endif
-EndIf
+	StorageUtil.SetFormValue(kSlave, "_SD_LeashCenter", kMaster)
+	StorageUtil.SetIntValue(kSlave, "_SD_iLeashLength", 200)
 
-; Master satisfaction - negative = angry / positive = happy
-StorageUtil.SetIntValue(kMaster, "_SD_iDisposition", Utility.RandomInt(-5,10) )
-StorageUtil.SetIntValue(kMaster, "_SD_iTrust", Utility.RandomInt(-10,5) )
+	StorageUtil.SetFloatValue(kSlave, "_SD_fLastEnslavedGameTime", StorageUtil.GetFloatValue(kSlave, "_SD_fEnslavedGameTime"))
+	StorageUtil.SetFloatValue(kSlave, "_SD_fEnslavedGameTime", _SDGVP_gametime.GetValue())
+	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentGameTime", 0.0)
+	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentDuration", 0.0)
 
-StorageUtil.HasIntValue(kMaster, "_SD_iNeedRange")
-StorageUtil.HasIntValue(kMaster, "_SD_iTrustRange")
-StorageUtil.SetIntValue(kMaster, "_SD_iGoalFood", Utility.RandomInt(2,6))
-StorageUtil.SetIntValue(kMaster, "_SD_iGoalSex", Utility.RandomInt(1,10))
-StorageUtil.SetIntValue(kMaster, "_SD_iGoalPunishment", Utility.RandomInt(1,10))
-StorageUtil.SetIntValue(kMaster, "_SD_iGoalGold", Utility.RandomInt(10,50))
-; Special needs based on faction
-; Special items (firewood, ingredients)
-; Blood feedings (Vampire)
+	StorageUtil.SetIntValue(kSlave, "_SD_iSexCountToday", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iPunishmentCountToday", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iSubmissiveCountToday", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iAngerCountToday", 0)
 
-; Slave daily progress
-StorageUtil.SetIntValue(kSlave, "_SD_iGoalFood", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iGoalSex", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iGoalPunishment", 0)
-StorageUtil.SetIntValue(kSlave, "_SD_iGoalGold", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iSexCountTotal", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iPunishmentCountTotal", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iSubmissiveCountTotal", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iAngerCountTotal", 0)
 
-; Master trust - number of merit points necessary for master to trust slave
-If (!StorageUtil.HasIntValue(kMaster, "_SD_iTrustThreshold"))
-StorageUtil.SetIntValue(kMaster, "_SD_iTrustThreshold", 20 )
-else
-StorageUtil.SetIntValue(kMaster, "_SD_iTrustThreshold", StorageUtil.GetIntValue(kMaster, "_SD_iTrustThreshold") + 10)
-EndIf
+	; Relationship type with NPC ( -4 to 4 is normal Skyrim relationship rank)
 
-; Slave privileges
-StorageUtil.SetIntValue(kSlave, "_SD_iTrustPoints", 0) ; Trust earned by slave
+	; 7: Slave (submissive)
+	; 6: Slave (neutral)
+	; 5: Slave (hostile)
+	; 4: Lover
+	; 3: Ally
+	; 2: Confidant
+	; 1: Friend
+	; 0: Acquaintance
+	; -1: Rival
+	; -2: Foe
+	; -3: Enemy
+	; -4: Archnemesis
+	; -5: Master (hostile)
+	; -6: Master (neutral)
+	; -7: Master (submissive)
 
-; Slave constraints
-; Leash
-; Stand
-; Move
-; Action 
-; Fight
-; Inventory
-; Sprint
-; Ride Horse
-; Fast Travel
-; Wait
-; Spell Equip
-; Shout Equip
-; Clothing Equip
-; Armor Equip
-; Weapon Equip
-; Money
+	StorageUtil.SetIntValue(kMaster, "_SD_iOriginalRelationshipRank", kMaster.GetRelationshipRank(kSlave))
 
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableLeash", 1)
+	If (!StorageUtil.HasIntValue(kMaster, "_SD_iRelationshipType"))
+	StorageUtil.SetIntValue(kMaster, "_SD_iRelationshipType", kMaster.GetRelationshipRank(kSlave))
+	EndIf
+	If (!StorageUtil.HasIntValue(kMaster, "_SD_iForcedSlavery"))
+	StorageUtil.SetIntValue(kMaster, "_SD_iForcedSlavery", 1)
+	EndIf
 
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableStand", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableMovement", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableAction", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableFight", 0)
-
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableInventory", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableSprint", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableRideHorse", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableFastTravel", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableWait", 0)
-
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableSpellEquip", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableShoutEquip", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableClothingEquip", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableArmorEquip", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableWeaponEquip", 0)
-; StorageUtil.SetIntValue(kSlave, "_SD_iEnableMoney", 0)
-
-StorageUtil.SetIntValue(kSlave, "_SD_iTimeBuffer", 20) ; number of seconds allowed away from Master
-
-; Compatibility with other mods
-StorageUtil.StringListAdd(kMaster, "_DDR_DialogExclude", "SD+:Master")
-EndFunction
+	If (!StorageUtil.HasIntValue(kSlave, "_SD_iSlaveryLevel"))
+	StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryLevel", 0)
+	EndIf
 
 
-function StopSlavery( Actor kMaster, Actor kSlave)
+	; - Master personality profile
+	; 0 - Simple profile. No additional constraints
+	; Endgame: Sell slave to slave trader.
+	; 1 - Comfortable - Must complete or exceed food goal
+	; Endgame: Sell slave to inn-keeper.
+	; 2 - Horny - Must complete or exceed sex goal
+	; Endgame: Sell slave to soldier barracks.
+	; 3 - Sadistic - Must complete or exceed punishment goals
+	; Endgame: Kill slave or left for dead.
+	; 4 - Gambler - Must complete or exceed gold goals.
+	; Endgame: Sell slave to dog fighting ring.
+	; 5 - Caring - Seeks full compliance for one goal at least
+	; Endgame: Banish slave (get out of my sight).
+	; 6 - Perfectionist - Seeks full compliance for all goals
+	; Endgame: Hunt, Kill slave or left for dead.
 
-; API variables
-StorageUtil.SetFormValue(kSlave, "_SD_LastOwner", kMaster)
+	If (!StorageUtil.HasIntValue(kMaster, "_SD_iPersonalityProfile"))
+	int profileChance = Utility.RandomInt(0,100)
 
-StorageUtil.SetFloatValue(kSlave, "_SD_fLastReleasedGameTime", _SDGVP_gametime.GetValue())
-StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentGameTime", 0.0)
-StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentDuration", 0.0)
+	if (profileChance >= 95)
+	StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 6 )
+	elseif (profileChance >= 80)
+	StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 5 )
+	elseif (profileChance >= 70)
+	StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 4 )
+	elseif (profileChance >= 60)
+	StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 3 )
+	elseif (profileChance >= 50)
+	StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 2 )
+	elseif (profileChance >= 40)
+	StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 1 )
+	else
+	StorageUtil.SetIntValue(kMaster, "_SD_iPersonalityProfile", 0 )
+	endif
+	EndIf
 
-; Restore original relationship rank with slave
-kMaster.SetRelationshipRank(kSlave, StorageUtil.GetIntValue(kMaster, "_SD_iOriginalRelationshipRank") )
+	; Master satisfaction - negative = angry / positive = happy
+	StorageUtil.SetIntValue(kMaster, "_SD_iDisposition", Utility.RandomInt(-5,10) )
+	StorageUtil.SetIntValue(kMaster, "_SD_iTrust", Utility.RandomInt(-10,5) )
 
-StorageUtil.SetFormValue(kSlave, "_SD_LeashCenter", kMaster)
-StorageUtil.SetIntValue(kSlave, "_SD_iLeashLength", 0)
+	StorageUtil.HasIntValue(kMaster, "_SD_iNeedRange")
+	StorageUtil.HasIntValue(kMaster, "_SD_iTrustRange")
+	StorageUtil.SetIntValue(kMaster, "_SD_iGoalFood", Utility.RandomInt(2,6))
+	StorageUtil.SetIntValue(kMaster, "_SD_iGoalSex", Utility.RandomInt(1,10))
+	StorageUtil.SetIntValue(kMaster, "_SD_iGoalPunishment", Utility.RandomInt(1,10))
+	StorageUtil.SetIntValue(kMaster, "_SD_iGoalGold", Utility.RandomInt(10,50))
+	; Special needs based on faction
+	; Special items (firewood, ingredients)
+	; Blood feedings (Vampire)
 
-StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 0)
-_SDGVP_enslaved.SetValue( 0 )
+	; Slave daily progress
+	StorageUtil.SetIntValue(kSlave, "_SD_iGoalFood", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iGoalSex", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iGoalPunishment", 0)
+	StorageUtil.SetIntValue(kSlave, "_SD_iGoalGold", 0)
+
+	; Master trust - number of merit points necessary for master to trust slave
+	If (!StorageUtil.HasIntValue(kMaster, "_SD_iTrustThreshold"))
+	StorageUtil.SetIntValue(kMaster, "_SD_iTrustThreshold", 20 )
+	else
+	StorageUtil.SetIntValue(kMaster, "_SD_iTrustThreshold", StorageUtil.GetIntValue(kMaster, "_SD_iTrustThreshold") + 10)
+	EndIf
+
+	; Slave privileges
+	StorageUtil.SetIntValue(kSlave, "_SD_iTrustPoints", 0) ; Trust earned by slave
+
+	; Slave constraints
+	; Leash
+	; Stand
+	; Move
+	; Action 
+	; Fight
+	; Inventory
+	; Sprint
+	; Ride Horse
+	; Fast Travel
+	; Wait
+	; Spell Equip
+	; Shout Equip
+	; Clothing Equip
+	; Armor Equip
+	; Weapon Equip
+	; Money
+
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableLeash", 1)
+
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableStand", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableMovement", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableAction", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableFight", 0)
+
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableInventory", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableSprint", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableRideHorse", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableFastTravel", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableWait", 0)
+
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableSpellEquip", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableShoutEquip", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableClothingEquip", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableArmorEquip", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableWeaponEquip", 0)
+	; StorageUtil.SetIntValue(kSlave, "_SD_iEnableMoney", 0)
+
+	StorageUtil.SetIntValue(kSlave, "_SD_iTimeBuffer", 20) ; number of seconds allowed away from Master
+
+	; Compatibility with other mods
+	StorageUtil.StringListAdd(kMaster, "_DDR_DialogExclude", "SD+:Master")
+	EndFunction
+
+
+	function StopSlavery( Actor kMaster, Actor kSlave)
+
+	; API variables
+	StorageUtil.SetFormValue(kSlave, "_SD_LastOwner", kMaster)
+
+	StorageUtil.SetFloatValue(kSlave, "_SD_fLastReleasedGameTime", _SDGVP_gametime.GetValue())
+	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentGameTime", 0.0)
+	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentDuration", 0.0)
+
+	; Restore original relationship rank with slave
+	kMaster.SetRelationshipRank(kSlave, StorageUtil.GetIntValue(kMaster, "_SD_iOriginalRelationshipRank") )
+
+	StorageUtil.SetFormValue(kSlave, "_SD_LeashCenter", kMaster)
+	StorageUtil.SetIntValue(kSlave, "_SD_iLeashLength", 0)
+
+	StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 0)
+	_SDGVP_enslaved.SetValue( 0 )
