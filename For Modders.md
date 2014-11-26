@@ -103,7 +103,7 @@ Most parameters of the new enslavement process are controlled by StorageUtil var
 Some variables are meant for the player/slave. Some variables are meant for the NPC owner.
 You can use these variables to make owners 'remember' the player/slave if they happen to meet again after an enslavement.
 
-** Global variables initialized once by SD+ **
+**Global variables initialized once by SD+**
  
 	StorageUtil.SetIntValue(kSlave, "_SD_iAPIInit", 1)
 
@@ -113,7 +113,7 @@ You can use these variables to make owners 'remember' the player/slave if they h
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerAutoKneeling", 1)
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisableDreamworldOnSleep", 0)
 
-** Variables set when enslavement starts ** 
+**Variables set when enslavement starts** 
 
 	_SDGVP_enslaved.SetValue( 1 )
 
@@ -280,7 +280,7 @@ You can use these variables to make owners 'remember' the player/slave if they h
 	; Compatibility with other mods
 	StorageUtil.StringListAdd(kMaster, "_DDR_DialogExclude", "SD+:Master")
 
-** Variables set when enslavement stops **
+**Variables set when enslavement stops**
 
 	; API variables
 	StorageUtil.SetFormValue(kSlave, "_SD_LastOwner", kMaster)
