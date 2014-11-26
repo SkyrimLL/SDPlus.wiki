@@ -69,37 +69,43 @@ Teleport to Dreamworld
 
 ### ModEvent - Out
 
-     SendModEvent("SDDreamworldStart") ;  
-     SendModEvent("SDDreamworldIStop") ; 
+These are signals SD+ sends out at certain stages of enslavement.
+Other mods can register for these events and add their own customizations to the enslavement process.
 
-     SendModEvent("SDEnslavedStart") ; 
-     SendModEvent("SDEnslavedStop") ;  
-     SendModEvent("SDEscapeStart") ; 
-     SendModEvent("SDEscapeStop") ; 
+Entering and leaving Dreamworld
 
-     SendModEvent("SDThugTransitStart") ; 
-     SendModEvent("SDThugTransitStop") ;  
+     SendModEvent("SDDreamworldStart") 
+     SendModEvent("SDDreamworldIStop")  
 
-     SendModEvent("SDSprigganStart") ; 
-     SendModEvent("SDSprigganStop") ;  
+Entering and leaving enslavement
 
+     SendModEvent("SDEnslavedStart") 
+     SendModEvent("SDEnslavedStop")   
+
+Entering and leaving 'escaped' status
+
+     SendModEvent("SDEscapeStart")  
+     SendModEvent("SDEscapeStop")  
+
+Player is on the road to Mistwatch with Thugs
+
+     SendModEvent("SDThugTransitStart")  
+     SendModEvent("SDThugTransitStop")   
+
+Entering and leaving Spriggan infection
+
+     SendModEvent("SDSprigganStart") 
+     SendModEvent("SDSprigganStop")   
 
 ### StorageUtil variables
 
-	function InitSlaveryState( Actor kSlave )
-	; Called during SD initialization - Sanguine is watching
-	_SDGVP_enslaved.SetValue( 0 )
-	StorageUtil.SetIntValue(kSlave, "_SD_iAPIInit", 1)
+Most parameters of the new enslavement process are controlled by StorageUtil variables.
+Some variables are meant for the player/slave. Some variables are meant for the NPC owner.
+You can use these variables to make owners 'remember' the player/slave if they happen to meet again after an enslavement.
 
-	; API variables
-	StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 0)
-	StorageUtil.SetFloatValue(kSlave, "_SD_fEnslavedGameTime", 0.0)
-	StorageUtil.SetFloatValue(kSlave, "_SD_fLastEnslavedGameTime", 0.0)
-	StorageUtil.SetFloatValue(kSlave, "_SD_fLastReleasedGameTime", 0.0)
-	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentGameTime", 0.0)
-	StorageUtil.SetFloatValue(kSlave, "_SD_fPunishmentDuration", 0.0)
-	StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryLevel", 0)
-	StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryExposure", 1)
+**** Global variables initialized once by SD+
+ 
+	StorageUtil.SetIntValue(kSlave, "_SD_iAPIInit", 1)
 
 	; Gameplay preferences
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerMovementWhipping", 0)
@@ -107,10 +113,8 @@ Teleport to Dreamworld
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerAutoKneeling", 1)
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisableDreamworldOnSleep", 0)
 
-	EndFunction
+**** Variables set when enslavement starts
 
-
-	function StartSlavery( Actor kMaster, Actor kSlave)
 	_SDGVP_enslaved.SetValue( 1 )
 
 	; API variables
@@ -275,10 +279,8 @@ Teleport to Dreamworld
 
 	; Compatibility with other mods
 	StorageUtil.StringListAdd(kMaster, "_DDR_DialogExclude", "SD+:Master")
-	EndFunction
 
-
-	function StopSlavery( Actor kMaster, Actor kSlave)
+**** Variables set when enslavement stops
 
 	; API variables
 	StorageUtil.SetFormValue(kSlave, "_SD_LastOwner", kMaster)
