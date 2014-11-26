@@ -1,32 +1,70 @@
 [Draft]
 
+SD+ provides integration with other mods in two ways:
+
+* Using Mod Events
+* Using StorageUtil variables
+
 ### ModEvents - In
+
+These events are registered by SD+ and meant to be triggered by other mods.
+Some events rely on optional StorageUtil variables or extra parameters for customization.
+
+For example, if you want to trigger a sex scene from SD+ with an NPC after a dialogue.
+
+	StorageUtil.SetFormValue( Game.getPlayer() , "_SD_TempAggressor", akActor)
+	SendModEvent("PCSubSex")
+
+Start Enslavement
+
+     SendModEvent(“PCSubEnslave") ; storageUtil: _SD_TempAggressor
+     SendModEvent(“PCSubEnslave", “Consensual") ; storageUtil: _SD_TempAggressor, _SD_iSold
+
+Transfer ownership
+
+     SendModEvent("PCSubTransfer", "Consensual") ; storageUtil: _SD_TempAggressor, _SD_iSold
+
+Release from enslavement
+
+     SendModEvent("PCSubFree") ; 
+
+Allow slave to join the owner's faction
+
+     SendModEvent(“SDEmancipateSlave") 
+
+Add/remove a punishment item to the slave
+
+     SendModEvent(“SDPunishSlave") 
+     SendModEvent(“SDRewardSlave") 
+
+Start Sex scene
 
      SendModEvent("PCSubSex") ; Sex - storageUtil: _SD_TempAggressor
      SendModEvent("PCSubSex", "GangBang") ;   Sex - storageUtil: _SD_TempAggressor
      SendModEvent("PCSubSex", "SoloShow") ;   Sex - storageUtil: _SD_TempAggressor
 
+Start Whipping scene
+
      SendModEvent("PCSubWhip") ; Whipping - storageUtil: _SD_TempAggressor
      SendModEvent("PCSubPunish") ; Punishment - storageUtil: _SD_TempAggressor
+
+Start Entertainment scene
 
      SendModEvent("PCSubEntertain") ; Dance
      SendModEvent("PCSubEntertain", "GangBang") ; Gang bang
      SendModEvent("PCSubEntertain", "SoloShow") ; Show
 
-     SendModEvent(“PCSubEnslave") ; storageUtil: _SD_TempAggressor
-     SendModEvent(“PCSubEnslave", “Consensual") ; storageUtil: _SD_TempAggressor, _SD_iSold
-     SendModEvent("PCSubTransfer", "Consensual") ; storageUtil: _SD_TempAggressor, _SD_iSold
-     SendModEvent("PCSubFree") ; 
+Refresh and display enslavement status 
 
      SendModEvent("PCSubStatus") ; 
 
+Start Spriggan infection
+
      SendModEvent(“SDSprigganEnslave") ; storageUtil: _SD_TempAggressor
 
-     SendModEvent(“SDDreamworldPull") 
+Teleport to Dreamworld
 
-     SendModEvent(“SDEmancipateSlave") 
-     SendModEvent(“SDPunishSlave") 
-     SendModEvent(“SDRewardSlave") 
+     SendModEvent(“SDDreamworldPull") 
 
 
 ### ModEvent - Out
