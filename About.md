@@ -22,3 +22,8 @@ From the original SD page:
 * Dance Animations - Dance Modder Resource by Umpa
 
 Manual and FAQ for version 2.0 - GrayElephant
+
+### Useful links
+
+* [Download link](http://www.loverslab.com/files/file/503-sd-sanguine-debauchery-enhanced-2014-08-31/)
+* [Forum discussion thread](http://www.loverslab.com/topic/24042-sd-sanguine-debauchery-enhanced-2014-08-31/)
