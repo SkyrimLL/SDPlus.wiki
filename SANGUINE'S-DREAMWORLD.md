@@ -28,6 +28,8 @@ If you keep returning to the Dreamworld, it'll become clear that you're likely t
 
 There's a chain mounted on a post in the Dreamworld that acts as a safety valve in the event that Sanguine doesn't want to chat. This isn't intentional, but thing go screwy sometimes. If you can't get Sanguine to send you back to your wanderings, pull the chain.
 
+### Sanguine's slavery gear
+
 Sanguine is devious and not entirely predictable. The slave gear and enchantments he favors you with may remain in place when you return to Tamriel.
 
 Sanguine's collar makes you vastly more appealing as a potential slave. Wearing it, you may submit to people around you, claiming that you need a strong hand to guide you. You'll find these people all too likely to take you up on your offer.
