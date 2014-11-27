@@ -1,0 +1,68 @@
+### Meet Your New Master
+
+Your Owner has needs. They will eat, sleep and go about their business. Of course, they have more carnal needs as well.
+
+### Mind Your Attitude
+
+You have the option to be angry and rebellious or submissive and obedient. Your attitude carries consequences, both positive and negative.
+
+Use the "Please..." dialogue to apologize for your misbehavior and perhaps improve your owner's satisfaction with you. Pleasing your master earns you the opportunity to be released from your more restrictive bindings.
+SD+ uses a demerit system. Normally, you'll receive messages that refer to your master's mood and satisfaction with you. To check the actual numerical value of your demerits, open the console and type: "help demerits". Positive numbers indicate that your master is unhappy with your behavior. Negative numbers mean you're behaving well.
+
+### Inventory
+
+Some of your items will be taken away by your owner. If you want these items back, you'll have to find a way to take them back. The rest of your inventory will be spirited away by Sanguine and kept for you in the Dreamworld. Not much fun for a playful Daedra if the Dragonborn has a full inventory to use the minute their freedom has been regained.
+
+*Note that the Flowering Spriggan quest behaves differently, see the description in the Flowering Spriggan section for an explanation of inventory management in that quest.
+
+### Restraints
+
+Shackles slow you down. An enchanted collar blocks your magic and shouts. Bindings keep your so-recently-deadly hands in check.
+
+### Punishments
+
+If you misbehave, your master will add gags, a butt plug and eventually blinders to punish you. Behave again to have them removed.
+
+### Invisible Fence
+
+When you escape, your collar will wrap you in a force field that will slow you down further.
+Picking Up Items
+
+Any sharp object may be used to try and cut your bindings. Your owner might find this displeasing. Most items will be spat back out of your hands and onto the ground. You can pick other items like food, drink, clothing, and coins safely.
+
+### Ending Enslavement
+
+There are several ways to end an enslavement.
+
+**Joining your master.** 
+
+After a few days of submission and pleasing your master, you may be offered the option of swearing allegiance to your master's faction.
+This will add you to your master's faction, and cause that faction to treat you as friendly. Currently, these allegiances can only be undone via the console. A game mechanic is planned to allow to "un-join" any factions of your choice without the need for a console command.
+The console command "player.RemoveFromAllFactions" will clear your factions allegiances...but use it with caution. It will clear ALL factions, including the ones you want to belong to. If you don't belong to the Companions, the Legion, Thieves Guild, etc. (aka the regular quest related factions) you can use this command to ditch your master's faction.
+A seamless mechanic is being developed that will allow you to leave factions you've joined either at-will (by talking to the right person), or by causing slaver allegiance to expire after a certain amount of time. Stay tuned for updates.
+
+**Buy your freedom by providing your master with the right quantity of coin.**
+
+This option will be available to you if you master allows you the opportunity. (If you begin the Indentured Servant quest.) You'll have to earn this coin any way you can manage.
+
+**Escape.** 
+
+You can flee your master, or you can steal the key to your restraints. Your master will pursue you! It's not a simple issue of walking away. With Hardcore mode enabled, if you escape without stealing the key to your restraints, you'll need to find someone with access to tools in order to get the restraints removed. Punitive gear (Gags, blinders, & plugs) may be removed by anyone that is willing to help you. You can also add the option of killing your master by running SexLab Defeat alongside SD+. See "Using SL Defeat with SD+" below.
+
+**Death. **
+
+If you're absolutely unruly and refuse to behave according to your station, your master is likely to lose patience with you. Your master may leave you to rot in your bonds, or may end your life. In this case, after your first visit to the Dreamworld, Sanguine will draw you back to him and preserve you from such an unfortunate end.
+
+**Submit to a New Master**
+
+While your restraints are on you, you may ask people to take you as their slave. If their morality is low enough, they'll happily agree.
+
+**Scenes**
+Depending on your interactions with them, your master may have sex with you, whip you (if you're free to walk), or force you to suffer punishment (when you are bound in place).
+
+**Other Actions**
+At times, your master will also force feed you skooma or other mood-altering substances. He may also order you to change your appearance to better please him.
+
+*Note. The change in your appearance requires a splash of role-play on your part. This event will bring up the RaceMenu. Making the changes to your appearance involuntary would be cool, but is terribly problematic from a game mechanics perspective. So when the RaceMenu comes up, alter your hair, war paint, dirt, etc as you see fit. For an extra dose of random, close your eyes and move any given slider to a random spot.
+
+The short version here is that the appearance changes are up to you, and you master will be automatically pleased by the change.
