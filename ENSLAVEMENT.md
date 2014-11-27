@@ -49,7 +49,7 @@ This option will be available to you if you master allows you the opportunity. (
 
 You can flee your master, or you can steal the key to your restraints. Your master will pursue you! It's not a simple issue of walking away. With Hardcore mode enabled, if you escape without stealing the key to your restraints, you'll need to find someone with access to tools in order to get the restraints removed. Punitive gear (Gags, blinders, & plugs) may be removed by anyone that is willing to help you. You can also add the option of killing your master by running SexLab Defeat alongside SD+. See "Using SL Defeat with SD+" below.
 
-**Death. **
+**Death.**
 
 If you're absolutely unruly and refuse to behave according to your station, your master is likely to lose patience with you. Your master may leave you to rot in your bonds, or may end your life. In this case, after your first visit to the Dreamworld, Sanguine will draw you back to him and preserve you from such an unfortunate end.
 
