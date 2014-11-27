@@ -7,7 +7,7 @@ When you reach a customizable level of health, DAYMOYL sends you into Bleedout S
 IMG.PC in the Bleedout state
 
 There are a few Bleedout settings to pay special attention to, as they will greatly impact the difficulty of your game. These settings are found under the "Trigger" heading in DAYMOYL's "Player Settings" Menu.
-￼￼￼￼￼
+
 **Perc. Health Threshold**
 
 This variable controls when you enter bleedout state. At 0%, your health will have to be completely exhausted before you collapse and enter bleedout. At 10% you will collapse and enter bleedout when your health drops to 10% of full (15 points, if your maximum health is 150). Scale this to alter how quickly you go down in combat.
