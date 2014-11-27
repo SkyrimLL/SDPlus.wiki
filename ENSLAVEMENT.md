@@ -2,6 +2,25 @@
 
 Your Owner has needs. They will eat, sleep and go about their business. Of course, they have more carnal needs as well.
 
+The Master will have needs that have to be satisfied daily (gold, sex, food by default, and later, custom needs depending on certain factions, such as firewood, ore for Master at a mine or mill, blood for vampires, etc.).
+
+The master also has a mood - angry and happy - and a trust level.
+
+Think of it as a lockpicking-like system with certain needs that the player will have to guess about the master. Every day, the master will need x number of sex acts, y number of food items and z number of gold. The player's performance will be evaluated daily against these goals. The game is to guess which are the right numbers.
+ 
+* If the player falls short, the master will be angrier, impose more and more constraints and eventually, get rid of the player.
+* If the player exceeds expectations, the master will be happy, grant more and more privileges and eventually, never let the player go. 
+* If the player hits the target, the master will eventually offer certain choices such as joining their cause, do a certain task in exchange of freedom (radiant quest) or just leave.
+ 
+Since this is about Sanguine Debauchery, there will be a gradual exposure system that someone suggested. At low levels of exposure to slavery, the player's actions and options will be more angry against their master. As exposure grows, options will become more and more submissive, until they are left with being unable to say no and offering themselves.
+
+On top of this, SD is also tracking exposure to slavery with a slavery level. This will influence the dialogue options available to the player. At low exposure, rebellious options will be available. At high exposure, only submissive or even slutty options will be available. Exposure will be calculated based on the amount of sex and punishments earned during enslavement.
+ 
+It will be up to the player to spend some time away from slavery to let exposure cool down and become rebellious again at the next enslavement. 
+ 
+The idea being that the more enslaved you get without 'rest' periods in between, the more accepting you become of your fate.  
+ 
+
 **Master Personality Type**
 The values for the master personality profiles are as follows. For each profile, you will receive a bonus to the master's disposition if you complete the corresponding action.
  
