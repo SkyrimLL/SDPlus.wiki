@@ -2,6 +2,17 @@
 
 Your Owner has needs. They will eat, sleep and go about their business. Of course, they have more carnal needs as well.
 
+**Master Personality Type**
+The values for the master personality profiles are as follows. For each profile, you will receive a bonus to the master's disposition if you complete the corresponding action.
+ 
+0 - Simple profile. No additional constraints
+1 - Comfortable - Must complete or exceed food goal
+2 - Horny - Must complete or exceed sex goal
+3 - Sadistic - Must complete or exceed punishment goals
+4 - Gambler - Must complete or exceed gold goals.
+5 - Caring - Seeks full compliance for one goal at least
+6 - Perfectionist - Seeks full compliance for all goals
+
 ### Mind Your Attitude
 
 You have the option to be angry and rebellious or submissive and obedient. Your attitude carries consequences, both positive and negative.
@@ -47,8 +58,37 @@ If you misbehave, your master will add gags, a butt plug and eventually blinders
 
 ### Invisible Fence
 
-When you escape, your collar will wrap you in a force field that will slow you down further.
-Picking Up Items
+If your master has you in Leash mode, running away will strangle you. That mode is based on a distance, so running too far will teleport you back to your master with a beating waiting for you.
+ 
+If your master trusts you enough to give you free rein, running away will be based on a timer. Waiting too long will activate random shocks that will hurt you until you actually escape, or you return to your master.
+
+The way the timed escape works is this:
+ 
+- When you are given free rein, you still have a safe area around your master.
+- When you exceed that area, your collar will alert you that the timer is going with small vibrations and panting effects
+- As the timer gets close to the end, vibrations become tingles and pants become moans
+- After the time is done, the tingles turn into random harmful shocks
+ 
+At that point, the shocks will continue chipping away at your health randomly until your master dies (or is replaced by a new master) or you find someone to help you get away from your master (like a city guard).
+ 
+This should give a better sense of timing and consequence to escaping your master.
+ 
+The distance radius and timer duration will depend on the level of trust with your current master.
+ 
+That will allow me to turn on and off the follower behavior of your master.There will be times when your master will stay in palce and will send you for some errands. The collar will ensure that you will return or suffer the consequences.
+
+When you are enslaved, the master has you on a local leash anyway and will go about his/her own business without following you around. Soon, they will even check up on your once in a while and trigger some actions.
+ 
+As you earn privileges, the master will allow you to go further and will follow you to check up on you, or send you on your way on a timed errand. 
+ 
+A side effect of the teleporting leash is that going out the door is now impossible. If you are locked up with your master at early stages, you will HAVE to earn their trust and gain privileges in order to leave that room.
+ 
+Another side effect is that if your master has you on a short leash, wanders off and teleports back to where he started, you will be teleported to him. On the other hand, if you were on a timed run and he teleports, you will have to find them.
+
+**For Modders** - I also added an option for future behaviors to center the chain to an object instead of the master,.. or another NPC. That will allow things like having the master following you during the day and attach you to their bed at night :)... or loaning you to someone else for a while.
+ 
+
+### Picking Up Items
 
 Any sharp object may be used to try and cut your bindings. Your owner might find this displeasing. Most items will be spat back out of your hands and onto the ground. You can pick other items like food, drink, clothing, and coins safely.
 
