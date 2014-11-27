@@ -66,3 +66,17 @@ At times, your master will also force feed you skooma or other mood-altering sub
 *Note. The change in your appearance requires a splash of role-play on your part. This event will bring up the RaceMenu. Making the changes to your appearance involuntary would be cool, but is terribly problematic from a game mechanics perspective. So when the RaceMenu comes up, alter your hair, war paint, dirt, etc as you see fit. For an extra dose of random, close your eyes and move any given slider to a random spot.
 
 The short version here is that the appearance changes are up to you, and you master will be automatically pleased by the change.
+
+### MASTER AS FOLLOWER
+
+**Your Master Will Eventually Follow You**
+
+* Indoors, you are free to roam as long as you are in the same space as your Master.
+* Outdoors, your Master will trail along nearby, and will punish you if you stray too far out of their presence.
+
+**Master interactions**
+
+You will have a chance to escape if your Master engages combat with someone.
+Stealing your Master's key is harder because of your bindings. Wait until they sleep to improve your odds of stealing the key.
+
+The behavior of your master is being actively developed. Eventually, it will be possible to have your master attached to you as a full-fledged follower. You will be an Adventuring Slave. Your owner will have needs that you will be expected to attend to, and they will control your access to apparel, weapons, and the rest of your inventory.
