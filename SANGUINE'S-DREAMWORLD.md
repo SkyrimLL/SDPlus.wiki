@@ -16,6 +16,22 @@ A little reminder of whose realm you're in. The artifact will be visible only in
 
 Once you've been enslaved for the first time, and then subsequently escaped, go to sleep. You're pooped from all that servitude, right? You'll find yourself in a kind of dream, but not a dream of your own. After this first journey to the Dreamworld, you'll be drawn back in the last moment before death, or if you've been contrary enough as a slave that you've made it impossible for your owner to be pleased with you.
 
+You can go there on sleep:
+ 
+* if you have been enslaved, released and sleeping for the first time
+* a % chance of 1 / 20 of your % enslavement chance if you have been there once and sleeping anywhere 
+* a % chance of 1 / 4 of your % enslavement chance if you have been there once and you are sleeping at Haelga's bunkhouse
+* a 100% chance if you are sleeping in front of Sanguine's shrine
+  
+You may be sent there if an enslavement is going bad (more than 3 days as a slave with a pissed off master).
+ 
+You can also go there if you are defeated in combat. This is triggered by a Blackout event in DA (you can change the likelihood of the event or turn it off completely in DA's menu).
+ 
+Finally, you will go there on Death (DA's final death scenario) but only after you visited Dreamworld once. Before that, you just die and reload.
+ 
+**For Modders** - There is also a storageUtil flag for mods that need to disable 'dreamworld on sleep' altogether (_SD_iDisableDreamworldOnSleep) - except for the first time visit after enslavement - and a ModEvent to force a visit if needed.
+
+
 ### Leaving
 
 Speak to Sanguine. It's more entertaining to have you running about, getting into hopeless trouble than to keep you in the Dreamworld. His pets provide that kind of fun. He'll send you back to Skyrim as his whims dictate. -The first few times you visit the Dreamworld, you'll be sent back to the place where you entered it.
