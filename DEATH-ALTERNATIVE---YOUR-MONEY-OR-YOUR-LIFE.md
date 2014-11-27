@@ -13,12 +13,15 @@ There are a few Bleedout settings to pay special attention to, as they will grea
 This variable controls when you enter bleedout state. At 0%, your health will have to be completely exhausted before you collapse and enter bleedout. At 10% you will collapse and enter bleedout when your health drops to 10% of full (15 points, if your maximum health is 150). Scale this to alter how quickly you go down in combat.
 
 **Perc. Large Hit**
+
 This variable lets you retain an option to be instantly killed by an extremely powerful enemy. If you receive a hit that matches the damage set by this slider, you'll instantly die. For example, the default setting is 200%. If your max health is 100, and you receive a blow that deals 200 damage, regardless of where your actually health is at the moment you receive the blow, you'll die. The higher you set this value, the more unlikely it is that you'll be killed outright by a one-hit blow.
 
 **Critical Bleedout Delay**
+
 You'll probably want to leave this variable alone. Its default is 0.25 seconds. It's designed to allow a little time for the mod to determine if the damage you've just received comes from a hostile blow or from some other source.
 
 **Bleedout Damage Mult.**
+
 This is a major setting for determining your difficulty. When you enter bleedout, as mentioned above, a second health bar will appear above your main health bar. This bleedout bar contains as many hit points as your primary health. Using the bleedout damage multiplier, you can determine how difficult or easy it is for enemies to deplete this bleedout health. A value of 1.0x mean that each hit from an enemy will deal as much damage as it would deal to your normal health. 8 points=8 points.
 
 At values lower than 1.0x (ie 0.5x) your bleedout health will decrease more slowly than your normal health would. 8 points=4 points. Setting the multiplier to less than 1.0x will make it easier for you to survive the vulnerable state and stand back up to continue fighting.
@@ -26,6 +29,7 @@ At values lower than 1.0x (ie 0.5x) your bleedout health will decrease more slow
 At values higher than 1.0x (ie 3.0x) your bleedout health will decrease more quickly than your normal health would. 8 points=24 points. Setting the multiplier to greater than 1.0x will make it harder for you to survive the vulnerable state and stand back up to continue fighting.
 
 **Bleedout Duration**
+
 Combined with the Bleedout Damage Multiplier, this is another major setting for determining your difficulty. This value determines how long you'll be incapacitated by the bleeout state before you're allowed to resume combat. If the value is set to 15 seconds, you'll be incapacitated and vulnerable to damage from your enemies for 15 seconds. During this time, all damage you take is applied to your bleedout health bar. If your bleedout health bar is exhausted during these 15 seconds, you'll blackout, and one of the blackout scenarios you've enabled in the MCM menu will trigger.
 
 If your bleedout health bar isn't exhausted, you'll stand up and be able to resume combat or run away. If your health drops below the Percentage Health Threshold again (see above) you'll go down again and go back into bleedout, receiving damage that pushes you closer to blackout.
