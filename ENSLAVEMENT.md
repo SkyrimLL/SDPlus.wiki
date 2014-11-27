@@ -69,7 +69,18 @@ This option will be available to you if you master allows you the opportunity. (
 
 **Escape.** 
 
-You can flee your master, or you can steal the key to your restraints. Your master will pursue you! It's not a simple issue of walking away. With Hardcore mode enabled, if you escape without stealing the key to your restraints, you'll need to find someone with access to tools in order to get the restraints removed. Punitive gear (Gags, blinders, & plugs) may be removed by anyone that is willing to help you. You can also add the option of killing your master by running SexLab Defeat alongside SD+. See "Using SL Defeat with SD+" below.
+You can flee your master, or you can steal the key to your restraints. Your master will pursue you! It's not a simple issue of walking away. With Hardcore mode enabled, if you escape without stealing the key to your restraints, you'll need to find someone with access to tools in order to get the restraints removed. Punitive gear (Gags, blinders, & plugs) may be removed by anyone that is willing to help you. You can also add the option of killing your master by running SexLab Defeat alongside SD+. 
+
+To escape, you can:
+ 
+* get your master killed (attract a nearby creature if there is one)
+* steal the master's key
+* 'pray to the gods' using the surrender key (eventually, a random event from DA can get triggered, like a wandering NPC)
+ 
+If you can be nice to your master and get their mood and trust up, you should be able to:
+ 
+* wander off with a timed collar (instead of distance based) and not come back. You will have to find an NPC and ask them to help you get away from your master before the shocks sent by the expired collar kills you.
+* ask your master to be allowed to hold a weapon and hit one of their friends (or any nearby NPC). That should trigger a fight and maybe, kill the master.
 
 **Death.**
 
