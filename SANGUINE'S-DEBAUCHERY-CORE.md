@@ -51,6 +51,22 @@ Getting away is all fine and well, but what about those shackles? Check this opt
 
 If you're running the Frostfall mod, select this option. This prevents a glitch whereby you become invulnerable every time you're cold.
 
+**Slavery**
+ 
+* Min slavery level (from 1 to 6)
+* Max slavery level (from 1 to 6)
+* Slavery level cooldown multiplier (from 0.0 to 2.0)
+ 
+The first two should allow you to control the progression. For example,  you want to always see defiant options, set both min and max level to 1.
+If you want to disable the future 'total submissive slut' level, set max to 5.
+ 
+The cooldown multiplier allows you to control how your character reacts to slavery.
+ 
+A value < 1 means that your character craves freedom and will fight back exposure, even while being enslaved. That simulates the internal struggle of your character. If you want your character to be rock solid and never be corrupted, set the cooldown value to 0.
+ 
+A value > 1 means that your character craves slavery and will augment their exposure after each day. Set it to 2 to progress through levels faster.
+ 
+
 ### STATUS MENU
 ￼￼
 **Primary and Secondary Quest Status**
