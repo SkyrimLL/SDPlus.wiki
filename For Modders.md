@@ -103,6 +103,23 @@ Most parameters of the new enslavement process are controlled by StorageUtil var
 Some variables are meant for the player/slave. Some variables are meant for the NPC owner.
 You can use these variables to make owners 'remember' the player/slave if they happen to meet again after an enslavement.
 
+The principle of the API is simple - it uses messaging through variable in StorageUtil.
+
+Here are a few commands already available.
+
+Check if the player is enslaved:
+
+	StorageUtil.GetIntValue(Game.GetPlayer(), "_SD_iEnslaved")
+
+Check if the player is infected by a Spriggan host:
+
+	StorageUtil.GetIntValue(Game.GetPlayer(), "_SD_iSprigganInfected")
+
+Prevent an NPC/Follower from being stripped if enslaved (for special cases using Outfits, like the SexBot in SexLab Stories or Ali the Succubus in Alicia).
+
+	StorageUtil.SetIntValue( akActor, "_SD_iCanBeStripped", 0)
+
+
 **Global variables initialized once by SD+**
  
 	StorageUtil.SetIntValue(kSlave, "_SD_iAPIInit", 1)
