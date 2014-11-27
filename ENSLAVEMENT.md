@@ -9,11 +9,33 @@ You have the option to be angry and rebellious or submissive and obedient. Your 
 Use the "Please..." dialogue to apologize for your misbehavior and perhaps improve your owner's satisfaction with you. Pleasing your master earns you the opportunity to be released from your more restrictive bindings.
 SD+ uses a demerit system. Normally, you'll receive messages that refer to your master's mood and satisfaction with you. To check the actual numerical value of your demerits, open the console and type: "help demerits". Positive numbers indicate that your master is unhappy with your behavior. Negative numbers mean you're behaving well.
 
+### Slavery levels
+
+SD+ 3.0 introduces a progression through slavery levels.
+
+* Level 1 is mostly about sex and punishment.
+* Level 2 adds food goal and level 3 adds gold goal - you can make your master happy with gold and food at any level, but your master will not get unhappy if you miss your targets of food and gold below level 2 and 3.
+* Level 4 is about reluctant acceptance of your role as a slave.
+* Level 5 is about being a veteran slave and full acceptance of your role.
+* Level 6 will be the optional sex toy/pain slut mode and is not implemented yet :)
+
+Past level 4, all four goals will be expected of you.
+
+Level 5 and 6 will be similar to 4 in terms of options. Only the dialogues will change to reflect the evolving relationship between the slave and master.
+
 ### Inventory
 
 Some of your items will be taken away by your owner. If you want these items back, you'll have to find a way to take them back. The rest of your inventory will be spirited away by Sanguine and kept for you in the Dreamworld. Not much fun for a playful Daedra if the Dragonborn has a full inventory to use the minute their freedom has been regained.
 
 *Note that the Flowering Spriggan quest behaves differently, see the description in the Flowering Spriggan section for an explanation of inventory management in that quest.
+
+Quest objects should be respected even when you uncheck 'Limited removal'.
+ 
+Inventory works as follows:
+ 
+- when you get enslaved, your inventory goes to the locker in Sanguine's place
+- when your master is killed and you are standing nearby, your inventory is sent back to the corpse of your master. If someone killed your master and claimed you as a slave, the inventory is sent back to Sanguine.
+- if you graduate and join your master's faction, your inventory is sent to the master and a gif menu appears so you can pick what you want 'from your former life'.
 
 ### Restraints
 
