@@ -297,3 +297,50 @@ You can use these variables to make owners 'remember' the player/slave if they h
 
 	StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 0)
 	_SDGVP_enslaved.SetValue( 0 )
+
+### Customizing slavery gear
+
+I simplified the slavery outfits defined by SD+ to use two storageUtil lists:
+ 
+* one strings list for tags
+* one form list for keywords
+ 
+The lists should have the same number of items, with matching tags for each keywords.
+ 
+To define the preferences of slavery items for an NPC, all you have to do in your mod is:
+ 
+For the tags:
+
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "collar") ; 0 - Collar - Unused
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "cuffs,arms,metal,iron,zap") ; 1 - Arms cuffs
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "cuffs,legs,metal,iron,zap") ; 2 - Legs cuffs
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "gag,leather,zap") ; 3 - Gag
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "blindfold,leather,zap") ; 4 - Blindfold
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "belt,metal,iron") ; 5 - Belt
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "plug,anal") ; 6 - Plug Anal
+	StorageUtil.StringListAdd( kMaster, "_SD_lDevices", "plug,vaginal") ; 7 - Plug Vaginal
+ 
+and for keywords:
+
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousCollar) ; 0 - Collar - Unused
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousArmbinder) ; 1 - Arms cuffs
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousLegCuffs ) ; 2 - Legs cuffs
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousGag ) ; 3 - Gag
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousBlindfold ) ; 4 - Blindfold
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousBelt ) ; 5 - Belt
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousPlugAnal) ; 6 - Plug Anal
+	StorageUtil.FormListAdd( kMaster, "_SD_lDevicesKeyword", libs.zad_DeviousPlugVaginal) ; 7 - Plug Vaginal
+
+With two restrictions:
+
+* the first item in the list (collar) is ignored by SD+. It is there to set the index 0 in the list.
+* the first 8 items in the list are reserved (don't switch keywords between belt and gag for example, or some weird things could happen
+ 
+Outside of that, it means you can set your own preferences for items by changing tags (for example 'red,leather').
+ 
+It also means you can add new devices by adding keyword and tags to the two lists (piercings, boots, multiple types of plugs, etc...).
+ 
+SD will manage adding and removing punishments for the first 8 items. 
+The rest can be inflicted by your own mod.
+ 
+Hopefully, this will be useful for people like Inte to change SD's preferences or add handling of pony boots via an add-on and without having to edit SD's own scripts.
