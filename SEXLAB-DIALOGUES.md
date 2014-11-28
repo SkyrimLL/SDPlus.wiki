@@ -1,9 +1,7 @@
-SD+ now relies on a companion mod for richer dialogues with a master NPC.
-
 SL Dialogues is a new companion mod for SD+ and soon, Stories, Hormones, Mind Control, Alicia (or other mods if anyone is interested). 
  
-These mods all need to define an NPC as a dom, a sub, or a romantic interest in some kind.
-Instead of recreating the same dialogue trees again and again, I decided to create a mod for that and just define with a few parameters what kind of NPC we are dealing with.
+These mods all need to define NPCs as a dom, a sub, or a romantic interest in some kind.
+Instead of recreating the same dialogue trees again and again, this mod just defines a shared dialogue tree with a few parameters about the kind of NPC we are dealing with.
  
 The idea is to be able to set a personality type for an NPC, along with their mood, trust and a few other parameters that other mods can make use of, and use these values to unlock the corresponding interactions with that NPC.
 
