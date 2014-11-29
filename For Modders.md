@@ -75,7 +75,7 @@ Other mods can register for these events and add their own customizations to the
 Entering and leaving Dreamworld
 
      SendModEvent("SDDreamworldStart") 
-     SendModEvent("SDDreamworldIStop")  
+     SendModEvent("SDDreamworldStop")  
 
 Entering and leaving enslavement
 
