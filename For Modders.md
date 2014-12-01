@@ -187,6 +187,8 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 	StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryLevel", 0)
 	EndIf
 
+	StorageUtil.SetIntValue(kSlave, "_SD_iSanguineBlessings", _SDGVP_sanguine_blessings.GetValue() as Int )
+	; Tracking also _SD_iSub and _SD_iDom (through the player's answers to Resist or Submit menus
 
 	; - Master personality profile
 	; 0 - Simple profile. No additional constraints
