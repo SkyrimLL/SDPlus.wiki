@@ -119,6 +119,10 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 
 	StorageUtil.SetIntValue( akActor, "_SD_iCanBeStripped", 0)
 
+**Global variables exposed by SD+**
+
+	; 0 = any / 1 = same sex only / 2 = opposite sex only
+	iGenderRestrictions = StorageUtil.GetIntValue(kPlayer, "_SD_iGenderRestrictions")
 
 **Global variables initialized once by SD+**
  
