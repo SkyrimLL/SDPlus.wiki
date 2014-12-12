@@ -24,13 +24,13 @@ The idea being that the more enslaved you get without 'rest' periods in between,
 **Master Personality Type**
 The values for the master personality profiles are as follows. For each profile, you will receive a bonus to the master's disposition if you complete the corresponding action.
  
-0 - Simple profile. No additional constraints
-1 - Comfortable - Must complete or exceed food goal
-2 - Horny - Must complete or exceed sex goal
-3 - Sadistic - Must complete or exceed punishment goals
-4 - Gambler - Must complete or exceed gold goals.
-5 - Caring - Seeks full compliance for one goal at least
-6 - Perfectionist - Seeks full compliance for all goals
+* 0 - Simple profile. No additional constraints
+* 1 - Comfortable - Must complete or exceed food goal
+* 2 - Horny - Must complete or exceed sex goal
+* 3 - Sadistic - Must complete or exceed punishment goals
+* 4 - Gambler - Must complete or exceed gold goals.
+* 5 - Caring - Seeks full compliance for one goal at least
+* 6 - Perfectionist - Seeks full compliance for all goals
 
 ### Mind Your Attitude
 
@@ -63,9 +63,9 @@ Quest objects should be respected even when you uncheck 'Limited removal'.
  
 Inventory works as follows:
  
-- when you get enslaved, your inventory goes to the locker in Sanguine's place
-- when your master is killed and you are standing nearby, your inventory is sent back to the corpse of your master. If someone killed your master and claimed you as a slave, the inventory is sent back to Sanguine.
-- if you graduate and join your master's faction, your inventory is sent to the master and a gif menu appears so you can pick what you want 'from your former life'.
+* when you get enslaved, your inventory goes to the locker in Sanguine's place
+* when your master is killed and you are standing nearby, your inventory is sent back to the corpse of your master. If someone killed your master and claimed you as a slave, the inventory is sent back to Sanguine.
+* if you graduate and join your master's faction, your inventory is sent to the master and a gif menu appears so you can pick what you want 'from your former life'.
 
 ### Restraints
 
@@ -82,11 +82,11 @@ If your master has you in Leash mode, running away will strangle you. That mode 
 If your master trusts you enough to give you free rein, running away will be based on a timer. Waiting too long will activate random shocks that will hurt you until you actually escape, or you return to your master.
 
 The way the timed escape works is this:
- 
-- When you are given free rein, you still have a safe area around your master.
-- When you exceed that area, your collar will alert you that the timer is going with small vibrations and panting effects
-- As the timer gets close to the end, vibrations become tingles and pants become moans
-- After the time is done, the tingles turn into random harmful shocks
+
+* When you are given free rein, you still have a safe area around your master.
+* When you exceed that area, your collar will alert you that the timer is going with small vibrations and panting effects
+* As the timer gets close to the end, vibrations become tingles and pants become moans
+* After the time is done, the tingles turn into random harmful shocks
  
 At that point, the shocks will continue chipping away at your health randomly until your master dies (or is replaced by a new master) or you find someone to help you get away from your master (like a city guard).
  
@@ -109,7 +109,9 @@ Another side effect is that if your master has you on a short leash, wanders off
 
 ### Picking Up Items
 
-Any sharp object may be used to try and cut your bindings. Your owner might find this displeasing. Most items will be spat back out of your hands and onto the ground. You can pick other items like food, drink, clothing, and coins safely.
+You can pick items while you are a slave.
+
+Your master will let you know what is allowed and what is not.
 
 ### Ending Enslavement
 
@@ -132,9 +134,14 @@ You can flee your master, or you can steal the key to your restraints. Your mast
 
 To escape, you can:
  
-* get your master killed (attract a nearby creature if there is one)
-* steal the master's key
-* 'pray to the gods' using the surrender key (eventually, a random event from DA can get triggered, like a wandering NPC)
+You can get stuck with a bad situation or a boring master, but I hope I am providing enough options to have you figure a way out.
+  
+* Die... if you have visited Dreamworld once, getting yourself killed is a sure way out to Dreamworld.
+* Get your master killed 
+* Use the Surrender key and 'Pray to the gods'. You will have a small chance of a random event from DA such as a bandit or Companions showing up and an even smaller chance of Sanguine pulling you to him.
+* Steal the Master key of course
+* Find a nearby NPC and get them to help you or submit to them
+* Install mods like Dangerous nights and sleep for a chance of a random encounter
  
 If you can be nice to your master and get their mood and trust up, you should be able to:
  
