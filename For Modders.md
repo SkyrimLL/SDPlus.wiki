@@ -133,6 +133,7 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerMovementPunishment", 1)
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisablePlayerAutoKneeling", 1)
 	StorageUtil.SetIntValue(kSlave, "_SD_iDisableDreamworldOnSleep", 0)
+	StorageUtil.GetIntValue(kSlave, "_SD_iDisableFollowerAutoKneeling") ; turn follower auto kneeling on and off (0 or 1)
 
 **Variables set when enslavement starts** 
 
@@ -144,6 +145,8 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 
 	StorageUtil.SetFormValue(kSlave, "_SD_LeashCenter", kMaster)
 	StorageUtil.SetIntValue(kSlave, "_SD_iLeashLength", 200)
+	StorageUtil.SetStringValue(kSlave, "_SD_sDefaultStance", "Kneeling")
+	StorageUtil.SetStringValue(kSlave, "_SD_sDefaultStanceFollower", "Kneeling" )
 
 	StorageUtil.SetFloatValue(kSlave, "_SD_fLastEnslavedGameTime", StorageUtil.GetFloatValue(kSlave, "_SD_fEnslavedGameTime"))
 	StorageUtil.SetFloatValue(kSlave, "_SD_fEnslavedGameTime", _SDGVP_gametime.GetValue())
