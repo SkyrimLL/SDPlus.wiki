@@ -28,16 +28,30 @@ Also, some NPCs (not too terribly many) are excluded from the enslavement list. 
 
 Another possibility is that you've (accidentally or intentionally) reduced the probability of SD enslavement kicking in upon death. The two OnBlackout SD events are defaulted to be highly probably (around 80%). If you look in DAYMOYL's OnBlackoutEvents menu and find that the SD options have low probabilities, bump them up to increase the likelihood that they will take precedence over the other DAYMOYL events.
 
-### Q. The "K" key doesn't do anything. What's going on?
-For players of previous versions of SD+, the "K" (or surrender) key has been retooled for SD+ 2.0. It's function is still the same in spirit, but its mechanics have changed. Now, when you hit "K" in combat, a dialogue will pop up with 3 options.
+### Q. The "\" key doesn't do anything. What's going on?
+For players of previous versions of SD+, the "\" (or surrender) key has been retooled for SD+ 3.0. It's function is still the same in spirit, but its mechanics have changed. Now, when you hit "\" in combat, a dialogue will pop up with 3 options.
 
 Submit to your Aggressor - This option will either trigger the Blackout events that would trigger automatically or give you a quick health boost.
 Submit to Sanguine - This option will send you to the Dreamworld or give you a quick health boost.
 Resist - This option with reset the PCs status within the DAYMOYL framework. It may not always work.
 
-What's with the health boosts? The 3 options now provided by "K" are intended as a safety valve to keep the game moving along. Bleedout, Blackout, and enslavement, as well as the other DAYMOYL quests, should kick in (relatively) seamlessly. Occasionally, things go pear shaped, and you'll find yourself in a kind of limbo where nothing is happening or progressing. This is where "K" comes in. Using the different options available, you can try to kick-start the progress of the game.
+What's with the health boosts? The 3 options now provided by "\" are intended as a safety valve to keep the game moving along. Bleedout, Blackout, and enslavement, as well as the other DAYMOYL quests, should kick in (relatively) seamlessly. Occasionally, things go pear shaped, and you'll find yourself in a kind of limbo where nothing is happening or progressing. This is where "\" comes in. Using the different options available, you can try to kick-start the progress of the game.
 
 You may find that using the "Resist" option doesn't do anything. In that case, go into the DAYMOYL menu and reset your player state from there (found in the "Utility Settings" section).
+
+### Q: How do I customize the slave rags received when I am enslaved?
+
+The slave rags are the customizable slave rags that have been in SD from ealier versions.
+
+To get rid of them completely, you need to turn 'Limited Item removal' OFF. 
+
+If you want to customize them, you need to replace the files under:
+
+Data/meshes/_sd_/custom/slave_rags
+
+Create the folder path if it doesn't exist on your PC and make sure to preserve the same file names.
+
+For example, if you want to customize the shoes with your own boots, you will have to rename the mesh files for your boots into 'shoes_0.nif' and 'shoes_1.nif'.
 
 ### Q: I installed SexLab 1.5+ and no sex animations are playing, or certain specific animations aren't playing. What's wrong?
 First, make sure that your SKSE & ZaZ Animation Pack are the right versions. SKSE 1.7.0 is required by SexLab 1.5+, and v5.52 of ZaZ AP is the version that supports SexLab 1.5+. This is likely to be the problem if your animations aren't working as a whole.
