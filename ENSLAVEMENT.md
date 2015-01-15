@@ -32,6 +32,30 @@ The values for the master personality profiles are as follows. For each profile,
 * 5 - Caring - Seeks full compliance for one goal at least
 * 6 - Perfectionist - Seeks full compliance for all goals
 
+You master will have a behavior based on their faction and personality type:
+
+* If your master is indoors, stays put with idles, eat, sleep schedule
+* If master is outside, walks you to a slaver destination based on personality type
+
+Your master is added automatically to a bandit friendly faction by default to avoid fights upon arrival
+
+* Special cases
+** Imperial - march to Solitude Jail
+** Stormcloak - march to Windhelm jail
+** Thalmor - march to Thalmor embassy jail
+** Vampire - march Bloodlet Throne
+** Silver Hand - march to Gallow Rock
+** Forsworn - march to Hag Rock Redoubt
+** Falmer - march to Darwater Pass
+* Personality types
+** 0 - Simple profile. March to Faldar's Tooth.
+** 1 - Comfortable - March to Redoran's Retreat
+** 2 - Horny - March to Swindler's Den
+** 3 - Sadistic - March to Cragslane Cavern
+** 4 - Gambler - March to Broken Oar Grotto
+** 5 - Caring - March to Robber's Gorge
+** 6 - Perfectionist - March to Bilegulch Mine
+
 ### Mind Your Attitude
 
 You have the option to be angry and rebellious or submissive and obedient. Your attitude carries consequences, both positive and negative.
