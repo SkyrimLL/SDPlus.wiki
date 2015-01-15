@@ -40,9 +40,9 @@ You master will have a behavior based on their faction and personality type:
 Your master is added automatically to a bandit friendly faction by default to avoid fights upon arrival
 
 Special cases (these will take priority over personality type),
-* Imperial - march to Solitude Jail
-* Stormcloak - march to Windhelm jail
-* Thalmor - march to Thalmor embassy jail
+* Imperial - march to Solitude Barracks
+* Stormcloak - march to Windhelm Barracks
+* Thalmor - march to Thalmor embassy
 * Vampire - march Bloodlet Throne
 * Silver Hand - march to Gallow Rock
 * Forsworn - march to Hag Rock Redoubt
