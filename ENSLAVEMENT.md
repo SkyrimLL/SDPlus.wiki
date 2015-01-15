@@ -37,7 +37,8 @@ You master will have a behavior based on their faction and personality type:
 * If your master is indoors, stays put with idles, eat, sleep schedule
 * If master is outside, walks you to a slaver destination based on personality type
 
-Your master is added automatically to a bandit friendly faction by default to avoid fights upon arrival
+Your master is added automatically to a bandit friendly faction by default to avoid fights upon arrival.
+Each location includes a bed useable by the player.
 
 Special cases (these will take priority over personality type),
 * Imperial - march to Solitude Barracks
