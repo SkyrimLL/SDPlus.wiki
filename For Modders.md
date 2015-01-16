@@ -12,21 +12,20 @@ Some events rely on optional StorageUtil variables or extra parameters for custo
 
 For example, if you want to trigger a sex scene from SD+ with an NPC after a dialogue.
 
-	StorageUtil.SetFormValue( Game.getPlayer() , "_SD_TempAggressor", akActor)
-	SendModEvent("PCSubSex")
+	akActor.SendModEvent("PCSubSex")
 
 Start Enslavement
 
-     SendModEvent(“PCSubEnslave") ; storageUtil: _SD_TempAggressor
-     SendModEvent(“PCSubEnslave", “Consensual") ; storageUtil: _SD_TempAggressor, _SD_iSold
+     akActor.SendModEvent(“PCSubEnslave") 
+     akActor.SendModEvent(“PCSubEnslave", “Consensual") ; storageUtil:  _SD_iSold
 
 Transfer ownership
 
-     SendModEvent("PCSubTransfer", "Consensual") ; storageUtil: _SD_TempAggressor, _SD_iSold
+     akActor.SendModEvent("PCSubTransfer", "Consensual") ; storageUtil: _SD_iSold
 
 Release from enslavement
 
-     SendModEvent("PCSubFree") ; 
+     SendModEvent("PCSubFree")   
 
 Allow slave to join the owner's faction
 
@@ -39,20 +38,20 @@ Add/remove a punishment item to the slave
 
 Start Sex scene
 
-     SendModEvent("PCSubSex") ; Sex - storageUtil: _SD_TempAggressor
-     SendModEvent("PCSubSex", "GangBang") ;   Sex - storageUtil: _SD_TempAggressor
-     SendModEvent("PCSubSex", "SoloShow") ;   Sex - storageUtil: _SD_TempAggressor
+     akActor.SendModEvent("PCSubSex") 
+     akActor.SendModEvent("PCSubSex", "GangBang")
+     akActor.SendModEvent("PCSubSex", "SoloShow") 
 
 Start Whipping scene
 
-     SendModEvent("PCSubWhip") ; Whipping - storageUtil: _SD_TempAggressor
-     SendModEvent("PCSubPunish") ; Punishment - storageUtil: _SD_TempAggressor
+     akActor.SendModEvent("PCSubWhip") 
+     akActor.SendModEvent("PCSubPunish") 
 
 Start Entertainment scene
 
-     SendModEvent("PCSubEntertain") ; Dance
-     SendModEvent("PCSubEntertain", "GangBang") ; Gang bang
-     SendModEvent("PCSubEntertain", "SoloShow") ; Show
+     akActor.SendModEvent("PCSubEntertain") 
+     akActor.SendModEvent("PCSubEntertain", "GangBang") 
+     akActor.SendModEvent("PCSubEntertain", "SoloShow") 
 
 Refresh and display enslavement status 
 
@@ -60,7 +59,7 @@ Refresh and display enslavement status
 
 Start Spriggan infection
 
-     SendModEvent(“SDSprigganEnslave") ; storageUtil: _SD_TempAggressor
+     akActor.SendModEvent(“SDSprigganEnslave") 
 
 Teleport to Dreamworld
 
