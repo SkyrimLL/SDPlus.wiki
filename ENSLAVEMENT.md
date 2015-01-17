@@ -130,6 +130,15 @@ A side effect of the teleporting leash is that going out the door is now impossi
  
 Another side effect is that if your master has you on a short leash, wanders off and teleports back to where he started, you will be teleported to him. On the other hand, if you were on a timed run and he teleports, you will have to find them.
 
+Rules for choking collar teleport
+
+* If both master and slave are outside or inside, master always teleports to slave
+* If one is inside and one outside, master teleports to slave if slave has no punishment. Slave teleports to master if punishments are equipped (collar and cuffs are restraints, not punishments).
+* There is a small chance master will teleport to slave when wearning punishments (if master is not paying attention or asleep when slave attempts to use a door)
+* Master always adds a punishment after collar choked the slave
+
+In short, if you are not wearing a punishment, you have only one chance at deciding to go inside or outside 
+
 **For Modders** - I also added an option for future behaviors to center the chain to an object instead of the master,.. or another NPC. That will allow things like having the master following you during the day and attach you to their bed at night :)... or loaning you to someone else for a while.
  
 
