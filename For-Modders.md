@@ -61,6 +61,10 @@ Start Spriggan infection
 
      akActor.SendModEvent(“SDSprigganEnslave") 
 
+Start Spriggan punishment
+
+     akActor.SendModEvent(“SDSprigganPunish") 
+
 Teleport to Dreamworld
 
      SendModEvent(“SDDreamworldPull") 
