@@ -93,6 +93,20 @@ Inventory works as follows:
 * when your master is killed and you are standing nearby, your inventory is sent back to the corpse of your master. If someone killed your master and claimed you as a slave, the inventory is sent back to Sanguine.
 * if you graduate and join your master's faction, your inventory is sent to the master and a gif menu appears so you can pick what you want 'from your former life'.
 
+The storage locker in Sanguine's Dreamworld is where your stuff goes by default.
+ 
+If you are standing next to your master when he/she is killed, the content of that locker is sent to the corpse so you can loot it and retrieve your stuff.
+ 
+If you are away from your master when he/she gets killed, the content of the locker remains in Dreamworld.
+ 
+This is a safeguard against the possibility of a generic NPC master 'despawning' with all your stuff after you escape.
+ 
+Note that this can still happen but it is more rare.
+ 
+If you kill your owner and run away without checking their inventory, your stuff will be transfered to their corpse and may vanish with them if they despawn.
+ 
+So bottom line - always check the corpse of your master after you kill him/her.
+
 ### Restraints
 
 Shackles slow you down. An enchanted collar blocks your magic and shouts. Bindings keep your so-recently-deadly hands in check.
