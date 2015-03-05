@@ -4,6 +4,10 @@ Skyrim is home to those curious patron defenders of nature, the Spriggans. Their
 
 Being defeated in combat by a Spriggan may see you infested by a Spriggan host. This symbiotic armor will hold you in its grasp, providing you with some surprising benefits, but also hindering you with certain deficits. Spriggan biology is unknown, but the roots will force you and others around you to masturbate compulsively.
 
+Initially, only the hands and feet will be covered by roots (if you are not already wearing a locked Devious Device in these spots).
+
+As the roots grow stronger, they will spread to your body and eventually, cover your face.
+
 Eventually, as you wander Skyrim in this bio-skeleton, someone with a hunch about its origins will share a bit of information regarding where you might learn more about this thing intruding upon you.
 ￼￼￼￼
 ### Finding Your Fertile Husk
@@ -15,3 +19,35 @@ This quest is being developed. Eventually, you will be able to watch the host gr
 *Note that you may find elements of the Spriggan Host Armor in the inventory of Spriggans and Flowering Spriggans that you kill. These pieces of armor don't function like the host that will be forced on you when you're defeated by a Spriggan. Manually equipping a piece of found Spriggan Host Armor won't trigger the Flowering Spriggan quest. The quest will only be triggered when you lose to a Spriggan in combat. It's possible that encountering a Flowering Spriggan (a new enemy added by SD+) and being defeated by her will trigger the Flowering Spriggan quest, but it's also possible that she will enslave you.
 
 Unlike regular enslavement, where some of your inventory will be stolen by your new master and the rest will be snatched by Sanguine, in the case of being taken by a Spriggan, your whole inventory will be stripped and removed to a fertile husk. You'll need to learn more about the Spriggan life cycle (the College of Winterhold is a renowned center of knowledge) in order to divine the location of the fertile husk that both contains your inventory and helps the Spriggan complete its fertility cycle.
+
+Once you complete the cycle, the roots will crawl away from you, leaving behind residues on your hands and feet.
+
+After a few hours, there residual roots will vanish.
+
+### Kyne's Grove
+
+Once you find the Lore book in the Temple of Kynareth, read it carefully. If contains clues about the location of a sacred source of water blessed by Kyne.
+
+When you find the location of the spring, you will be allowed in under these conditions:
+
+- You are infected by roots
+- You have turned into a full spriggan shape
+- You are embracing your natural side and walk naked
+
+Once inside, you will find a tree surrounded by a Spriggan Matron and small spriggans.
+
+There is also an altar under a waterfall. Drinking from the altar will remove any residual root still attached you by accident long after the Spriggan quest is completed.
+
+(As a safety, you can ask Danica PureSpring in Whiterun to help you get rid of residual roots as well).
+
+### Kyne's gifts
+
+As a reward for helping Spriggans complete their life cycles, Kyne will grant you three powers:
+
+1- Call a spriggan for help (given at the first infection)
+2- Call of the wild (call nearby animals for help... given at the end of the first infection)
+3- Kyne's Child (turn into a full spriggan shape... given after the second infection).
+
+Turning into a spriggan will grant you extra health, stamina and cold resistance. 
+It also comes at a price - each transformation extends the duration of the spell by one day.
+If you want to terminate the spell and return to your normal shape early, you will have to go back to Kyne's Grove and drink from the altar.
