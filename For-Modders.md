@@ -197,6 +197,9 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 	StorageUtil.SetIntValue(kSlave, "_SD_iSlaveryLevel", 0)
 	EndIf
 
+        ; Slavery level is calculated from 'exposure'
+        StorageUtil.GetIntValue(kSlave, "_SD_iSlaveryExposure")
+
 	StorageUtil.SetIntValue(kSlave, "_SD_iSanguineBlessings", _SDGVP_sanguine_blessings.GetValue() as Int )
 	; Tracking also _SD_iSub and _SD_iDom (through the player's answers to Resist or Submit menus
 
