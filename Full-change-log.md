@@ -1,3 +1,47 @@
+v3.1.4 - 2015-03-05
+
+- Added: Clean up spriggan roots at Kyne's Grove altar
+:: Use it if some root armor items remain stuck after the end of the quest
+- Danica Purespring will also remove residual roots after the spriggan quest is over
+
+- Added: Surrender to animals/creatures.
+:: Sex scene if aggressor cannot enslave after surrender
+
+- Added: Rewrote the punishment scene to play a larger selection of punishments from Zaz Animation Pack
+:: This will make it possible later to customize scenes to play in an add-on
+
+- Added: Blacksmith can now remove Devious Bras and Boots.
+
+- Added: Better detection of non speaking owners like Falmers
+:: Disabled most punishment items for falmers (gags, belts, blindfold) ... I will add custom punishments later
+:: Updated messages and comments to remove words coming from owner in case of creatures as owners.
+
+- Fixed: Missing texture on pumpkin in Dreamworld
+- Fixed: Exclude house mannequins from whore queue
+- Fixed: Bugs in rules to get release from devices with blacksmiths (removed morality and hardcore check)
+- Fixed: Falmer collar could not get removed by a Blacksmith
+- Fixed: Removal of a Belt by Blacksmith would also remove parasites
+
+v3.1.3 - 2015-02-21
+
+- Added: Trust pool
+:: Trust points calculated when slavery status is updated can be cashed in to avoid punishment/whip
+:: Punishment items are still added but the whip is delayed as long as you have your master's trust > 0
+:: If trust comes under 0, it will be recalculated at the next slavery status update based on your goals
+:: This is useful to go through doors or teleport to dreamworld without getting whipped each time
+
+- Added: Kyne's Child
+:: After the first spriggan quest, the player receives the Spriggan Call of the Wild power
+:: After the second spriggan quest, the player receives the Kyne's Child power, with a transformation into a real spriggan
+:: Each transformation lasts longer and longer (one more day for each transformation)
+:: If you want to stop the transformation early, go back to Kyne's Grove and drink at the waterfall.
+
+- Added: Compatibility with WolfClub as one of the destinations if your master is tired of you
+
+- Fixed: Issues with bad location for the final stage of the spriggan quest
+:: Go to the new Kyne's Grove (north of... Kynesgrove) to finish the quest regardless of the final location
+- Fixed: Broken Falmer enslavement
+
 v3.1.2 - 2015-02-16
 
 - Added: Moved Falmer enslavement into its own DA scenario
