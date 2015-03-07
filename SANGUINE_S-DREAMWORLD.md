@@ -28,6 +28,10 @@ You may be sent there if an enslavement is going bad (more than 3 days as a slav
 You can also go there if you are defeated in combat. This is triggered by a Blackout event in DA (you can change the likelihood of the event or turn it off completely in DA's menu).
  
 Finally, you will go there on Death (DA's final death scenario) but only after you visited Dreamworld once. Before that, you just die and reload.
+
+You can delay the first visit in the MCM menu with two options:
+* Wait until after First Enslavement - Unchecking this option delays the first visit indefinitely (until you go there by sleeping at the shrine by your own choice).
+* Wait until after 'A Night to Remember'
  
 **For Modders** - There is also a storageUtil flag for mods that need to disable 'dreamworld on sleep' altogether (_SD_iDisableDreamworldOnSleep) - except for the first time visit after enslavement - and a ModEvent to force a visit if needed.
 
