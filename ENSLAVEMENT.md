@@ -58,13 +58,6 @@ Personality types
 * 5 - Caring - March to Robber's Gorge
 * 6 - Perfectionist - March to Bilegulch Mine
 
-### Mind Your Attitude
-
-You have the option to be angry and rebellious or submissive and obedient. Your attitude carries consequences, both positive and negative.
-
-Use the "Please..." dialogue to apologize for your misbehavior and perhaps improve your owner's satisfaction with you. Pleasing your master earns you the opportunity to be released from your more restrictive bindings.
-SD+ uses a demerit system. Normally, you'll receive messages that refer to your master's mood and satisfaction with you. To check the actual numerical value of your demerits, open the console and type: "help demerits". Positive numbers indicate that your master is unhappy with your behavior. Negative numbers mean you're behaving well.
-
 ### Slavery levels
 
 SD+ 3.0 introduces a progression through slavery levels.
@@ -78,6 +71,40 @@ SD+ 3.0 introduces a progression through slavery levels.
 Past level 4, all four goals will be expected of you.
 
 Level 5 and 6 will be similar to 4 in terms of options. Only the dialogues will change to reflect the evolving relationship between the slave and master.
+
+### Mind Your Attitude
+
+You have the option to be angry and rebellious or submissive and obedient. Your attitude carries consequences, both positive and negative.
+
+Short story:
+
+- Give your master plenty of sex and cause a few punishments
+- Bring your master some food and gold, but after slevery level 2
+- Ask 'why me..' a couple of times a day to accelerate the process but only if you gave your master some sex and caused some punsihments
+- Ask 'What do you want' several times a day. That will unlock some privileges when your master is happy with you.
+- Listen to your master's comments. They are hints about their personality and needs.
+
+Long story, progression through slavery is controlled by multiple factors:
+
+- Slavery level controls what you are allowed to do. At level 1, you are just a fresh slave and you are used only for sex, with no privileges. Each level unlocks more privileges when your master is happy and trusting (like standing or having your hands free). At level 6, you are a pure sex starved slave with full access to privileges. 
+
+- Slavery exposure counts how many times you have been abused or punished during slavery. After enough exposure, you progress to the next slavery level. There is a cooldown effect - for each day of freedom, your exposure is reduced a little bit. After enough days of freedom, your slavery level with start at level 1 at the next enslavement. You can also set your min and max slavery level in SD menu, regardless of your exposure.
+
+- Master needs: every day, your master needs a certain number of sex, punishments, food and valuables in order to be happy. Listen to his or her comments, they are linked to their needs. At the end of the day, your master will evaluate how well you did. If you fell short and did not meet a goal, his or her trust and disposition will be reduced. For each goal you met, his or her disposition and trust will be increased.  Note that at slavery level 1, only sex and punsihment count. At level 2, food goal is included if it is met, but will not hurt you if you missed it. At level 3, 'gold' goal will be counted as well.
+
+- Master personality profile. Your master comes with a randomly assigned personality, from caring to sadistic. Each profile adds a condition for a bonus of trust and disposition. For example: Some masters will give you a bonus if at least one goal is met. Some master will want to see all 4 goals met every day. Some masters will give you a bonus if they got to punish you. Here too, listen to their comments - masters will tell you something about their personality.
+
+- Master Disposition. This is how happy your master is with you. It goes from +10 (very happy) to -10 (very unhappy). The value is used to grant you access to certain privileges like being unleashed or standing. You can temporarily change your master's disposition by giving them gifts, being submissive (plea or 'may I..') or being fiesty (insults).
+
+- Master Trust. This is how confident your master is that you will not try to escape or kill them. Trust grants you access to more perks, like getting your hands free or holding a weapon for your master. Depending on how well you did at the end of the day, you will be granted trust points. These will be compared to your master's trust needs. If the difference is negative, your master does not trust you. If it is positive, the difference becomes a 'trust pool'... 
+
+- Trust pool is a number of points used to get away with certain actions, like going outside when your master has you on a leash. Each infraction reduces your trust pool for the day. When the trust pool becomes negative, infractions will be met with whipping and punishments. The trust pool is recalculated at the end of each day based on your actions.
+
+- Slave defiance. This is a value between +10 and -10, based on your answers to the Submit/Resist menus. It measures how compliant or defiant you are to NPCs actions against you. When you are very submissive, some insults are disabled and your end game options are only about joining your master's faction or walking free as a slave. If you are defiant, your end game options are only about being banished by your master.
+
+- Overall disposition. An average value of your master's disposition over time. This is used to measure how happy your master is with you overall. After a number of days (customizable in the menu), your master will allow you to join (if overall disposition is higher than a threshold set in the menu as well). If the overall disposition is lower than that threshold,   your master will sell you or dump you at the first occasion.
+
+- 'Why me..' topic. These values are recalculated at midnight every day by default. If you feel you are ready to be 'jedged' by your master, you can accelerte the process by asking 'why me'... that will force the values to be recalculated on demand. A word of warning - if you ask 'why me' too quickly (without accomplishing any goal), your master's trust and disposition will decrease.
 
 ### Inventory
 
