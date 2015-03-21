@@ -11,9 +11,19 @@ There is no proper installation process but it should look like this:
 - make sure the add-ons are loaded after SD
 - run FNIS for Users to register all animations
 - start Skyrim
-- in SD's menu, under Status, select INSTALL
-- in SD's menu, check the options you need (take a look at Coin for the Wicked or Coveted or the Hardcore option)
-- in SD's menu, when you are ready, select BEGIN or wait until you reach level14 and go through the 'Night to remember' quest
+
+SD starts enabled by default, so there is no need to INSTALL and BEGIN anymore.
+
+There are two options in the menu:
+
+- Start after A Night to Remember
+- Start after first enslavement
+
+Check which options are selected.
+
+See this page for details about getting to Dreamland:
+https://github.com/MinLL/SDPlus/wiki/SANGUINE_S-DREAMWORLD#getting-there 
+
 
 ### Q: Why do I keep getting killed, or sent into a permanent black out state when I'm defeated?
 
