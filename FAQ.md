@@ -19,7 +19,8 @@ There are two options in the menu:
 - Start after A Night to Remember
 - Start after first enslavement
 
-Check which options are selected.
+Select the option you want to trigger when to start Sanguine's part of the mod.
+Enslavement is controlled by Death Alternative options and is available by default.
 
 See this page for details about getting to Dreamland:
 https://github.com/MinLL/SDPlus/wiki/SANGUINE_S-DREAMWORLD#getting-there 
