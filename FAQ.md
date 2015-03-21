@@ -6,6 +6,7 @@ There is no proper installation process but it should look like this:
 - install an advanced skeleton like XPMS (for the spriggan armor)
 - install Devious Devices Integration and its requirements : SexLab Aroused, Devious Devices Assets and Zaz animation framework.
 - install Death Alternative
+- install SexLab Dialogues
 - install SD and make sure it is at the end of your load order
 - if you have Frostfall, Dawnguard or Dragonborn DLCs, install the optional add-ons and only activate the add-ons you need
 - make sure the add-ons are loaded after SD
