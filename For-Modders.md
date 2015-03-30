@@ -68,6 +68,7 @@ Start Spriggan punishment
 Teleport to Dreamworld
 
      SendModEvent(“SDDreamworldPull") 
+     SendModEvent(“SDDreamworldPull", 15)  ; or 100 - optional parameter is a quest ID for variations of events going into Dreamworld. Not used yet. Use default for now.
 
 
 ### ModEvent - Out
