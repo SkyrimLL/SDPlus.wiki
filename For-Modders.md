@@ -100,6 +100,10 @@ Entering and leaving Spriggan infection
      SendModEvent("SDSprigganStart") 
      SendModEvent("SDSprigganStop")   
 
+Changing look of player
+
+     SendModEvent("PCSubChangeLook")
+
 ### StorageUtil variables
 
 Most parameters of the new enslavement process are controlled by StorageUtil variables.
