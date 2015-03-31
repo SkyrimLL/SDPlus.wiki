@@ -18,7 +18,11 @@ This quest is being developed. Eventually, you will be able to watch the host gr
 
 *Note that you may find elements of the Spriggan Host Armor in the inventory of Spriggans and Flowering Spriggans that you kill. These pieces of armor don't function like the host that will be forced on you when you're defeated by a Spriggan. Manually equipping a piece of found Spriggan Host Armor won't trigger the Flowering Spriggan quest. The quest will only be triggered when you lose to a Spriggan in combat. It's possible that encountering a Flowering Spriggan (a new enemy added by SD+) and being defeated by her will trigger the Flowering Spriggan quest, but it's also possible that she will enslave you.
 
-Unlike regular enslavement, where some of your inventory will be stolen by your new master and the rest will be snatched by Sanguine, in the case of being taken by a Spriggan, your whole inventory will be stripped and removed to a fertile husk. You'll need to learn more about the Spriggan life cycle (the College of Winterhold is a renowned center of knowledge) in order to divine the location of the fertile husk that both contains your inventory and helps the Spriggan complete its fertility cycle.
+Unlike regular enslavement, where some of your inventory will be stolen by your new master and the rest will be snatched by Sanguine, in the case of being taken by a Spriggan, your whole inventory will be stripped and removed to a fertile husk. You'll need to learn more about the Spriggan life cycle in order to divine the location of the fertile husk that both contains your inventory and helps the Spriggan complete its fertility cycle.
+
+Finding the right person to talk to should come in two ways.
+Naturally by talking to people - some will have a 'hello' topic that will trigger the right quest stage in your journal.
+Or by asking certain NPCs to help you with these things... or 'do you know anything about these roots'. Priests and hunters will have some knowledge to guide you in the right direction.
 
 Once you complete the cycle, the roots will crawl away from you, leaving behind residues on your hands and feet.
 
