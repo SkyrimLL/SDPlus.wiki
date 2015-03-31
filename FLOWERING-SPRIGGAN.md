@@ -48,9 +48,9 @@ There is also an altar under a waterfall. Drinking from the altar will remove an
 
 As a reward for helping Spriggans complete their life cycles, Kyne will grant you three powers:
 
-1- Call a spriggan for help (given at the first infection)
-2- Call of the wild (call nearby animals for help... given at the end of the first infection)
-3- Kyne's Child (turn into a full spriggan shape... given after the second infection).
+1. Call a spriggan for help (given at the first infection)
+2. Call of the wild (call nearby animals for help... given at the end of the first infection)
+3. Kyne's Child (turn into a full spriggan shape... given after the second infection).
 
 Turning into a spriggan will grant you extra health, stamina and cold resistance. 
 It also comes at a price - each transformation extends the duration of the spell by one day.
