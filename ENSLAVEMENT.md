@@ -148,6 +148,19 @@ If your master has you in Leash mode, running away will strangle you. That mode 
  
 If your master trusts you enough to give you free rein, running away will be based on a timer. Waiting too long will activate random shocks that will hurt you until you actually escape, or you return to your master.
 
+In leash mode, your collar will choke you until you pass out and wake up next to your owner.
+Depending on your trust level and other conditions, your master will teleport back to you when you wake up, or you will be teleported next to your master.
+
+In roaming mode, your collar will shock you indefinitely until you:
+* slow down to a crawl
+* die
+* manage to find someone and ask them to disable the collar for you
+* go back to your master
+
+You can earn the right to roaming by making your master happy (disposition >0 and trust >0) and asking him what he wants from you until he decides to take you off the leash.
+
+Making your master unhappy will get you back on the leash.
+
 The way the timed escape works is this:
 
 * When you are given free rein, you still have a safe area around your master.
@@ -179,6 +192,7 @@ Rules for choking collar teleport
 * Master always adds a punishment after collar choked the slave
 
 In short, if you are not wearing a punishment, you have only one chance at deciding to go inside or outside 
+
 
 **For Modders** - I also added an option for future behaviors to center the chain to an object instead of the master,.. or another NPC. That will allow things like having the master following you during the day and attach you to their bed at night :)... or loaning you to someone else for a while.
  
