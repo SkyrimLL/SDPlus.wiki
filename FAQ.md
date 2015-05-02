@@ -215,29 +215,40 @@ If you still find yourself immortal (you find that you can't die, become enslave
 
 In general, with a complex mod of this type, it's a good habit to save often. Sometimes, the way to correct weird problems (like immortality) is to revert to an earlier save where the problem hadn't presented itself. If you have saves spaced out evenly and frequently, you run less of a risk of losing lots of progress if you happen to run into a deeply rooted problem.
 
+### Q: How do I beg other NPCs while I am enslaved?
+
+In general, you have to ask other NPCs 'Please..' and 'May I entertain you..' (you will have to click on '[More dialogues]' first if you want to talk to them).
+
+You will also have to be at slavery level 2 or above for these options to work.
+
+At level 1, you are just fresh meat and will not be able to beg.
+
 ### Q: You said something about Papyrus logs. How do I do that?
 
 Go to Libraries\Documents\My Documents\My Games\Skyrim and open Skyrim.ini with notepad or another text editor.
 
 Look for the follow section:
-[Papyrus]
-fPostLoadUpdateTimeMS=500.0 <---Don't worry about this line.
-bEnableLogging=0
-bEnableTrace=0
-bLoadDebugInformation=0
+
+`[Papyrus]`
+`fPostLoadUpdateTimeMS=500.0 <---Don't worry about this line.`
+`bEnableLogging=0`
+`bEnableTrace=0`
+`bLoadDebugInformation=0`
 
 Now edit the last three values to "1" so that the code looks like this:
-[Papyrus]
-fPostLoadUpdateTimeMS=500.0 <---Again, leave this line alone, it may be different in your .ini
-bEnableLogging=1
-bEnableTrace=1
-bLoadDebugInformation=1
+
+`[Papyrus]`
+`fPostLoadUpdateTimeMS=500.0 <---Again, leave this line alone, it may be different in your .ini`
+`bEnableLogging=1`
+`bEnableTrace=1`
+`bLoadDebugInformation=1`
 
 Save the changes and close the file. You've now enabled Papyrus logging. When you next run the game, a log will be generated. To view the log, go back to Libraries\Documents\My Documents\My Games\Skyrim. You should now see a folder labelled "Logs". Open this folder, then open "Scripts". You'll see a file labelled "Papyrus.0". This is your most recent log. As you generate more logs by playing, the most recent log will always be "Papyrus.0", older logs will be automatically renamed "Papyrus.1", "Papyrus.2" etc. in order of their age.
 
 IF YOU'RE USING MOD ORGANIZER:
--Within MO, click on the Tools icon (the one that looks like a puzzle).
--Click on "Ini Editor".
--Now find the Papyrus section of the file and edit the values as shown above.
--Save.
+* Within MO, click on the Tools icon (the one that looks like a puzzle).
+* Click on "Ini Editor".
+* Now find the Papyrus section of the file and edit the values as shown above.
+* Save.
+
 If you're using Mod Organizer, editing Skyrim.ini manually as shown above won't work. Running Skyrim from MO will overwrite the manually edited .ini with the version that MO has saved. So you need to change the Skyrim.ini settings within MO as just described.
