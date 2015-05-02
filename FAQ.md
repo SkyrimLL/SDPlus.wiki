@@ -229,19 +229,18 @@ Go to Libraries\Documents\My Documents\My Games\Skyrim and open Skyrim.ini with 
 
 Look for the follow section:
 
-`[Papyrus]`
-`fPostLoadUpdateTimeMS=500.0 <---Don't worry about this line.`
-`bEnableLogging=0`
-`bEnableTrace=0`
-`bLoadDebugInformation=0`
+`[Papyrus]
+fPostLoadUpdateTimeMS=500.0 <---Don't worry about this line.
+bEnableLogging=0
+bEnableTrace=0
+bLoadDebugInformation=0`
 
 Now edit the last three values to "1" so that the code looks like this:
 
-`[Papyrus]`
-`fPostLoadUpdateTimeMS=500.0 <---Again, leave this line alone, it may be different in your .ini`
-`bEnableLogging=1`
-`bEnableTrace=1`
-`bLoadDebugInformation=1`
+`[Papyrus]
+fPostLoadUpdateTimeMS=500.0 <---Again, leave this line alone, it may be different in your .ini
+bEnableLogging=1bEnableTrace=1
+bLoadDebugInformation=1`
 
 Save the changes and close the file. You've now enabled Papyrus logging. When you next run the game, a log will be generated. To view the log, go back to Libraries\Documents\My Documents\My Games\Skyrim. You should now see a folder labelled "Logs". Open this folder, then open "Scripts". You'll see a file labelled "Papyrus.0". This is your most recent log. As you generate more logs by playing, the most recent log will always be "Papyrus.0", older logs will be automatically renamed "Papyrus.1", "Papyrus.2" etc. in order of their age.
 
