@@ -65,6 +65,11 @@ Start Spriggan punishment
 
      akActor.SendModEvent(“SDSprigganPunish") 
 
+Infect player with parasite
+
+     SendModEvent(“SDParasiteVag") 
+     SendModEvent(“SDParasiteAn") 
+
 Teleport to Dreamworld
 
      SendModEvent(“SDDreamworldPull") 
