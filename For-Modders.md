@@ -249,6 +249,22 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 	endif
 	EndIf
 
+	If (_SDGVP_config_min_days_before_master_travel.GetValue()>0)
+		StorageUtil.SetIntValue(kMaster, "_SD_iDaysBeforeTravel", Utility.RandomInt(1,5)   )
+	endif
+
+	If (!StorageUtil.HasStringValue(kMaster, "_SD_sColorProfile"))
+		int colorChance =  Utility.RandomInt(0,100)
+
+		if (colorChance >= 60)
+			StorageUtil.SetStringValue(kMaster, "_SD_sColorProfile", ",black" ) 
+		elseif (colorChance >= 40)
+			StorageUtil.SetStringValue(kMaster, "_SD_sColorProfile", ",red" ) 
+		elseif (colorChance >= 20)
+			StorageUtil.SetStringValue(kMaster, "_SD_sColorProfile", ",white" ) 
+		endif
+	EndIf
+
 	; Master satisfaction - negative = angry / positive = happy
 	StorageUtil.SetIntValue(kMaster, "_SD_iDisposition", Utility.RandomInt(-5,10) )
 	StorageUtil.SetIntValue(kMaster, "_SD_iTrust", Utility.RandomInt(-10,5) )
