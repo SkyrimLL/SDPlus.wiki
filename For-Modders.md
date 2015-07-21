@@ -251,6 +251,7 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 
 	If (_SDGVP_config_min_days_before_master_travel.GetValue()>0)
 		StorageUtil.SetIntValue(kMaster, "_SD_iDaysBeforeTravel", Utility.RandomInt(1,5)   )
+		_SDGVP_isMasterTraveller.SetValue(0)
 	endif
 
 	If (!StorageUtil.HasStringValue(kMaster, "_SD_sColorProfile"))
