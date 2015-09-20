@@ -33,3 +33,4 @@ Manual and FAQ for version 2.0 - GrayElephant
 ### [SexLab Dialogues](http://www.loverslab.com/topic/39870-sexlab-dialogues/)
 * [Next version - 2.1](https://github.com/SkyrimLL/SDPlus/milestones/SLD%202.1)
 * [Backlog](https://github.com/SkyrimLL/SDPlus/issues?q=is%3Aopen+label%3ADialogues+no%3Amilestone)
+* [Download link](http://www.loverslab.com/files/file/1540-sexlab-dialogues-2015-06-13/)
