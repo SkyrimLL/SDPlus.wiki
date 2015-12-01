@@ -1,3 +1,368 @@
+v3.4 - 2015-12-01
+
+- Added: chance to add / remove punishments based on dialogue options (defiant/insult/plea) 
+- Added: Restored use of custom slave rags 
+- Added: Fixed discontinuity with Sisterhood of Dibella 
+- Added: Make sure zad_BlockGeneric keyword is applied 
+- Added: Prevent removal of Deviously Cursed Loot devices 
+- Added: API option to force dreamworld sequence 
+- Added: Improve master follow slave after lost of Line of Sight 
+- Added: Cast DA pacify effect during transfer of ownership 
+- Added: Disable 'let me go please' if enslaved to Sanguine 
+- Added: Support for sending slave to Simple Slavery Compatibility 
+
+- Fixed: Player cannot be re-enslaved by former master 
+- Fixed: 'Can you help me with these...' doesn't appear for Sanguine 
+
+
+
+v3.3 - 2015-10-10
+
+- Added: Test compatibility with Zaz Animation Pack 6.0
+- Added: Check for compatibility with SexLab 1.60+
+- Added: Remove abusive message about weapon unequipped when enslaved
+- Added: Block Coveted events from triggering if player or NPC are already animating
+- Added: Support for SlaveTat mod event
+- Added: reset of surrender flag to 'Resist' option of surrender menu
+- Added: Safeword as a mod event
+- Added: Improve detection of Pickpocket events
+- Added: better topics as replies to 'can you help me with these..' (thanks Content Consumer!)
+- Added: simple release scenario
+- Added: Clarify release notifications
+- Added: special dialogues to Sanguine for 'get me out of these things'
+- Added: Improve master following slave at low trust/dispostion
+- Added: Exclude current master from DA enslave blackout event
+- Added: number of enslavement by NPC
+- Added: Trigger DA calming mod event on manual surrender
+- Added: Surrender flag needs to be reset on load and after simple assault (not enslavement)
+- Added: Make trust easier to predict
+- Added: Trigger owner travel package after min days outside
+- Added: Hormones compatibility - Add a schlong to Sanguine female at random if transgender is ON
+- Added: Reduce sanguine bound FX based on slavery level
+- Added: MCM switch to disable Spriggan quest
+- Added: Spriggan root punishment should not happen during sex
+- Added: support for new Compression tags from devious devices Compatibility
+- Added: Decrease likelihood of spriggan infection from armor pieces with each infection
+- Added: Make spriggan armor infections less likely enhancement Spriggan quest
+- Added: Taproot is harder to find now that host armor pieces are in loot lists
+
+- Fixed: Make sure scenes cannot play if Master is dead
+- Fixed: Disable alerts about wearing invisible spells/weapons while enslaved bug
+- Fixed: Check if possible to delay end of summon for Sanguine minions
+- Fixed: Clear follower 'slave' name after they are released
+- Fixed: PC frozen in place after sex as a spriggan
+- Fixed: Shaved hair is not working anymore (for spriggan, falmer and slavery)
+- Fixed: Prevent competing events for enslavement from bleedout and surrender
+- Fixed: Outfit keyword can be null in some situations
+- Fixed: Fix missing schlong for Sanguine
+- Fixed: Timed Escape Shocks from collar bring down health to 0 but do not kill?
+- Fixed: Spriggan birth scene not working
+- Fixed: Spriggan faction preserved after quest completed
+
+v3.2 - 2015-06-13
+
+- Added: Topics to sanguine if Bimbo or TG Compatibility Dreamworld quest enhancement
+- Added: Make slavery level cooldown more dynamic enhancement Enslavement quest
+
+- Fixed: 'You don't want to leave already...' topic needs a 'Goodbye' flag bug Dreamworld quest
+- Fixed: Whip causes too much damage at low levels bug Enslavement quest
+- Fixed: Issue with bra and boots removal topics
+
+v3.1.6 - 2015-05-04
+
+- Fixed: DA event for Dreamworld on blackout is not working
+- Fixed: Make sure equip/unequip loop remains fixed after 'why me' update
+- Fixed: Find out why queue is limited to 1 threesome after dance bug Enslavement quest
+
+v3.1.5a - 2015-04-18
+
+- Added: Blacksmith can now remove harness (under 'can you get rid of this belt').
+
+- Fixed: Corrected potential infinite loop with punishment from choking collar
+- Fixed: PC got infected with spider egg after watching a NPC having sex with a spider.
+- Fixed: Added more NPCs to removal of worms and eggs (lowered alchemy requirement)
+- Fixed: Remove worms moved to another topic branch
+- Fixed: Improved shock collar effect (slow down, reduced carry weight after a few shocks)
+- Fixed: Disable visits to dreamworld for transformed characters (vampire, werewolf...)
+- Fixed: Broken hair list with Racemenu 3.0
+- Fixed: Aligned removal of cuffs during sex with trust level
+- Fixed: Improved trust pool when master is in negative mood
+:: Give items to master to temporarily change trust
+
+v3.1.4 - 2015-03-06
+
+- Added: Clean up spriggan roots at Kyne's Grove altar
+:: Use it if some root armor items remain stuck after the end of the quest
+- Danica Purespring will also remove residual roots after the spriggan quest is over
+
+- Added: Surrender to animals/creatures.
+:: Sex scene if aggressor cannot enslave after surrender
+
+- Added: Rewrote the punishment scene to play a larger selection of punishments from Zaz Animation Pack
+:: This will make it possible later to customize scenes to play in an add-on
+
+- Added: Blacksmith can now remove Devious Bras and Boots.
+
+- Added: Better detection of non speaking owners like Falmers
+:: Disabled most punishment items for falmers (gags, belts, blindfold) ... I will add custom punishments later
+:: Updated messages and comments to remove words coming from owner in case of creatures as owners.
+
+- Fixed: Missing texture on pumpkin in Dreamworld
+- Fixed: Exclude house mannequins from whore queue
+- Fixed: Bugs in rules to get release from devices with blacksmiths (removed morality and hardcore check)
+- Fixed: Falmer collar could not get removed by a Blacksmith
+- Fixed: Removal of a Belt by Blacksmith would also remove parasites
+
+- Fixed: Support for yokes
+:: Added detection of Yokes and removal of Cuffs
+:: Added removal of Yokes at Blacksmiths (under 'get rid of chains').
+
+v3.1.3 - 2015-02-21
+
+- Added: Trust pool
+:: Trust points calculated when slavery status is updated can be cashed in to avoid punishment/whip
+:: Punishment items are still added but the whip is delayed as long as you have your master's trust > 0
+:: If trust comes under 0, it will be recalculated at the next slavery status update based on your goals
+:: This is useful to go through doors or teleport to dreamworld without getting whipped each time
+
+- Added: Kyne's Child
+:: After the first spriggan quest, the player receives the Spriggan Call of the Wild power
+:: After the second spriggan quest, the player receives the Kyne's Child power, with a transformation into a real spriggan
+:: Each transformation lasts longer and longer (one more day for each transformation)
+:: If you want to stop the transformation early, go back to Kyne's Grove and drink at the waterfall.
+
+- Added: Compatibility with WolfClub as one of the destinations if your master is tired of you
+
+- Fixed: Issues with bad location for the final stage of the spriggan quest
+:: Go to the new Kyne's Grove (north of... Kynesgrove) to finish the quest regardless of the final location
+- Fixed: Broken Falmer enslavement
+
+v3.1.2a - 2015-02-17
+
+- Added: Moved Falmer enslavement into its own DA scenario
+
+- Added: Global Variable to check current version more easily
+
+- Added: Support for Safeword to end the Spriggan quest (wait an hour or two for the safeword to trigger the end of the quest)
+:: I also added the new Knye's Grove as a permanent safety location to end the quest if your quest location is bad or in Solstheim
+:: I updated the story in the folklore book to match these changes and point you to the direction of Kynesgrove
+
+- Added: Chance the Owner will use enslaved followers for sex scenes if they are nearby
+:: Only one follower supported for now
+:: Sex scenes respect gender restrictions
+:: Sex scenes can be with the owner and follower, or with you and the follower while the owner is watching
+
+- Fixed: Follower kneeling behavior when enslaved
+:: Kneeling/standing is now properly disabled during sex
+- Fixed: Bug with teleport to dreamworld during first enslavement
+
+- Fixed: Replaced mesh for parasites by fluid effects from Zaz Animation Pack
+:: Infected player and NPC will be dripping all the time until the parasites are removed.
+- Fixed: Changed lighting of Dreamworld
+- Fixed: Check for SL Dialogues version and display warning if not installed.
+- Fixed: Male spriggan armor is not SOS compatible(check slots)
+:: A separate add-on contains a revealing version of the male armor for use with SoS (use the Revealing option in SoS while wearing the armor)
+
+v3.1.1 - 2015-01-26
+
+- Added: Support for DA's BlackOut event in SD Frostfall patch to improve compatibility with Frostfall
+:: Make sure SD Frostfall add-on is installed and check 'Frostfall Mortality' ON
+
+- Added: New path to join your master
+:: Be released from your master but remain a slave to their cause (collar stays on)
+:: Linked choices of 'join' options to submissiveness and slavery level (a defiant slave can only ask to leave while a total submissive at slavery level 6 can only beg to stay as a slave).
+
+- Added: Master dialogue option to start and stop travel to slavery destination when outside
+:: Chance to start travelling during morning hours and chance to stop travelling during evening hours
+
+- Added: Support for color preferences for the owner's slavery gear
+
+- Added: Two new biological devices to torment your character (for those who enable sex with spiders and chaurus).
+:: Added matching mod events to trigger the parasite and to detect infection (player only for now)
+
+- Added: Tweaks to Dreamworld scene
+:: New topics for Sanguine and Crassius Curio (Thanks Content_Consumer!)
+:: Chance to play a punishment or sex scene upon arrival
+:: Enabled wait and sleep while in Dreamworld
+
+- Added: MCM checkbox to turn auto-kneeling on and off
+
+- Fixed: Improved Trust calculation
+:: Now based on submissiveness (answers to Resist/Submit menus) and goals accomplished (food, gold increase trust, punishment reduce it... sex doesn't count).
+- Fixed: Exclude cave worldspaces from master travelling behavior
+- Fixed: Several tweaks to punishment scene
+- Fixed: Custom dance animation
+- Fixed: Updated most internal calls to scenes to ModEvents / added a mod event to trigger a 'spriggan punishment'
+
+- Fixed: Dialogue line "Master please remove my chain so I can serve too" leads to nothing.
+- Fixed: Tunic equipped with Limited Removal On should not be removed automatically by the owner
+- Improved: Bound poses break orgy animations in train queue
+
+v3.1a - 2015-01-18
+
+- Fixed: Bug with depleted stamina rate in v3.1
+
+- Improved master's AI packages
+:: If master is indoors, stays put with idles, eat, sleep schedule
+:: If master is outside, walks you to a slaver destination based on personality type (different location for each personality)
+:: Special cases have priority over personality types
+; Imperial, Stormcloak, Thalmor, Vampire, Silver Hand, Forsworn, Falmer - march to Darwater Pass
+:: Master is added to a bandit friendly faction by default to avoid fights upon arrival
+:: A bed useable by the player is provided at the destination.
+:: See this wiki page for more details (and spoilers about the locations) - https://github.com/MinLL/SDPlus/wiki/ENSLAVEMENT
+
+- Improved choking collar teleport
+:: If both master and slave are outside or inside, master always teleports to slave
+:: If one is inside and one outside, master teleports to slave if slave has no punishment. Slave teleports to master if punishments are equipped (collar and cuffs are restraints, not punishments).
+:: There is a small chance master will teleport to slave when wearning punishments (if master is not paying attention or asleep when slave attempts to use a door)
+:: Master always adds a punishment after collar choked the slave
+:: In short, if you are not wearing a punishment, you have only one chance at deciding to go inside or outside
+
+- Added: Falmer blue effect and spriggan green skin cause hair loss (Hormones compatibility only)
+- Added: Detection of attacks against Master with a weapon (and punishment... collar will allow you to hold a weapon to defend your master)
+- Added: Slavery gear tags based on master personality type.
+- Added: Leather Choker from Zap as a new Devious Device for slavery collar.
+
+- Added for modders: Support for direct calls of mod events from actors
+:: for example: akSpeaker.SendModEvent("PCSubSex")
+
+- Fixed: Broken release from master's key
+- Fixed: Prevent chance of accidental hands release after masturbation.
+- Fixed: Coveted effect would not start
+- Fixed: Increased changes of running into a human flowering spriggan (in the woods mostly)
+- Fixed: Improved compatibility with Deviously Helpless during transfer to new owner
+- Fixed: Disable automatic kneeling when not wearing SD device (issues with armbinders, yokes and other special items).
+- Fixed: Collar shocks cause stamina drain instead of health (more and more difficult to run)
+- Fixed: Cuffs cause percent loss in pickpocket/lockpicking.. not fixed loss (should scale with player levels)
+- Fixed: Owner will punish you for wearing something or holding a weapon while standing next to him when you are not allowed.
+- Fixed: Force feeding of food and drinks
+
+v3.04 - 2015-01-10
+
+- Added: Master teleports to the slave when choked by collar (this should allow to go through doors)
+:: Only when the master and the slave are in different cells (like one is outside and the other inside)
+:: When both are in the same cell, the slave will wake up next to the master to preserve the hopelessness of the leash
+
+- Added: Punishment duration variable based on type (short for gags, long for blindfold)
+:: Belt, anal plug and vaginal plug are now 3 separate punishments.
+:: Punishment applied after each failed escape attempt
+
+- Added: More diverse bound poses when sleeping anywhere as a slave
+
+- Added: Support for threesomes in whore queue
+
+- Fixed: Logic behind whore queue (NPCs should stand around the slave and stay until they are done).
+- Fixed: Added missing list of banned actors from slavery
+- Fixed: Spriggan mask and body stuck after end of spriggan quest
+- Fixed: Bound pose applied after dance outside of enslavement (using dance spell)
+- Fixed: Armbinders removed before sex outside of enslavement
+
+v3.03 - 2014-12-28
+
+- Added: Automatic removal of cuffs during sex (with a small chance they will remain off if sex with another NPC than Master)
+- Added: Random vampiric feeding when owned by a vampire (count toward food goals)
+
+- Fixed: Bad calculations of master trust and disposition
+
+v3.02 - 2014-12-22
+
+- Added: option to start dreamworld manually (no automatic trigger)
+
+- Fixed: Made food and gold needs optional (no penalties if they are not completed)
+- Fixed: Tweaked calculation of master's Trust
+
+- Fixed: Limit checks on items received by Master to only coming from Slave
+
+- Added: Set gender of Sanguine upon entering in Dreamworld
+- Added: Get rid of list of outfit parts in fct_outfit
+- Added: Chance of timed collar if master is asleep when changing cells (leaving a room)
+- Added: Dwarven Automatons added to forbidden slaver factions
+- Added: All sexlab events with master count toward the slave's sex goal
+
+- Fixed: Easier option to enable wearing clothes
+- Fixed: Check if already enslaved to Belethor before being sent to... Belethor
+- Fixed: Balance difficulty for food and gold needs
+
+- Fixed: Calculations of master disposition, goals, gold and food counts.
+- Fixed: missing lockpicking penalties when wearing cuffs
+- Fixed: Maintenance script breaking Dream quest
+
+v3.0 - 2014-12-09
+- 3.01: Fixed: Master key didn't release from enslavement properly
+Since this will be a large update, here is a summary of the main changes:
+
+- a new master/slave dynamics with better dialogues
+- daily needs for the master (sex, punishment, food, gold)
+- tracking of master mood and trust
+- personality profiles for the master (from caring to sadistic)
+- privileges granted by the master. The Player will have to work and ask for permission for anything from eating to being able to wield a weapon to protect your master.
+- a better leash system based on the collar (with fixed radius leash and timed roaming modes)
+- better interactions and dialogues with NPCs while enslaved
+- a progressive slavery level, from rebelious to totally submissive. This will track exposure to being a slave and cooldown after being released (if you are free for too long, you will have to start from scratch at the next enslavement)
+- an API for modders to trigger enslavement and control the dialogues from other mods
+- many bug fixes and small adjustments
+
+Change Log:
+
+- Added: improved master/slave interaction
+:: Turned demerits into master's need, mood, trust and a task system with clear objectives
+
+- Added: changed how kneeling poses are handled and attached them to the collar
+:: That means there will be two kinds of collars - plain ones from DDi, Zaz Animation Pack or other mods (that will not force you to kneel) and enchanted slavery collars (that will force you to kneel or crawl).
+
+- Added: crawl pose in addition to kneeling. Eventually, I am hoping to turn it into a full 'crawling on all four' animation.
+
+- Added: New escape system centered on the collar.
+:: If your master has you in Leash mode, running away will strangle you. That mode is based on a distance, so running too far will teleport you back to your master with a beating waiting for you.
+:: If your master trusts you enough to give you free rein, running away will be based on a timer. Small vibrations and tingling from the collar will remind you that the timer is on. Waiting too long will activate random shocks that will hurt you until you actually escape, or you return to your master.
+
+- Added: Voluntary submission during combat (submit key) or triggered by other mods
+
+- Added: Better inventory management.
+:: Your items are sent to Dreamworld by default. If you are close to your owner when he/she dies, your items will be sent back to your master's corpse... except if ownership is transfered to another NPC who just killed your owner.
+:: Each owner NPC now has its own list of slavery gear for the player slave (for now, customizable by future mods).
+
+- Added: More options to ask certain NPCs to help you get rid of collars and punishment items.
+
+- Improved: Spriggan enslavement.
+:: In addition of now having a mod event to trigger that type of enslavement, you can also be infected by wearing a spriggan armor found on a dead human flowering spriggan or by standing close to your owner after being enslaved by a human flowering spriggan.
+:: Wearing a full spriggan armor will make you friendly to spriggans, animals and giants alike
+:: Added secret spriggan grove dedicated to the worship of Kynareth
+:: A new lore friendly location for the book and ending effect to the quest
+:: Made the quest easier to complete / roots are growing faster to compensate
+
+- Improved: Falmer enslavement
+:: Added immersion messages about glowing fluids during enslavement
+:: Forced enslavement to female player characters only (no anim for male characters anyway). For male characters, I recommend you install DA-Captured instead.
+
+- Added: new MCM menu options to customize slavery exposure cooldown and slavery level progression
+:: Replaced 'Sanguine Artefact' by new option to delay Dreamworld after 'A night to remember' ('Sanguine is Watching' now starts immediately)
+
+- Fixed: Punishment items (Gags, blindfold, belt) can be removed with Master Key.
+- Fixed: Restored automatic kneeling close to your master
+- Fixed: Moved default surrender key to ''
+- Fixed: Removed the gag quest from spectral gags (being spectral, they should not affect speech).
+- Fixed: Transfers to other masters respect the same rules as normal enslavement. That also covers 'I need a strong hand...'
+- Fixed: Compatibility with Deviously Helpless (thanks Min, Stobor and Srende) and improved integration with DDi.
+
+- Reviewed 'SD Patches' mod (up to version 0.70) and integrated most of the proposed patches
+:: Some patches were ignored because of differences of vision with what SD should do
+:: Some patches were implemented differently than in SD Patches, or made optional
+
+- This version includes many internal changes to allow SD to be controlled by other mods using Mod Event triggers and StorageUtil variables.
+:: Added flag to disable dreamworld on sleep (except for first time and for shrine)
+:: Added support for mod events (receiving events to trigger enslavement, release, transfer of ownership and sex/punishment scenes, as well as sending event to alert mods of presence of player in dreamworld, in transit with thugs, enslaved or infected by spriggans). See upcoming link to API documentation for details.
+
+New dialogue system
+
+- Added: Beg and Gift options
+- Added: Dialogue tree - slavery level 1
+- Added: Support for 'sleep anywhere' at your master's feet (thanks BralorMarr!)
+
+API (for modders)
+
+https://github.com/MinLL/SDPlus/wiki/For-Modders
+
 v3.1.4 - 2015-03-05
 
 - Added: Clean up spriggan roots at Kyne's Grove altar
