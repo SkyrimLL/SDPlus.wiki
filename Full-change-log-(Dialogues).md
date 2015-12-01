@@ -1,7 +1,7 @@
 Version 2.2
 
-Added - Use new mod events for slave rags from SD+ 
-Fixed - 'Bend over pet' - make sure SL is not playing 
+- Added - Use new mod events for slave rags from SD+ 
+- Fixed - 'Bend over pet' - make sure SL is not playing 
 
 Version 2.1 - 2015-10-10
 
