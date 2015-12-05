@@ -13,7 +13,9 @@ v3.4 - 2015-12-01
 
 - Fixed: Player cannot be re-enslaved by former master 
 - Fixed: 'Can you help me with these...' doesn't appear for Sanguine 
-
+- Fixed: Counter of visits to dreamworld is reset to 0 regularly 
+- Fixed: Spriggan infection still happening when slider set to 0% chance 
+- Fixed: Infinite loop when entering Dreamworld 
 
 
 v3.3 - 2015-10-10
