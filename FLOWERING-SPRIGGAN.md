@@ -77,7 +77,7 @@ And of THAT doesn't work, here are instructions of last resort:
 
 If the trick of moving everything in their inventory to another container does not fix the items try the following:
  
-a- Remove everything possible from their inventory including any equipped DD items possible, it will make things easier.
-b- Using ShowInventory in the console look for items with no name but show as worn, remove these items EXCEPT the item ending in 40F0C (device hider)
-c- Open the normal inventory then unequip the items.
-d- If the DDi quest for items is still active equip a normal item and remove it normally to shut it down.
+- Remove everything possible from their inventory including any equipped DD items possible, it will make things easier.
+- Using ShowInventory in the console look for items with no name but show as worn, remove these items EXCEPT the item ending in 40F0C (device hider)
+- Open the normal inventory then unequip the items.
+- If the DDi quest for items is still active equip a normal item and remove it normally to shut it down.
