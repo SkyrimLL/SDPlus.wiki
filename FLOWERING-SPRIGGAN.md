@@ -55,3 +55,29 @@ As a reward for helping Spriggans complete their life cycles, Kyne will grant yo
 Turning into a spriggan will grant you extra health, stamina and cold resistance. 
 It also comes at a price - each transformation extends the duration of the spell by one day.
 If you want to terminate the spell and return to your normal shape early, you will have to go back to Kyne's Grove and drink from the altar.
+
+### How to remove residual roots on hands and feet after the quest is over
+
+Several options are available.
+
+1. Make sure the quest is really over
+
+The roots are residues from the infection. 
+They should go away on their own after a few hours (use the wait key or sleep for a while).
+
+2. Go to Danica Purespring in Whiterun and ask her for a cure
+
+3. Go to the hidden Kyne's Grove and drink from the fountain there
+
+4. If all of the above fails, it is possible there was an issue with Devious Devices.
+
+In that case, you can try to dump all of your equipment in a barrel and pick up everything except the hands and feet.
+
+And of THAT doesn't work, here are instructions of last resort:
+
+If the trick of moving everything in their inventory to another container does not fix the items try the following:
+ 
+a- Remove everything possible from their inventory including any equipped DD items possible, it will make things easier.
+b- Using ShowInventory in the console look for items with no name but show as worn, remove these items EXCEPT the item ending in 40F0C (device hider)
+c- Open the normal inventory then unequip the items.
+d- If the DDi quest for items is still active equip a normal item and remove it normally to shut it down.
