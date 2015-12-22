@@ -1,3 +1,12 @@
+v3.4.1 - 2015-12-22
+
+- Added: details of debauchery around meadery shrine 
+- Added: Improve error handling to Frostfall addon 
+
+- Fixed: Player regularly loses access to menu after sex while wearing Devices 
+- Fixed: Many bad edits to creature factions are causing issues 
+- Fixed: spriggan item not removed even when talking to Danica Pure-Spring 
+
 v3.4 - 2015-12-01
 
 - Added: chance to add / remove punishments based on dialogue options (defiant/insult/plea) 
