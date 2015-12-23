@@ -6,6 +6,8 @@ v3.4.1 - 2015-12-22
 - Fixed: Player regularly loses access to menu after sex while wearing Devices 
 - Fixed: Many bad edits to creature factions are causing issues 
 - Fixed: spriggan item not removed even when talking to Danica Pure-Spring 
+- Fixed: Master key doesn't release slave bindings 
+- Fixed: Remove debug statements for player control issue after animations 
 
 v3.4 - 2015-12-01
 
