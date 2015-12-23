@@ -8,6 +8,7 @@ v3.4.1 - 2015-12-22
 - Fixed: spriggan item not removed even when talking to Danica Pure-Spring 
 - Fixed: Master key doesn't release slave bindings 
 - Fixed: Remove debug statements for player control issue after animations 
+- Fixed: situation where DA trigger would time out and stop without enslavement
 
 v3.4 - 2015-12-01
 
