@@ -361,13 +361,13 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 
 An example of code to send the player to Dreamworld:
 
-`; check for the storageUtil value of 'sanguineBlessings' (visits to Dreamworld) `
-
-`If (StorageUtil.GetIntValue( Game.GetPlayer() , "_SD_iSanguineBlessings") <1 )`
-     `SendModEvent(“SDDreamworldPull", 10)`
-`else`
-     `SendModEvent(“SDDreamworldPull", 15)`
-`Endif`
+  ; check for the storageUtil value of 'sanguineBlessings' (visits to Dreamworld) 
+  
+  If (StorageUtil.GetIntValue( Game.GetPlayer() , "_SD_iSanguineBlessings") <1 )
+     SendModEvent(“SDDreamworldPull", 10)
+  else
+     SendModEvent(“SDDreamworldPull", 15)
+  Endif
 
 ### Customizing slavery gear
 
