@@ -83,8 +83,8 @@ Other mods can register for these events and add their own customizations to the
 
 Entering and leaving Dreamworld
 
-     SendModEvent("SDDreamworldStart") 
-     SendModEvent("SDDreamworldStop")  
+     SendModEvent("SDInDreamworldStart") 
+     SendModEvent("SDInDreamworldStop")  
 
 Entering and leaving enslavement
 
@@ -356,6 +356,18 @@ Prevent an NPC/Follower from being stripped if enslaved (for special cases using
 
 	StorageUtil.SetIntValue(kSlave, "_SD_iEnslaved", 0)
 	_SDGVP_enslaved.SetValue( 0 )
+
+### Mixing storageUtil variables and mod events
+
+An example of code to send the player to Dreamworld:
+
+`; check for the storageUtil value of 'sanguineBlessings' (visits to Dreamworld) `
+
+`If (StorageUtil.GetIntValue( Game.GetPlayer() , "_SD_iSanguineBlessings") <1 )`
+     `SendModEvent(“SDDreamworldPull", 10)`
+`else`
+     `SendModEvent(“SDDreamworldPull", 15)`
+`Endif`
 
 ### Customizing slavery gear
 
