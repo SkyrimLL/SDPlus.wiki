@@ -210,7 +210,18 @@ There are several ways to end an enslavement.
 **Joining your master.** 
 
 After a few days of submission and pleasing your master, you may be offered the option of swearing allegiance to your master's faction.
-This will add you to your master's faction, and cause that faction to treat you as friendly. Currently, these allegiances can only be undone via the console. A game mechanic is planned to allow to "un-join" any factions of your choice without the need for a console command.
+
+You should have the option to:
+ 
+- Refuse the offer: Just leave your master and your stuff behind (if slavery level <= 5)
+- Accept the offer to be released and join your master and faction (no collar) (if slavery level <= 5)
+- Accept the offer to be released without joining your master and faction (no collar)
+- Accept the offer and join your master and faction but remain the property of the faction (keep your collar) (if slavery level >= 2)
+- Decline the offer and continue your enslavement (if slavery level >= 2)
+ 
+Some of these options may or may not be available depending on your slavery level.
+
+If you choose to join your master's faction, this will cause that faction to treat you as friendly. Currently, these allegiances can only be undone via the console. A game mechanic is planned to allow to "un-join" any factions of your choice without the need for a console command.
 The console command "player.RemoveFromAllFactions" will clear your factions allegiances...but use it with caution. It will clear ALL factions, including the ones you want to belong to. If you don't belong to the Companions, the Legion, Thieves Guild, etc. (aka the regular quest related factions) you can use this command to ditch your master's faction.
 A seamless mechanic is being developed that will allow you to leave factions you've joined either at-will (by talking to the right person), or by causing slaver allegiance to expire after a certain amount of time. Stay tuned for updates.
 
