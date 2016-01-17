@@ -1,5 +1,9 @@
 These mods trigger enslavement if SD+ is installed:
 
+* [Mind Control](http://www.loverslab.com/topic/21334-sexlab-mind-control/) - Chance the mind control victim is dominant and enslaved the player.
+* [Sisterhood of Dibella](http://www.loverslab.com/topic/21873-the-sisterhood-of-dibella/) - Chance to visit Dreamworld when sleeping in the corrupted Temple of Dibella
+* [Alicia](http://www.loverslab.com/topic/19216-sexlab-alicia-painslut/) - Chance to visit Dreamworld when sleeping in Alicia's basement
+
 * [Deviously Enslaved Continued](http://www.loverslab.com/files/file/2414-deviously-enslaved-continued/) - Wearing slave gear can trigger an SD+ enslavement
 * [Simple Slavery](http://www.loverslab.com/files/file/742-simple-slavery/) - SD+ is one of the outcomes of the auction
-* [Mind Control](http://www.loverslab.com/topic/21334-sexlab-mind-control/) - Chance the mind control victim is dominant and enslaved the player.
+* [Ravenous](http://www.loverslab.com/topic/48032-ravenous-update-08092015/) - Visit to Dreamworld is triggered after a fatal choice in the main quest 
