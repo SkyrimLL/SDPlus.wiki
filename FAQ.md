@@ -149,6 +149,17 @@ Depending on what you're able to do, these fixes should correct the problem.
 
 Another option is to download the Customizable Camera listed in the Recommended Mods. This little mod will allow you some more freedom with your camera without needed to use TFC, which can be a tricky little function, and encourage the "stuck camera" problem.
 
+
+### Q: I am getting CTDs after certain animation while my character is bound or enslaved
+
+This could be an issue with 'bound animation filters' added by both Devious Devices and Zaz animation Framework.
+
+In DD's MCM there is under "Sex animation filter", an option for "bound animations" and "preserve scene agressiveness". Then in ZAZ MCM menu, there is under "Sexlab" an option "Override if needed", which is enabled by default.
+
+You need to choose one or the other (or uncheck both options if you don't want the added realism of limiting animations based on which device you are wearing).
+
+
+
 ### Q: How can I get my master killed?
 
 There are a few ways to dispatch your master. One is to lead them into combat with another NPC. Move toward a place where you might find a guard or a giant or some other character likely to be hostile to your master, and watch the fun. Be aware that some creatures and NPCs might be hostile to you, too, so you might be swapping one owner for another, or even offering yourself up as a free meal. Think it through!
