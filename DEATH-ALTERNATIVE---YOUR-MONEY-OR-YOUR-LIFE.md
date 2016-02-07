@@ -101,3 +101,9 @@ Some Recommendations for Avoiding Glitches:
 The default 'Death' scenario from DAYMOYL simply ends your game and forces you to reload.
 
 Once you have visited Sanguine's Dreamworld at least once, SD introduces a life-line that will send you back to Dreamworld in situations where DAYMOYL would simply end your game.
+
+### Troubleshooting
+
+Check this thread if anyone has issues with Death Alternative:
+
+http://www.loverslab.com/topic/57077-death-alternative-issue
