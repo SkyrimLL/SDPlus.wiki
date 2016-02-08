@@ -1,3 +1,16 @@
+Version 2.3 - 2016-02-07
+
+- Added: Updateed PCSub dialogue actions for new SD API mod events 
+- Added: Improved quest objectives for Orc crafting / Blood kin stage 
+- Added: option to submit to former master without a collar 
+- Added: alternate solution for Warrior Stone in Blackmisth quest 
+- Added: Make sure NPCs already engaged in animations are excluded from SexLab 'hello' comments 
+
+- Fixed: Dushnik Yal blackmith 
+- Fixed: Added backup solution if gauntlets are found and blood kin perk is not available. 
+- Fixed: Impossible to complete blacksmith tutorial (missing helmet)
+
+
 Version 2.2 - 2015-12-01
 
 - Added - Use new mod events for slave rags from SD+ 
