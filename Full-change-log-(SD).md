@@ -1,3 +1,22 @@
+v3.4.2 - 2016-02-07
+
+- Added: Fixed issues with Sanguine Blessings global variable and storageUtil 
+- Added: boost to arousal with collar shocks Compatibility 
+- Added: Global variable switch for travel routine 
+- Added: removal of parasites when drinking from Kynes grove spring as a backup.
+- Added: Improveed USKP compatiblity 
+- Added: Global variable toggle for parasites effect
+- Added: Make 'A night to remember' optional by default 
+- Added: Fix male sounds for choking collar 
+- Added: several mod events 
+- Added: API call to let another mod manage restraints 
+- Added: API call to disable travel package for specific masters. 
+
+- Fixed: Check out removal of parasites 
+- Fixed: Make sure spectral devices are deleted after spell expired bug Dreamworld questSpriggan hands cannot be removed after the quest 
+- Fixed: Daedric slave gear doesn't always clear successfully 
+- Fixed: Check out boot and harness removal bug 
+
 v3.4.1 - 2015-12-22
 
 - Added: details of debauchery around meadery shrine 
