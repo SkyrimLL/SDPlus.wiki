@@ -26,6 +26,8 @@ You can go there on sleep:
 You may be sent there if an enslavement is going bad (more than 3 days as a slave with a pissed off master).
  
 You can also go there if you are defeated in combat. This is triggered by a Blackout event in DA (you can change the likelihood of the event or turn it off completely in DA's menu).
+
+Rumors are that there is a faster way to go there by worshiping at the altar of a secret Sanguine Shrine (located somewhere under Honningbrew Meadery in Whiterun).
  
 Finally, you will go there on Death (DA's final death scenario) but only after you visited Dreamworld once. Before that, you just die and reload.
 
