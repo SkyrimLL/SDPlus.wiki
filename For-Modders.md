@@ -75,6 +75,28 @@ Teleport to Dreamworld
      SendModEvent(“SDDreamworldPull") 
      SendModEvent(“SDDreamworldPull", 15)  ; or 100 - optional parameter is a quest ID for variations of events going into Dreamworld. Not used yet. Use default for now.
 
+#### Update API documentation for Dreamworld event and add these:
+
+    Whipping scene (hit pride and self-esteem): PCSubWhip
+    Master/slave sex scene (hit pride?): PCSubSex
+    Consensual enslavement (i.e. "I need a strong hand to guide me"): PCSubSubmit
+    Entertainment Scenes (hit pride and self-esteem): PCSubEntertain
+    Punishment/Reward scenes (depends if the enslavement is consensual or not - increase or hit self-esteem): PCSubPunish (for scenes) SDPunishSlave/SDRewardSlave (for devices)
+    Locking up in cage (this one especially makes sense to hit pride and self-esteem): PCSubCaged
+    Coveted submit (rape): PCSubCoveted
+    Coveted resist (stripped): PCSubStripped
+
+#### New events
+
+    Change slave stance between "crawlin", "kneeling" and "standing": PCSubStance
+    Trust slave to activate things: PCSubTrustAction
+    Trust slave to fight (wear armor and weapon): PCSubTrustFight
+    Change slave face (racemenu or shave head): PCSubChangeLook
+    Remove leash to master (free roaming, shock collar): PCSubUnleash
+    Add short leash to master (choking collar): PCSubLeash
+    Force master to follow slave around (master follower): PCSubMasterFollow
+    Start or stop master travel routine (if enabled): PCSubMasterTravel
+    Add to Coveted effect: SDSanguineDreamworldMod
 
 ### ModEvent - Out
 
