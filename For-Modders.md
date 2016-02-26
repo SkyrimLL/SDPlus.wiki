@@ -100,6 +100,10 @@ Teleport to Dreamworld
     Pause visits to Dreamworld: OnSDDreamworldSuspend
     Resume visits to Dreamworld: OnSDDreamworldResume
 
+#### New storageUtil variables
+    StorageUtil.SetIntValue(kPlayer , "_SD_iDisableDreamworld", 0)
+    StorageUtil.SetIntValue(kPlayer, "_SD_iMasterTravelDelay", 1) ; in Days
+
 ### ModEvent - Out
 
 These are signals SD+ sends out at certain stages of enslavement.
