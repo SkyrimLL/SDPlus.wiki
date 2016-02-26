@@ -97,6 +97,8 @@ Teleport to Dreamworld
     Force master to follow slave around (master follower): PCSubMasterFollow
     Start or stop master travel routine (if enabled): PCSubMasterTravel
     Add to Coveted effect: SDSanguineDreamworldMod
+    Pause visits to Dreamworld: OnSDDreamworldSuspend
+    Resume visits to Dreamworld: OnSDDreamworldResume
 
 ### ModEvent - Out
 
