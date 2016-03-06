@@ -188,15 +188,20 @@ You won't have the option to join your master or be set free until 3 days game t
 
 ### Q: Why are NPCs refusing to release me from my chains after I escape?
 
-Chains aren't something that just any person can remove. You need to find somebody with the tools required to manipulate them and get them off.
+Chains aren't something that just any person can remove. You need to find somebody with the tools required to manipulate them and get them off (for a price).
+
 Also, while an NPC might be able to remove the chains (they have the tools) or your gags, blinders, and plugs (any NPC) there's a chance that they might not be willing to do so. Some would rather see you remain restrained, others aren't interested in the possibility of getting into hot water with your master.
 This is all related to an individual NPC's morality.
 
-You've only run into an actual bug if the NPC you've asked for help agrees to help you, but then nothing happens. In that case, post the circumstances to the thread so the issue might be resolved.
+Only a few blacksmiths and Court wizards will accept to remove your collar (for a price too).
+
+Sanguine himself will also clear devices on request, but only after a certain number of visits to his Dreamworld and also for a price (not money but actions).
 
 ### Q: Why are NPCs ignoring my request to have them as my new master?
 
 Their willingness to take you as a slave is dependent on their morality. Just because you want them to be your master doesn't necessarily mean they'll take you.
+
+The 'I need a strong hand...' dialogue will only appear if you are wearing a collar.
 
 ### Q: I am immortal. How do I fix that?
 
@@ -209,17 +214,17 @@ Resist triggers a "soft" reset of your controls and your essential status, this 
 If you find yourself immortal outside of an active combat situation, ie you can jump from immense cliffs and not die, or trigger traps until you fall out of your chair with no repercussions:
 
 Try jbezorg's immortality fix:
-SD Immortality Fix
-Download SD_Imortal_Fix.7z ( 1.1 KB )
-Load your immortal Character save.
-In console: Use TIM on the player to Toggle Immortal Mode on
-Save & exit the game
-Install and enable SD_Imortal_Fix.
-Load the save from #3
-In console: Use TIM on the player to Toggle Immortal Mode off
-Save & exit the game.
-Disable and uninstall SD_Imortal_Fix.
-Juan Ponce de León is very disappointed.
+- SD Immortality Fix
+- Download SD_Imortal_Fix.7z ( 1.1 KB )
+- Load your immortal Character save.
+- In console: Use TIM on the player to Toggle Immortal Mode on
+- Save & exit the game
+- Install and enable SD_Imortal_Fix.
+- Load the save from #3
+- In console: Use TIM on the player to Toggle Immortal Mode off
+- Save & exit the game.
+- Disable and uninstall SD_Imortal_Fix.
+
 IF YOU'RE RUNNING FROSTFALL. A setting has been added to the SD menu: "Frostfall Mortality". Select this option, otherwise you'll find yourself immortal any time you're cold.
 
 If you still find yourself immortal (you find that you can't die, become enslaved, or be sent to Dreamworld) there's something amiss that will require a look at your Papyrus logs, your load order, etc. There's also a possibility that your save has become corrupted. There's also also a possibility that own of your other mods might be causing the immortality issue.
