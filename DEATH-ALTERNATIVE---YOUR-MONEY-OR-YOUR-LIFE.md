@@ -4,6 +4,7 @@ Death Alternative - Your Money or Your Life (DAYMOYL), now a prerequisite mod on
 
 When you reach a customizable level of health, DAYMOYL sends you into Bleedout State. At this point your character "takes a knee" and goes into a vulnerable state. A second (by default darker red) health bar appears above your regular health bar. If this bleedout bar is exhausted, you will black out.
 
+![](https://github.com/SkyrimLL/SDPlus/blob/master/Readme/_sd/Images/Bleedout%20state.jpg)
 IMG.PC in the Bleedout state
 
 There are a few Bleedout settings to pay special attention to, as they will greatly impact the difficulty of your game. These settings are found under the "Trigger" heading in DAYMOYL's "Player Settings" Menu.
