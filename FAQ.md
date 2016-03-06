@@ -65,11 +65,6 @@ Create the folder path if it doesn't exist on your PC and make sure to preserve 
 
 For example, if you want to customize the shoes with your own boots, you will have to rename the mesh files for your boots into 'shoes_0.nif' and 'shoes_1.nif'.
 
-### Q: I installed SexLab 1.5+ and no sex animations are playing, or certain specific animations aren't playing. What's wrong?
-First, make sure that your SKSE & ZaZ Animation Pack are the right versions. SKSE 1.7.0 is required by SexLab 1.5+, and v5.52 of ZaZ AP is the version that supports SexLab 1.5+. This is likely to be the problem if your animations aren't working as a whole.
-
-In general, Sexlab 1.5 is really new. SexLab 1.5+ made a series of internal changes to the way SexLab works. It's not entirely clear yet all of the changes it makes and how that interacts with SD+. For the time being, compatibility with SexLab 1.5+ is a WIP. Be patient, and if you find a certain animation consistently missing, try to make a note of which one(s) is/are missing and post the missing animation and the circumstances in the thread. You can tell which animations have been triggered by opening the console and looking at the most recent entry.
-
 ### Q: I joined my Master's faction and now the game is too easy. How do I leave the faction?
 
 This is a known issue. The intent is to integrate a gameplay mechanic that makes slaver faction allegiances temporary (eg they will expire automatically) and/or allow the player to leave factions at will. For now, the only option is to leave all factions with a master command in the console
@@ -98,23 +93,7 @@ Solutions to known issues after uninstall:
 -If you find yourself in the Dreamworld, use the safety exit chain. This should bring you back to Skyrim.
 -If the PC goes into the bleedout state, use the "Wait" feature and wait a few hours. This should resolve being stuck in bleedout.
 -As a general fix for post-uninstall problems, make sure you uninstall only when you're not enslaved, not infested with the Spriggan host, and not in the Dreamworld. Uninstall the mod (click uninstall, exit all menus, let the process work), then after the uninstall is finished, make a new save. Exit the game, run the game again, and load your newest, post-uninstall game. This has been seen to work as a method of clean out the SD+ effects.
-
-If you find yourself immortal after you've uninstalled, follow these instructions from jbezorg's original SD:
-
-SD Immortality Fix
-Download SD_Imortal_Fix.7z ( 1.1 KB )
-Load your immortal Character save.
-In console: Use TIM on the player to Toggle Immortal Mode on
-Save & exit the game
-Install and enable SD_Imortal_Fix.
-Load the save from #3
-In console: Use TIM on the player to Toggle Immortal Mode off
-Save & exit the game.
-Disable and uninstall SD_Imortal_Fix.
-Juan Ponce de León is very disappointed.
-Q: Why don't I see the dance and prostitution options when talking to NPCs?
-These two options are only available to you when you're enslaved. They're intended to be way of debasing yourself for cash in the hope of buying your freedom.
-
+ 
 ### Q: Why am I not getting "naked" or "hate" comments from NPCs?
 
 There's a possibility that the chance of a naked rape has been accidentally set to "0". The reasons that this might happen aren't entirely clear.
@@ -171,20 +150,12 @@ Any other mod that allows you the ability to make an unarmed kill on an NPC can 
 ### Q: Why is pickpocket success chance down to 0% when I'm enslaved?
 
 Your bonds debuff your pickpocket ability pretty significantly. It makes sense that if your hands are tied behind you, you're not likely to be a wizard of quick fingers. If you're bound, and your master is awake and aware of you, you're probably going to see a 0% chance, even if you have pickpocket perks applied. Work toward earning the trust of your Master and getting your restraints removed. Also, wait until they sleep or are sufficiently distracted to try for the key.
-
-### Q: I can't complete the Indentured Servant quest
-
-The Indentured Servant quests are timed, so you're not a liberty to dawdle when you set out to satisfy your master's requirements.
-
-There is a known bug that makes the Indentured Servant quest non-repeatable, and sometimes end quite quickly. Currently, once it has been completed or ended in failure, it won't reoccur. Obviously, this is something that's being addressed.
-
-### Q: Why are my hands still bound during the Indentured Servant quest?
-
-Your master's trust is based on a system of demerits. Being allowed to engage in an Indentured Servant quest isn't a guarantee that your master trusts you enough to release you from your restraints.
-
+ 
 ### Q: I seem to have gained my Master's trust...why do I not have the option to join or leave?
 
-You won't have the option to join your master or be set free until 3 days game time have passed.
+You won't have the option to join your master or be set free until 3 days game time have passed (duration is customizable in the menu).
+
+You also need to bring your master's Overall Disposition to a positive value. To check the value, ask your master 'Why me..' or wait for midnight for the daily update of your slavery status.
 
 ### Q: Why are NPCs refusing to release me from my chains after I escape?
 
