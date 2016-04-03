@@ -1,3 +1,8 @@
+Version 2.3.1 - 2016-04-03
+
+- Added: option to ask friendly NPC to follow and help (temporary follower)
+- Added: MCM option to register custom races for sex and dialogues 
+
 Version 2.3 - 2016-02-07
 
 - Added: Updateed PCSub dialogue actions for new SD API mod events 
