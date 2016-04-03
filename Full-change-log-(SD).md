@@ -1,3 +1,31 @@
+
+v3.4.3 - 2016-04-03
+
+- Added: Frostfall 3.0 compatibility 
+- Added: Allow Dreamworld to start if player exposed to daedric influence through Hormones 
+- Added: Fix gender restrictions based on SexLab preference 
+- Added: Pacify effect from DA isn't triggered properly on enslavement/surrender 
+- Added: Updated calculation of slavery exposure cooldown 
+- Added:  chance of whipping if player selects 'Resist' options 
+- Added:  expiration date to slave faction management 
+- Added:  storageUtil variable to configure delay before master travel package kicks in API
+- Added:  mod events to suspend/resume dreamworld visits altogether 
+- Added:  notes/journal about secret shrines to Sanguine 
+- Added:  vanilla keyword to player alias during enslavement Compatibility 
+- Added: Remove armbinder before dance 
+- Added: Improve arousal effect of collar 
+- Added: More immersive collar effect messages 
+- Added: Prevent release from Blacksmith or Guard if Master is nearby 
+- Added: short term option to leave your master without joining factions 
+
+
+- Fixed: Clean up creature skeletons packaged in BSA file 
+- Fixed: Enslavement quest ended without warning 
+- Fixed: Make sure 'Coveted' effect can be disabled during enslavement 
+- Fixed: Hand free message displayed when player is not having sex with master 
+- Fixed: During enslavement the papy-log is full of these messages: SEXLAB - NOTICE: ValidateActor(playername) -- TRUE -- HIT 
+- Fixed: Wrong calculation of delay outside before master travel 
+
 v3.4.2 - 2016-02-07
 
 - Added: Fixed issues with Sanguine Blessings global variable and storageUtil 
