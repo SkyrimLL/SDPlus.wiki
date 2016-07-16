@@ -1,3 +1,10 @@
+Version 2.4 - 2016-07-15
+
+- Added: Add better control of frequency of beast attempts at enslavement/attacks 
+- Added: Improve Dialogues for beast as master 
+- Added: Allow random attacks from chaurus, spiders and falmers when player is friendly  
+- Added: Add dialogues start points for new beast race masters from SD+ 
+
 Version 2.3.1 - 2016-04-03
 
 - Added: option to ask friendly NPC to follow and help (temporary follower)
