@@ -1,3 +1,40 @@
+v3.5 - 2016-07-15
+
+- Added: Add racial slavetats overrides 
+- Added: Removed bad edits from mod enhancement 
+- Added: Make spectral collar and armbinders permanent 
+- Added: Set up basic quest for Alicia player start (1 quest stage) 
+- Added: Improve faction and slavery gear for enslaved followers 
+- Added: Streamline enslavement scripts for performance 
+- Added: Add default faction based on Race if master has no useful faction 
+- Added: Improve dialogues to ask for removal of collars from smiths/court wizards 
+- Added: Add selection of potential master using the crosshair 
+- Added: Add being sold to Red Wave from SexLab Stories as an end game option for slavery  
+- Added: Improve responsiveness of enslavement sequence 
+- Added: Improve faction detection for generic / custom race NPCs 
+- Added: Display list of joined slavery factions in MCM menu 
+- Added: Add bounty when escaping 
+- Added: Give a different effect to each sanguine device 
+- Added: Destroy slavery devices when removed by NPC or script 
+- Added: Use mod events to equip devious devices on followers  
+- Added: Use new mod events to force punishments 
+- Added: Change slavery gear to race based list 
+- Added: Failed enslavement should result in sex anim 
+- Added: Add organic collar mesh for spider/chaurus enslavement 
+- Added: Move bound/kneeling effect out of spell and into slave script 
+- Added: Add support for enslavement by select races 
+- Added: Add falmer/dwemer cuffs 
+- Added: Falmer should not use generic devices 
+- Added: Refactor kneeling/bound effect 
+- Added: Fix issue with constant kneeling with DDi 3.0  
+- Added: Add custom falmer collar (based on falmer bikini mod) 
+
+- Fixed: Dance spell doesn't work properly 
+- Fixed: Make sure collars get removed after paying blacksmith 
+- Fixed: Falmer collar not removed by smith 
+- Fixed: Incomplete detection of factions from master
+- Fixed: Surrender key is not responsive
+- Fixed: Initialize punishment counter on enslavement for mods like Immerslave 
 
 v3.4.3 - 2016-04-03
 
