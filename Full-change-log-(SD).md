@@ -1,3 +1,42 @@
+v3.5.1 - 2016-08-14
+
+- Added: Investigate FNIS Sexy Move to enable full crawling animation 
+- Added: Add more randomness to destinations from dreamworld 
+- Added: Add support for lasting slavetats whip marks after punishment scenes 
+- Added: Extend cooldown of random animal attacks when enslaved or crawling 
+- Added: Fix messages for punishments with non speaking creatures 
+- Added: Allow dialogue to remove slave bindings/gag from follower or slave NPC 
+- Added: Allow for manual follower release 
+- Added: Allow ‘I need a strong hand’ if no collar and kneeling or crawling 
+- Added: Disable enslaved follower forced kneeling if engaged in sexual anim 
+- Added: Remove Estrus anims from solo shows after Dance scene 
+- Added: Add submit/resist menu to gangbang queue 
+- Added: Add submit/resist menu for normal enslavement 
+- Added: Set separate endgame if master is beast and annoyed (release and attack) 
+- Added: Set up kneeling, crawling on demand 
+- Added: Player is sliding in kneeling position 
+- Added: Clear choking image space when freed from enslavement 
+- Added: Add saber cats and bears races 
+- Added: Remove female only condition for beast enslavement 
+- Added: Add chance of random punishment if master if not happy 
+- Added: Enable full crawl animations with humanoid masters 
+- Added: Add storageUtil variable to toggle gender of Sanguine API 
+- Added: Cleaned up potential issues with abusive event loops enhancement SD+ Core
+- Added: Fixed several glitches with standing/kneeling conditions 
+
+- Fixed: Shock effect from collar was not updating arousal correctly
+- Fixed: Fix arm clipping when standing idle with leather armbinder 
+- Fixed: Reset player pose after dance 
+- Fixed: Check enslavement after removal of custom factions from creatures 
+- Fixed: NPC mouth doesn't open properly for ZAP gags 
+- Fixed: Punishment and whipping scenes do not start anymore 
+- Fixed: Visits to dreamworld are not incremented correctly 
+- Fixed: Issue with mod event to increment visits to sanguine world 
+- Fixed: Spriggan enslavement is not working anymore 
+- Fixed: Spriggan Roots mask is not equipped anymore 
+- Fixed: Spectral collar not detected by court wizard if spriggan roots are on 
+- Fixed: Check why trust pool always starts at -10 
+
 v3.5 - 2016-07-15
 
 - Added: Add racial slavetats overrides 
