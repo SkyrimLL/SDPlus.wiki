@@ -1,3 +1,12 @@
+Version 2.5 - 2016-08-14
+
+- Added: Make sure Dialogues detects master status of creature Dialogues enhancement
+- Added: Higher chance of abuse if Hello while crawling Dialogues enhancement
+- Added: Check for player health for 'master, I am hurt' Dialogues enhancement
+
+- Fixed: Issue with shaved hair in SD when hormones is not installed bug Dialogues
+- Fixed: Random attacks continue even when sliders set to 0 in menu bug Dialogues
+
 Version 2.4 - 2016-07-15
 
 - Added: Add better control of frequency of beast attempts at enslavement/attacks 
