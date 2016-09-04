@@ -12,7 +12,7 @@ Some events rely on optional StorageUtil variables or extra parameters for custo
 
 For example, if you want to trigger a sex scene from SD+ with an NPC after a dialogue.
 
-	akActor.SendModEvent("PCSubSex")
+     akActor.SendModEvent("PCSubSex")
 
 Start Enslavement
 
