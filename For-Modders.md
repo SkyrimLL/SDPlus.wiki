@@ -405,33 +405,33 @@ If kForm is a form ID for a race or an NPC, adding overrides requires the follow
 
 1. To add a new race as a potential slaver (kForm = newRace as Form) 
 
-     if (StorageUtil.FormListFind( none, "_SD_lRaceMastersList", kForm) <0)
-          StorageUtil.FormListAdd( none, "_SD_lRaceMastersList", kForm)  
-          StorageUtil.SetIntValue(kForm, "_SD_iSlaveryRace", 1)
-          StorageUtil.SetStringValue( kForm, "_SD_sRaceType", "Beast")  ; or "humanoid" if race members can speak
-          StorageUtil.SetStringValue( kForm, "_SD_sRaceName", kForm.GetName())   
-          StorageUtil.SetFormValue( thisRace, "_SD_sRaceFaction", racialFaction)  
-     endif
+>      if (StorageUtil.FormListFind( none, "_SD_lRaceMastersList", kForm) <0)
+>           StorageUtil.FormListAdd( none, "_SD_lRaceMastersList", kForm)  
+>           StorageUtil.SetIntValue(kForm, "_SD_iSlaveryRace", 1)
+>           StorageUtil.SetStringValue( kForm, "_SD_sRaceType", "Beast")  ; or "humanoid" if race members can speak
+>           StorageUtil.SetStringValue( kForm, "_SD_sRaceName", kForm.GetName())   
+>           StorageUtil.SetFormValue( thisRace, "_SD_sRaceFaction", racialFaction)  
+>      endif
 
 2. Define preferences for race or NPC as a slaver (kForm is a form ID for a race or NPC).
 
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryCollarOn", allowCollar as Int) ; 0 or 1
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryBindingsOn", allowArmbinders as Int) ; 0 or 1
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryPunishmentOn", allowPunishmentDevice as Int) ; 0 or 1
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryPunishmentSceneOn", allowPunishmentDevice as Int) ; 0 or 1
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryWhippingSceneOn", allowPunishmentDevice as Int) ; 0 or 1
-     StorageUtil.SetStringValue(kForm, "_SD_sSlaveryDefaultStance", defaultStance) ; "Crawling", "Kneeling" or "Standing"
-     StorageUtil.SetStringValue(kForm, "_SD_sSlaveryTat", raceSlaveTat) ; Name of Tattoo as defined in a slavetat json file
-     StorageUtil.SetStringValue(kForm, "_SD_sSlaveryTatType", "SD+") ; name of the section as defined in a slavetat json file
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatDuration", raceSlaveTatDuration ) ; Int, in number of days
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatColor", raceSlaveTatColor ) ; color of tat
-     StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatGlow", raceSlaveTatGlow ) ; 0 or 1
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryCollarOn", allowCollar as Int) ; 0 or 1
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryBindingsOn", allowArmbinders as Int) ; 0 or 1
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryPunishmentOn", allowPunishmentDevice as Int) ; 0 or 1
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryPunishmentSceneOn", allowPunishmentDevice as Int) ; 0 or 1
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryWhippingSceneOn", allowPunishmentDevice as Int) ; 0 or 1
+>      StorageUtil.SetStringValue(kForm, "_SD_sSlaveryDefaultStance", defaultStance) ; "Crawling", "Kneeling" or "Standing"
+>      StorageUtil.SetStringValue(kForm, "_SD_sSlaveryTat", raceSlaveTat) ; Name of Tattoo as defined in a slavetat json file
+>      StorageUtil.SetStringValue(kForm, "_SD_sSlaveryTatType", "SD+") ; name of the section as defined in a slavetat json file
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatDuration", raceSlaveTatDuration ) ; Int, in number of days
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatColor", raceSlaveTatColor ) ; color of tat
+>      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatGlow", raceSlaveTatGlow ) ; 0 or 1
 
 3. Register devious device override for that race or NPC (SD+ will apply generic devices defaults for devices that do not have a device override)
 
-     ; deviceString is one of "Collar", "Armbinders", "LegCuffs", "Belt", "PlugVaginal", "PlugAnal", "Gag", "Blindfold"
-     StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_keyword", deviceKeyword as Form) ; required
-     StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_inventory", deviceInventory as Form) ; optional if genericDeviceTags used
-     StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_rendered", deviceRendered as Form) ; optional if genericDeviceTags used
-     StorageUtil.SetStringValue(kForm, "_SD_" + deviceString + "_tags", genericDeviceTags) ; optional if deviceInventory used
+>      ; deviceString is one of "Collar", "Armbinders", "LegCuffs", "Belt", "PlugVaginal", "PlugAnal", "Gag", "Blindfold"
+>      StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_keyword", deviceKeyword as Form) ; required
+>      StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_inventory", deviceInventory as Form) ; optional if genericDeviceTags used
+>      StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_rendered", deviceRendered as Form) ; optional if genericDeviceTags used
+>      StorageUtil.SetStringValue(kForm, "_SD_" + deviceString + "_tags", genericDeviceTags) ; optional if deviceInventory used
 
