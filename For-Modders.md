@@ -405,6 +405,8 @@ If kForm is a form ID for a race or an NPC, adding overrides requires the follow
 
 1- To add a new race as a potential slaver (kForm = newRace as Form) 
 
+This is needed for a new race, or for an NPC of a race not currently covered by SD+.
+
 >      if (StorageUtil.FormListFind( none, "_SD_lRaceMastersList", kForm) <0)
 >           StorageUtil.FormListAdd( none, "_SD_lRaceMastersList", kForm)  
 >           StorageUtil.SetIntValue(kForm, "_SD_iSlaveryRace", 1)
