@@ -403,7 +403,7 @@ Slavery gear can be customized using racial or NPC overrides.
 
 If kForm is a form ID for a race or an NPC, adding overrides requires the following:
 
-1. To add a new race as a potential slaver (kForm = newRace as Form) 
+1- To add a new race as a potential slaver (kForm = newRace as Form) 
 
 >      if (StorageUtil.FormListFind( none, "_SD_lRaceMastersList", kForm) <0)
 >           StorageUtil.FormListAdd( none, "_SD_lRaceMastersList", kForm)  
@@ -413,7 +413,7 @@ If kForm is a form ID for a race or an NPC, adding overrides requires the follow
 >           StorageUtil.SetFormValue( thisRace, "_SD_sRaceFaction", racialFaction)  
 >      endif
 
-2. Define preferences for race or NPC as a slaver (kForm is a form ID for a race or NPC).
+2- Define preferences for race or NPC as a slaver (kForm is a form ID for a race or NPC).
 
 >      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryCollarOn", allowCollar as Int) ; 0 or 1
 >      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryBindingsOn", allowArmbinders as Int) ; 0 or 1
@@ -427,7 +427,7 @@ If kForm is a form ID for a race or an NPC, adding overrides requires the follow
 >      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatColor", raceSlaveTatColor ) ; color of tat
 >      StorageUtil.SetIntValue(kForm, "_SD_iSlaveryTatGlow", raceSlaveTatGlow ) ; 0 or 1
 
-3. Register devious device override for that race or NPC (SD+ will apply generic devices defaults for devices that do not have a device override)
+3- Register devious device override for that race or NPC (SD+ will apply generic devices defaults for devices that do not have a device override)
 
 >      ; deviceString is one of "Collar", "Armbinders", "LegCuffs", "Belt", "PlugVaginal", "PlugAnal", "Gag", "Blindfold"
 >      StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_keyword", deviceKeyword as Form) ; required
