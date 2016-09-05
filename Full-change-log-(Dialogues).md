@@ -1,3 +1,10 @@
+Version 2.6 - 2016-09-04
+
+- Added: Add random safe option for drinks from creature master  
+- Added: Change 'help me, please' to something more explicit  
+
+- Fixed: Enslavement attempts from beasts show two popup messages back to back  
+
 Version 2.5 - 2016-08-14
 
 - Added: Make sure Dialogues detects master status of creature Dialogues enhancement
