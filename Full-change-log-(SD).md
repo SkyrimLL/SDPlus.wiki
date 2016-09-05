@@ -1,3 +1,35 @@
+v3.5.2 - 2016-09-04
+
+- Added: Allow dialogue to remove slave bindings/gag from follower or slave NPC 
+- Added: Allow for manual follower release 
+- Added: Add missing sneakwalkright and sneakwalkleft anim overrides  
+- Added: Disable popup for enslavement attempts after being defeated 
+- Added: Add quick release from enslavement to Sanguine until full quest is available  
+- Added: Master should react to bound combat 
+- Added: Add support for FNIS sexy moves when idles overrides are reset  
+- Added: Add chance of punishment if too many 'resist' selected during enslavement 
+- Added: Add support for new ZAP Slavery  
+- Added: Add support for Maria Eden   
+- Added: Check potential faction issues if player joins after enslavement by follower 
+- Added: Move whip marks slavetat to end of punishment scene 
+- Added: Force reset of idle after sleeping anywhere  
+- Added: Add check for armbinders or yoke before kneeling or poses on sleep anywhere 
+- Added: Disable 'can I join' when slavery level is 6 
+- Added: Spriggan head mask is still not equiping  
+- Added: Fix descriptions of spriggan armors  
+- Added: Update keywords on spriggan items  
+- Added: Recompile slavetat event bridge + bundle with SD+  
+- Added: Remove gender check when testing for potential creature slaver 
+- Added: Add support for yoke as punishment item 
+
+- Fixed: Slaver creature race detection returns True for all supported races (even humanoids)  
+- Fixed: Check initialization of anim overrides  
+- Fixed: Missing properties on DA quests after update (DA 7.0+ is now required)  
+- Fixed: Bad faction detection during simplified DA events  
+- Fixed: Fix expiration of slave tattoos  
+- Fixed: Disable stance keys while in menus  
+- Fixed: Followers are not opening their mouth around gag 
+
 v3.5.1 - 2016-08-14
 
 - Added: Investigate FNIS Sexy Move to enable full crawling animation 
