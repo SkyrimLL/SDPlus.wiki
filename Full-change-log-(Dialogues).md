@@ -1,3 +1,12 @@
+Version 2.7 - 2016-11-15
+
+- New: Add check for enslavement and distance to master before NPC assault player slave 
+- New: Improve conditions to detect Silent Moon weapons in quest with Eorlund 
+- New: Disable temp 'follow me' dialogue if NPC already a follower 
+- New: Follow dialogue should be easier for higher relationship ranks
+
+-Fixed: Fix quest condition issues with Eorlund Dialogue if player is already companion 
+
 Version 2.6 - 2016-09-04
 
 - Added: Add random safe option for drinks from creature master  
