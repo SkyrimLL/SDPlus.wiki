@@ -1,3 +1,19 @@
+As of version 3.5.3, Death Alternative is not required for SD+ to run.
+
+DA is required if you want to trigger SD when:
+- you are killed by an enemy
+- you are killed by a trap
+- you are using Defeat
+ 
+Without DA, you can still trigger SD when:
+- you submit manually using the Surrender key
+- greedy NPCs or friendly creatures can try to enslave you directly
+- you are sent to a slaver using Simple Slavery
+- you start with a SD+ scenario using Content Consumer Alternate Start (CCAS)
+ 
+You don't need DA to go to Dreamworld on sleep.
+
+-----
 Death Alternative - Your Money or Your Life (DAYMOYL), now a prerequisite mod on which the new Sanguine's Debauchery is built, introduces a series of effects and interactions that serve as a true death alternative for the player. The following are descriptions of some key features to understand in the DAYMOYL mod.
 
 ### Bleedout
