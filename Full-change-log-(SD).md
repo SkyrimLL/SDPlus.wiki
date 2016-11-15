@@ -1,3 +1,17 @@
+v3.5.3 - 2016-11-15
+
+- Added: Updated download for SD+ configuration addon 
+- Added: Replace DA master file dependency with another esm (Heretical Resources) 
+- Added: Move DA dependency into its own add-on Compatibility 
+- Added: Add a global variable to disable cage scenes 
+- Added: Make sure a follower cannot be enslaved when submitting to them willingly 
+- Added: Add support for player override for slavery gear selection 
+
+- Fixed: Find solution to 'stack dump' in error logs after enslavement starts 
+- Fixed: Add 'none' tag to prevent equip of generic devices when no overrride is selected 
+- Fixed: Camera jumps to 3rd person mode when changing cells while bound 
+- Fixed: Mod fails to start if FNISSexyMoves is not installed 
+
 v3.5.2 - 2016-09-04
 
 - Added: Allow dialogue to remove slave bindings/gag from follower or slave NPC 
