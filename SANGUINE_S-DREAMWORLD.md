@@ -19,6 +19,7 @@ Once you've been enslaved for the first time, and then subsequently escaped, go 
 You can go there on sleep:
  
 * if you have been enslaved, released and sleeping for the first time
+* if you have Hormones installed and you had sex with a Dremora, you will have a small chance of being pulled to Dreamworld without getting enslaved first
 * a % chance of 1 / 20 of your % enslavement chance if you have been there once and sleeping anywhere 
 * a % chance of 1 / 4 of your % enslavement chance if you have been there once and you are sleeping at Haelga's bunkhouse
 * a 100% chance if you are sleeping in front of Sanguine's shrine
