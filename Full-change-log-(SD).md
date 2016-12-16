@@ -1,3 +1,11 @@
+v3.5.4 - 2016-12-16
+
+- Fixed: Enforce nudity of enslaved followers (fix issue with gag) 
+- Fixed: Enslaved follower is never used by master 
+- Fixed: Surrender mode is not working out of combat anymore 
+- Fixed: Player is not properly released from ZAP slavery factions when enslavement ends 
+- Fixed: Sanguine armbinders are not equipped when player sent to Dreamworld 
+
 v3.5.3 - 2016-11-15
 
 - Added: Updated download for SD+ configuration addon 
