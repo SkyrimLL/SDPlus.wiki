@@ -1,3 +1,19 @@
+v3.5.5 - 2016-12-23
+
+- Updated: Refactor Trust Pool into Slavery Allowance points 
+- Updated: Add menu slider for Sanguine gender 
+- Updated: Add code to disable cage scene if needed API 
+- Updated: Add menu checkbox to disable cage scene 
+- Updated: Release player if already enslaved and master is no longer eligible for a slaver 
+- Updated: Improve item removal from enslaved followers 
+- Updated: Extend the sliders to longer periods of time for the PC to attain her freedom 
+- Updated: Add option to join Master at level 6 
+- Updated: SexLab Hormones or YPS Fashion are now required to shave player head during enslavement  
+
+- Fixed: Improve faction release after enslavement (Maria Eden compatibility) 
+- Fixed: Enslaved follower becomes mute  
+- Fixed: Update tracking of enslaved followers  
+
 v3.5.4 - 2016-12-16
 
 - Fixed: Enforce nudity of enslaved followers (fix issue with gag) 
