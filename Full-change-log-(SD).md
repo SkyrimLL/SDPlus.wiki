@@ -1,3 +1,10 @@
+v3.5.6 - 2017-03-04
+
+- Fixed: Link version numbers between load script and mcm script 
+- Fixed: Investigate storageUtil issues after enslavement 
+- Fixed: Issue with initialization to trust allowance 
+
+
 v3.5.5 - 2016-12-23
 
 - Updated: Refactor Trust Pool into Slavery Allowance points 
