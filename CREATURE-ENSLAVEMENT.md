@@ -1,3 +1,11 @@
+Several creatures can enslave you as well. Creature masters are more basic than humanoid ones. All they need is food or sex. There is no positive outcome to creature enslavement. A creature will own you until you escape or they die.
+
+Creatures can also 'steal' you from another creature owner and attempt to enslave you for themselves.
+
+You can disable creature enslavement in SexLab Dialogues.
+
+## FALMERS
+
 Falmer, by nature, have no interest in freeing a surface dweller. They have taken you, and intend to keep you. If you wish to be free of your Falmer master, you must find a way to flee.
 
 ### Groping in the dark
