@@ -1,3 +1,24 @@
+v3.5.7 - 2017-03-13
+
+- Added: Heal player when swimming/wet and wearing Spriggan roots Compatibility  
+- Added: Allow changing slave rags configuration during enslavement 
+- Added: Select alternative slave outfit 
+- Added: Missing slave rags when player asks for heat and enslavement is not running 
+- Added: Disable slave pose on sleep if enslaved by beast 
+- Added: Improve performance of enslavement sequence 
+- Added: Make blackout duration after enslavement variable 
+- Added: Disable blackout on enslavement for consensual submission 
+- Added: Replace mod events by function calls in submit/enslave/transfer actions 
+- Added: Sex acts improve slavery allowance 
+- Added: Add SDModMasterTrust mod event  
+- Added: Make earned allowance variable based on value of item given to master 
+
+- Fixed: Spriggan root armor elements cannot be removed 
+- Fixed: Spriggan root mask is invisible 
+- Fixed: Slider for spriggan infection is broken 
+- Fixed: Check Frostfall updates when master is in combat 
+- Fixed: Earned gold not updated correctly when giving item to master 
+
 v3.5.6 - 2017-03-04
 
 - Fixed: Link version numbers between load script and mcm script 
