@@ -96,9 +96,20 @@ Long story, progression through slavery is controlled by multiple factors:
 
 - Master Disposition. This is how happy your master is with you. It goes from +10 (very happy) to -10 (very unhappy). The value is used to grant you access to certain privileges like being unleashed or standing. You can temporarily change your master's disposition by giving them gifts, being submissive (plea or 'may I..') or being fiesty (insults).
 
-- Master Trust. This is how confident your master is that you will not try to escape or kill them. Trust grants you access to more perks, like getting your hands free or holding a weapon for your master. Depending on how well you did at the end of the day, you will be granted trust points. These will be compared to your master's trust needs. If the difference is negative, your master does not trust you. If it is positive, the difference becomes a 'trust pool'... 
+- Master Trust. This is how confident your master is that you will not try to escape or kill them. Trust grants you access to more perks, like getting your hands free or holding a weapon for your master. Depending on how well you did at the end of the day, you will be granted trust points. These will be compared to your master's trust needs. If the difference is negative, your master does not trust you. If it is positive, the difference becomes a slavery allowance (formerly defined as 'trust pool'... ).
 
-- Trust pool is a number of points used to get away with certain actions, like going outside when your master has you on a leash. Each infraction reduces your trust pool for the day. When the trust pool becomes negative, infractions will be met with whipping and punishments. The trust pool is recalculated at the end of each day based on your actions.
+- Allowance is a number of points used to get away with certain actions, like going outside when your master has you on a leash. Each infraction reduces your trust pool for the day. When the trust pool becomes negative, infractions will be met with whipping and punishments. The trust pool is recalculated at the end of each day based on your actions.
+
+The allowance system has evolved over time, so there is still a chance of things not quite working as intended, but it should be working like this:
+
+1. the allowance number is the number of hours you can go about without being punished from changing cells (going outside or inside without your master nearby)
+1. if allowance is positive, you can change cells without being punished
+1. if allowance is negative, you need to do things for your master to increase the amount back to a positive balance
+1. every hour you spend without doing anything for your master costs you one allowance point
+1. you can earn points by giving your owner items you found and by reaching a daily goal of needs for your master (food, gold, sex and punishments). Daily goals are unique to each master and only disclosed through comments from your master, so you will have to guess if they prefer gold, sex or punishments.
+1. you can also earn points by having sex with him (submit option), but only while your balance is negative. 
+
+(As of 2017/03/13) I am working on a daily task system to earn more points if you complete a task given from your master each day but it will take a few more weeks to get that system to work (I have been delayed by the random issues I have just fixed).
 
 - Slave defiance. This is a value between +10 and -10, based on your answers to the Submit/Resist menus. It measures how compliant or defiant you are to NPCs actions against you. When you are very submissive, some insults are disabled and your end game options are only about joining your master's faction or walking free as a slave. If you are defiant, your end game options are only about being banished by your master.
 
