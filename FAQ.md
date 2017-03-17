@@ -232,7 +232,9 @@ Now edit the last three values to "1" so that the code looks like this:
 
 fPostLoadUpdateTimeMS=500.0 <---Again, leave this line alone, it may be different in your .ini
 
-bEnableLogging=1bEnableTrace=1
+bEnableLogging=1
+
+bEnableTrace=1
 
 bLoadDebugInformation=1`
 
