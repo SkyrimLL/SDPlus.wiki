@@ -1,3 +1,10 @@
+Version 2.8 - 2017-03-19
+
+- Added: Master services cost allowance points (food, drink, heal) 
+- Added: Hungry/Thirsty/Hurt should only open master inventory filtered accorndingly 
+- Added: Make sure clothing is equiped after 'I am cold' 
+- Added: Add high priority safety dialogue to allow removal of gag from followers 
+
 Version 2.7 - 2016-11-15
 
 - New: Add check for enslavement and distance to master before NPC assault player slave 
