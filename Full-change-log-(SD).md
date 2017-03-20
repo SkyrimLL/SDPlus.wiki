@@ -1,3 +1,27 @@
+v3.5.8 - 2017-03-20
+
+- Added: Remove Frostfall addon - Move SD compatibility into SexLab Warmbodies patch  
+- Added: Frostfall - Improve compatibility with spriggan armor 
+- Added: Implement basic structure for a daily task for slave 
+- Added: Only assign new daily task if master is nearby 
+- Added: item filters to OnItemAdded event in master script 
+- Added: chance master will equip items given by player 
+- Added: Link gain/loss of allowance points from tasks to master's personality profile 
+- Added: Add/remove punishments based on more slave actions 
+- Added: Heretic Resources items as slavery gear for Argonians and Khajiit masters 
+- Added: option to disable limits of time if slider is set to maximum. 
+- Added: option for female on top when male player is enslaved by mistress 
+- Added: MCM slider for chance to be sent to Dreamworld on Sleep 
+- Added: MCM option to make dreamworld optional / skipped at random 
+- Added: Set 'Start after a Night to Remember' to OFF by default 
+
+- Fixed: Transfer procedure between master often fails (stops after release from one master) 
+- Fixed: Slave buyout value keeps being reset 
+- Fixed: Creature masters should not keep track of gold when receiving items 
+- Fixed: When giving valuables, buyout objective is marked as completed and not just updated 
+- Fixed: Spriggan armor doesn't scale with body weights (untested)
+- Fixed: Errors in log when payment made for empty master crime factions 
+
 v3.5.7 - 2017-03-13
 
 - Added: Heal player when swimming/wet and wearing Spriggan roots Compatibility  
