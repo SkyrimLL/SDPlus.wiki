@@ -104,6 +104,9 @@ Teleport to Dreamworld
     StorageUtil.SetIntValue(kPlayer , "_SD_iDisableDreamworld", 0)
     StorageUtil.SetIntValue(kPlayer, "_SD_iMasterTravelDelay", 1) ; in Days
 
+    indexBannedActors = StorageUtil.FormListFind(akPlayer, "_SD_lBannedSlaveryActors", akActor as Form)
+    indexBannedFaction = StorageUtil.FormListFind(akPlayer, "_SD_lBannedSlaveryFactions", akActor as Form)
+
 ### ModEvent - Out
 
 These are signals SD+ sends out at certain stages of enslavement.
