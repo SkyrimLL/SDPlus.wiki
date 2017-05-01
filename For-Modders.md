@@ -440,3 +440,17 @@ This is needed for a new race, or for an NPC of a race not currently covered by 
 >      StorageUtil.SetFormValue(kForm, "_SD_" + deviceString + "_rendered", deviceRendered as Form) ; optional if genericDeviceTags used
 >      StorageUtil.SetStringValue(kForm, "_SD_" + deviceString + "_tags", genericDeviceTags) ; optional if deviceInventory used
 
+### Tune attacks and enslavement events
+
+SexLab Dialogues v2.9 include a new mod event and storageUtil variables to set the values of the 3 sliders for comments, attacks and begging probabilities:
+
+```
+StorageUtil.SetIntValue( PlayerActor, "_SLD_iCommentProbability", <value 0-100> )
+StorageUtil.SetIntValue( PlayerActor, "_SLD_iAttackProbability", <value 0-100>  )
+StorageUtil.SetIntValue( PlayerActor, "_SLD_iBeggingProbability", <value 0-100>  )
+
+SendModEvent("SLDRefreshGlobals")
+```
+You need to first set the value in storageUtil and then call the mod event to refresh the global variables used by SexLab Dialogues.
+
+If you don't call the mod event, the values will be updated next time you reload.
