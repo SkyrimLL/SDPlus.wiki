@@ -2,11 +2,9 @@ The place where a Daedra goes to unwind. When you encounter Sanguine here you'll
 
 *Note that the Dreamworld is not the same place as the Feasting Glen where you first meet Sanguine at the end of "A Night to Remember." Think of the Glen in that quest as the inviting foyer that leads to the darker, more twisted Dreamworld that you'll discover later.
 
-IMG.The Feasting Glen found at the end of "A Night to Remember".
+![The Feasting Glen found at the end of "A Night to Remember".](https://github.com/SkyrimLL/SDPlus/blob/master/Readme/_sd/Images/The%20Feasting%20Glen.png)
 
-IMG.Sanguine's Dreamworld
-
-*Note that the Dreamworld is under active development. For the time being, it's a relatively passive experience. In future updates, interactions with Sanguine will be expanded with new quests and other small tasks.
+![Sanguine's Dreamworld](https://github.com/SkyrimLL/SDPlus/blob/master/Readme/_sd/Images/The%20Dreamworld.png)ote that the Dreamworld is under active development. For the time being, it's a relatively passive experience. In future updates, interactions with Sanguine will be expanded with new quests and other small tasks.
 ￼￼￼
 ### Sanguine's Daedric Artifact
 
@@ -29,6 +27,8 @@ You may be sent there if an enslavement is going bad (more than 3 days as a slav
 You can also go there if you are defeated in combat. This is triggered by a Blackout event in DA (you can change the likelihood of the event or turn it off completely in DA's menu).
 
 Rumors are that there is a faster way to go there by worshiping at the altar of a secret Sanguine Shrine (located somewhere under Honningbrew Meadery in Whiterun).
+
+![Map to the Sanguine shrine](https://github.com/SkyrimLL/SDPlus/blob/master/Readme/_sd/Images/sanguine-shrine-map.png)
  
 Finally, you will go there on Death (DA's final death scenario) but only after you visited Dreamworld once. Before that, you just die and reload.
 
