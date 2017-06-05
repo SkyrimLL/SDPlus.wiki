@@ -1,3 +1,28 @@
+v3.5.9 - 2017-06-04
+
+- Added: Reset master monitoring slave status on slave transfer enhancement 
+- Added: Various cosmetic tweaks to dream world npcs 
+- Added: Make sex from Resist option optional after enslavement attack from creatures enhancement 
+- Added: Auto-equip items received from the master's inventory enhancement 
+- Added: Replace multiple travel package with one package plus quest alias enhancement 
+- Added: Reduce impact of hourly allowance reduction at higher slavery levels enhancement 
+- Added: Find solution when master inventory is full enhancement 
+- Added: Disable Bounty hunter side quest for now Compatibility enhancement 
+- Added: Tweak master monitoring/searching states enhancement 
+- Added: Make SexlabForbiddenActors part of the faction exclusion list by default enhancement 
+- Added: Only transfer player items away if player is enslaved after killing master enhancement 
+- Added: Make the 'no enslavement' faction a StorageUtil FORM list enhancement 
+- Added: Add more daedric feel to Dreamworld and Shrine 
+
+- Fixed: Enslavement breaks dreamworld visits OnSleep events 
+- Fixed: Stack dump spam in error log after 'OnHit' events from attack by spells (fire,frost,spark) 
+- Fixed: Spectral devices won't clear properly from court wizard 
+- Fixed: Change of dreamworld on sleep is not initialized correctly 
+- Fixed: Missing dialogues with master on Falmer enslavement 
+- Fixed: Make sure quest checkboxes still work for Gold wicked/Train run/Coveted 
+- Fixed: Slavery exposure rises too quickly 
+
+
 v3.5.8 - 2017-03-20
 
 - Added: Remove Frostfall addon - Move SD compatibility into SexLab Warmbodies patch  
