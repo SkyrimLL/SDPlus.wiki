@@ -1,3 +1,13 @@
+Version 2.9 - 2017-06-04
+
+- Added: Add mod event and storageUtil variables to control probability sliders for begging, attacks and comments 
+- Added: Extend cooldown of Hello attacks 
+- Added: Remove 'drunk' aspect from Dialogues - defer to SL Drunk Compatibility 
+- Added: Create spell+book for debug spell with another actor 
+
+- Fixed: Slight conflict between SLDialogues and USleep 
+- Fixed: Dialogues for creature masters is often frozen (displayed but not clickable) 
+
 Version 2.8 - 2017-03-19
 
 - Added: Master services cost allowance points (food, drink, heal) 
