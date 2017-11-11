@@ -8,8 +8,6 @@ There is no proper installation process but it should look like this:
 - install Death Alternative
 - install SexLab Dialogues
 - install SD and make sure it is at the end of your load order
-- if you have Frostfall, Dawnguard or Dragonborn DLCs, install the optional add-ons and only activate the add-ons you need
-- make sure the add-ons are loaded after SD
 - run FNIS for Users to register all animations
 - start Skyrim
 
