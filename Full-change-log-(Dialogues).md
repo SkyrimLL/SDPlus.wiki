@@ -1,3 +1,11 @@
+Version 3.0 - 2017-12-22
+
+- Added: Add speechcraft based dialogues to sex (romance and payment) 
+- Added: Add small chance master/NPC will have food/drinks when asked 'Please' 
+
+- Fixed: Disable creature menu if master is dead 
+- Fixed: Compatibility issues with Devious Devices 4.0 
+
 Version 2.9 - 2017-06-04
 
 - Added: Add mod event and storageUtil variables to control probability sliders for begging, attacks and comments 
