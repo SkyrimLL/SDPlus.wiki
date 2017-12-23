@@ -1,3 +1,25 @@
+v3.6 - 2017-12-22
+
+- Added: Add starting quest stages and objectives for ‘The Truth' 
+- Added: Make Crassius Curio a Deus Ex Machina scribe of Sanguine 
+- Added: Add more triggers for the start of the main quest with Dreamworld  
+- Added: Prevent child followers from being enslaved 
+- Added: Rewrite add/remove punishment using proper queue with duration for each item 
+- Added: Improve control over kneeling and crawling poses 
+- Added: Switch kneeling, crawling, standing to manual only 
+- Added: Add empty state to prevent script spam if player is released from dead master 
+- Added: Add speechcraft test before NPC can help player escape master 
+- Added: Add a way to allow any race to serve as masters  
+- Added: Rebalance trust points allowance system 
+- Added: Implement ideas from SDPatches 
+
+- Fixed: Fix compatibility issues with Devious Devices 4.0 
+- Fixed: Fixes to master travel package and handoff bug Enslavement quest
+- Fixed: Disable creature interaction menu when creature master is dead bug Dialogues
+- Fixed: Owner can't take off punishment bug Enslavement quest
+- Fixed: Add checkbox to set _SD_state_isCoveted through MCM bug Enslavement quest
+- Fixed: Vampire slavery is reset after one night bug Enslavement quest
+
 v3.5.9 - 2017-06-04
 
 - Added: Reset master monitoring slave status on slave transfer enhancement 
