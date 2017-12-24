@@ -2,26 +2,48 @@
 
 There is no proper installation process but it should look like this:
 
-- install Sexlab and its requirements (SkyUI and FNIS especially)
-- install an advanced skeleton like XPMS (for the spriggan armor)
-- install Devious Devices Integration and its requirements : SexLab Aroused, Devious Devices Assets and Zaz animation framework.
-- install Death Alternative
-- install SexLab Dialogues
-- install SD and make sure it is at the end of your load order
-- run FNIS for Users to register all animations
-- start Skyrim
+1- install Sexlab and its requirements (SkyUI and FNIS especially)
+2- install an advanced skeleton like XPMS (for the spriggan armor)
+
+3- enable all non SexLab mods in your load order and SexLab itself only
+4- start a new game and wait until after Helgen (or better, use Live Another Life for its starting cell)
+5- Activate SexLab in the menu, save and quit
+
+6- install Devious Devices Integration and its requirements : SexLab Aroused, Devious Devices Assets and Zaz animation framework.
+7- install Death Alternative (not required for SD+ but recommended)
+
+8- Enable all other sexlab mods but leave out SD+ (or my other mods)
+9- Load that saved game, wait for all MCM message to stop, save and quit
+
+10- install SexLab Dialogues (required for SD+)
+11- install SD and make sure it is at the end of your load order
+
+12- update your Bashed Patch and your TES5edit Mod Patch if you have them (I keep SD+ and my mod after these patches to make sure they override them)
+13- run FNIS for Users to register all animations
+
+14- Enable SD+ (and my other mods if you have them)
+15- Load, wait for all message to stop, save and quit
+
+16- Finally, load the game again, wait for all messages to stop, and only then, configure all mods in MCM, save and quit
+
+17- This is your starting game... rename it and reuse it for new games until you change your load order significantly (replacing mods in the same place in your load order should be ok to keep using the same starting game).
 
 SD starts enabled by default, so there is no need to INSTALL and BEGIN anymore.
 
-There are two options in the menu:
+The main quest doesn't start after first enslavement anymore. Instead, the mod looks for certain conditions to be met when you sleep.
+ 
+'A Night to Remember' is one. Certain locations associated with Sanguine are also some of the conditions (Haelga's bunkhouse, Honningbrew meadery, the Temple in Solitude and the one in Markarth, or Morvunskar). Each has its own chance of sending you there on top of the base chance from the MCM slider.
+ 
+Some conditions also disable sending you on sleep, like being arrested for example.
+ 
+I will keep adding to this list as needed. 
 
-- Start after A Night to Remember
-- Start after first enslavement
+Use the 'Immersive starts' in the menu to delay the main quest as needed.
 
-Select the option you want to trigger when to start Sanguine's part of the mod.
 Enslavement is controlled by Death Alternative options and is available by default.
+if you don't have Death Alternative installed, you can use the surrender key ('/' by default) to submit to a new master manually, or you can use an alternative mod making use of SD+ such as Simple Slavery.
 
-See this page for details about getting to Dreamland:
+See this page for details about getting to Dreamworld:
 https://github.com/MinLL/SDPlus/wiki/SANGUINE_S-DREAMWORLD#getting-there 
 
 
