@@ -2,31 +2,31 @@
 
 There is no proper installation process but it should look like this:
 
-1- install Sexlab and its requirements (SkyUI and FNIS especially)
-2- install an advanced skeleton like XPMS (for the spriggan armor)
+* 1- install Sexlab and its requirements (SkyUI and FNIS especially)
+* 2- install an advanced skeleton like XPMS (for the spriggan armor)
 
-3- enable all non SexLab mods in your load order and SexLab itself only
-4- start a new game and wait until after Helgen (or better, use Live Another Life for its starting cell)
-5- Activate SexLab in the menu, save and quit
+* 3- enable all non SexLab mods in your load order and SexLab itself only
+* 4- start a new game and wait until after Helgen (or better, use Live Another Life for its starting cell)
+* 5- Activate SexLab in the menu, save and quit
 
-6- install Devious Devices Integration and its requirements : SexLab Aroused, Devious Devices Assets and Zaz animation framework.
-7- install Death Alternative (not required for SD+ but recommended)
+* 6- install Devious Devices Integration and its requirements : SexLab Aroused, Devious Devices Assets and Zaz animation framework.
+* 7- install Death Alternative (not required for SD+ but recommended)
 
-8- Enable all other sexlab mods but leave out SD+ (or my other mods)
-9- Load that saved game, wait for all MCM message to stop, save and quit
+* 8- Enable all other sexlab mods but leave out SD+ (or my other mods)
+* 9- Load that saved game, wait for all MCM message to stop, save and quit
 
-10- install SexLab Dialogues (required for SD+)
-11- install SD and make sure it is at the end of your load order
+* 10- install SexLab Dialogues (required for SD+)
+* 11- install SD and make sure it is at the end of your load order
 
-12- update your Bashed Patch and your TES5edit Mod Patch if you have them (I keep SD+ and my mod after these patches to make sure they override them)
-13- run FNIS for Users to register all animations
+* 12- update your Bashed Patch and your TES5edit Mod Patch if you have them (I keep SD+ and my mod after these patches to make sure they override them)
+* 13- run FNIS for Users to register all animations
 
-14- Enable SD+ (and my other mods if you have them)
-15- Load, wait for all message to stop, save and quit
+* 14- Enable SD+ (and my other mods if you have them)
+* 15- Load, wait for all message to stop, save and quit
 
-16- Finally, load the game again, wait for all messages to stop, and only then, configure all mods in MCM, save and quit
+* 16- Finally, load the game again, wait for all messages to stop, and only then, configure all mods in MCM, save and quit
 
-17- This is your starting game... rename it and reuse it for new games until you change your load order significantly (replacing mods in the same place in your load order should be ok to keep using the same starting game).
+* 17- This is your starting game... rename it and reuse it for new games until you change your load order significantly (replacing mods in the same place in your load order should be ok to keep using the same starting game).
 
 SD starts enabled by default, so there is no need to INSTALL and BEGIN anymore.
 
