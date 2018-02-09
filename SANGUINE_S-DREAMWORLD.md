@@ -5,22 +5,20 @@ The place where a Daedra goes to unwind. When you encounter Sanguine here you'll
 ![The Feasting Glen found at the end of "A Night to Remember".](https://github.com/SkyrimLL/SDPlus/blob/master/Readme/_sd/Images/The%20Feasting%20Glen.png)
 
 ![Sanguine's Dreamworld](https://github.com/SkyrimLL/SDPlus/blob/master/Readme/_sd/Images/The%20Dreamworld.png)ote that the Dreamworld is under active development. For the time being, it's a relatively passive experience. In future updates, interactions with Sanguine will be expanded with new quests and other small tasks.
-￼￼￼
-### Sanguine's Daedric Artifact
-
-A little reminder of whose realm you're in. The artifact will be visible only in Sanguine's Dreamworld, but just because you don't see it doesn't mean it's not there. You will find yourself subject to the attentions of the folks you encounter around and about Skyrim. Enabling "Coveted" will cause the artifact to exercise its magical influence.
 
 ### Getting There
 
 Once you've been enslaved for the first time, and then subsequently escaped, go to sleep. You're pooped from all that servitude, right? You'll find yourself in a kind of dream, but not a dream of your own. After this first journey to the Dreamworld, you'll be drawn back in the last moment before death, or if you've been contrary enough as a slave that you've made it impossible for your owner to be pleased with you.
 
-You can go there on sleep:
- 
-* if you have been enslaved, released and sleeping for the first time
-* if you have Hormones installed and you had sex with a Dremora, you will have a small chance of being pulled to Dreamworld without getting enslaved first
-* a % chance of 1 / 20 of your % enslavement chance if you have been there once and sleeping anywhere 
-* a % chance of 1 / 4 of your % enslavement chance if you have been there once and you are sleeping at Haelga's bunkhouse
-* a 100% chance if you are sleeping in front of Sanguine's shrine
+You can now decide to hold off on meeting him at all by unchecking the 'immersive starts' in SD+ menu.
+
+If that option is checked, some conditions will gives you a certain amount of chance of visiting Sanguine on sleep. 
+
+* sleep in certain places where he is likely to visit (some inns, his secret shrine, Morvunskar fort, the temple of the Divines in Solitude, Haelga's basement, etc)
+* you get additional chance to visit him on sleep if you carry Honningbrew Mead with you, or if you have collected dragon souls, killed daedras or visited him previously.
+* also, some of my player starts as part of Content Consumer Alternate Starts give you a default chance of visit while sleeping anywhere (like starting as a Nord Queen, as a sex bot or in the Red Wave).
+
+Some conditions prevent visits as well, such as being imprisoned and eventually, certain quests like visiting Solstheim or Sovengarde.
   
 You may be sent there if an enslavement is going bad (more than 3 days as a slave with a pissed off master).
  
@@ -55,8 +53,14 @@ There's a chain mounted on a post in the Dreamworld that acts as a safety valve 
 
 Sanguine is devious and not entirely predictable. The slave gear and enchantments he favors you with may remain in place when you return to Tamriel.
 
-Sanguine's collar makes you vastly more appealing as a potential slave. Wearing it, you may submit to people around you, claiming that you need a strong hand to guide you. You'll find these people all too likely to take you up on your offer.
+His collar makes you vastly more appealing as a potential slave. Wearing it, you may submit to people around you, claiming that you need a strong hand to guide you. You'll find these people all too likely to take you up on your offer.
 
-Sanguine's gag will give you the appearance of a slave that's been harshly used, and will alter your perception of the world, flavoring your vision with a touch of the Dreamworld. Silence, however, is strength. The gag provides a boost to your health in combat.
+His gag will encourage people you meet to force feed you drinks... or drugs
 
-Sanguine's bindings won't just drop from your limbs because you want them to. Find a guard to help you, or seek out someone with the appropriate tools to set you free.
+His handcuffs will give some people the desire grab something.. anything.. from your inventory as a reminder of how you aroused them.
+
+His ankle chains will slow you down and increase the chance other people will take advantage of the effects of the other artifacts.
+
+Finally, his genital piercing will get other people around you aroused to the point some will not resit the impulse to grope you (that's the Coveted effect).
+
+Sanguine's bindings won't just drop from your limbs because you want them to. Find a guard to help you, or seek out someone with the appropriate tools to set you free. For the collar, you will need someone with more power, such as a court wizard.
