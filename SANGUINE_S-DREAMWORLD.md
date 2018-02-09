@@ -8,9 +8,9 @@ The place where a Daedra goes to unwind. When you encounter Sanguine here you'll
 
 ### Getting There
 
-Once you've been enslaved for the first time, and then subsequently escaped, go to sleep. You're pooped from all that servitude, right? You'll find yourself in a kind of dream, but not a dream of your own. After this first journey to the Dreamworld, you'll be drawn back in the last moment before death, or if you've been contrary enough as a slave that you've made it impossible for your owner to be pleased with you.
+At some point of the game, you'll find yourself in a kind of dream, but not a dream of your own. After this first journey to the Dreamworld, you'll be drawn back in the last moment before death, or if you've been contrary enough as a slave that you've made it impossible for your owner to be pleased with you.
 
-You can now decide to hold off on meeting him at all by unchecking the 'immersive starts' in SD+ menu.
+You can decide to hold off on meeting him at all by unchecking the 'immersive starts' in SD+ menu.
 
 If that option is checked, some conditions will gives you a certain amount of chance of visiting Sanguine on sleep. 
 
@@ -29,10 +29,6 @@ Rumors are that there is a faster way to go there by worshiping at the altar of 
 ![Map to the Sanguine shrine](https://github.com/SkyrimLL/SDPlus/blob/master/Readme/_sd/Images/sanguine-shrine-map.png)
  
 Finally, you will go there on Death (DA's final death scenario) but only after you visited Dreamworld once. Before that, you just die and reload.
-
-You can delay the first visit in the MCM menu with two options:
-* Wait until after First Enslavement - Unchecking this option delays the first visit indefinitely (until you go there by sleeping at the shrine by your own choice).
-* Wait until after 'A Night to Remember'
  
 **For Modders** - There is also a storageUtil flag for mods that need to disable 'dreamworld on sleep' altogether (_SD_iDisableDreamworldOnSleep) - except for the first time visit after enslavement - and a ModEvent to force a visit if needed.
 
