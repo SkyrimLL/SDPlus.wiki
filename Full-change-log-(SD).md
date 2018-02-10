@@ -1,3 +1,42 @@
+v3.6.1 - 2018-02-10
+
+- Added: Test Sanguine's main quest for male player characters 
+- Added: Provide an (optional) sex change event for male characters during Sanguine's quest (Hormones compatibility) 
+- Added: Make wearing Sanguine's genital piercing a requirement to the Coveted effect 
+- Added: safeguards to stop Dreamworld visit early if player cannot teleport 
+- Added: Allow other destinations from Dreamworld after first visit to 'safe place' 
+- Added: Force clearing of Sanguine devices after one day
+- Added: Force reset of travel quest (thugs quest) after a day without enslavement 
+- Added: Disable final part of 'Payback's a bitch' (no item retrieval anymore) 
+- Added: More diverse answers to 'can you help me with these...' topic 
+- Added: Disable block of transfer to potential masters based on ZAP slave factions 
+- Added: Cooldown for all speechcraft checks (release and submit) 
+- Added: Reduce cooldown of device removal attempts to 1 hour 
+- Added: Change difficulty of speech test for device removal based on gold/cloth/armor worn 
+- Added: Make min/max trust dependent of slavery level to improve range of action 
+- Added: Support for pose override from new bound devices (straitjacket, cuffs front, yoke BB)  
+- Added: Separate giving gold from giving gifts to master 
+- Added: Prevent auto equip when master received a lockable item 
+- Added: Speechcraft test before 'I need help with these...' release 
+- Added: Speechcraft test for 'I need a strong hand' dialog 
+- Added: Force equip of plain generic device if device wasn't found for provided tags 
+- Added: Cancel option with no action to Surrender menu 
+
+- Fixed: Various tweaks and fixes to improve compatibility with Devious Devices 4.0  
+- Fixed: Various tweaks and bug fixes to Chapter 1 of the main Dreamworld quest 
+- Fixed: Various tweaks and bug fixes to enslavement system 
+- Fixed: Check keywords on sanguine artifact; should be removable as a generic device 
+- Fixed: Device removal options are missing if Hardcore option is unchecked 
+- Fixed: Factions not properly cleared for followers after release from enslavement 
+- Fixed: Game goes out of first into 3rd person mode regularly after enslavement   
+- Fixed: Issues with removal of spectral devices (non generic devices) 
+- Fixed: Mage in Mistwatch not recognized as potential master during handoff 
+- Fixed: Master travel package is broken after second enslavement 
+- Fixed: Punishment items are not re-equipped if their timer is still running 
+- Fixed: Status of punishment items isn't updated properly 
+- Fixed: 'I need a strong hand' dialog is missing with DDi 4.0  
+- Fixed: SD+ can still remove non generic devices in certain conditions 
+
 v3.6 - 2017-12-22
 
 - Added: Add starting quest stages and objectives for ‘The Truth' 
