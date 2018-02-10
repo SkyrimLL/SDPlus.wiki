@@ -1,3 +1,14 @@
+Version 3.1 - 2018-02-10
+
+- Added: Make state of debug options persist in MCM menu
+- Added: MCM option to grant player a spellbook for debug spell 
+- Added: Scan of factions to debug spell
+- Added: Disable instant follower dialogue if NPC is already a follower 
+
+- Fixed: Dialogues to stop instant followers do not display properly 
+- Fixed: Instant Follower can't be dismissed 
+- Fixed: Dialogue with follower lost during enslavement 
+
 Version 3.0 - 2017-12-22
 
 - Added: Add speechcraft based dialogues to sex (romance and payment) 
