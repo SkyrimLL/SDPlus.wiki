@@ -85,6 +85,14 @@ Create the folder path if it doesn't exist on your PC and make sure to preserve 
 
 For example, if you want to customize the shoes with your own boots, you will have to rename the mesh files for your boots into 'shoes_0.nif' and 'shoes_1.nif'.
 
+### Q: I am enslaved and I managed to "buy your freedom" by giving my master a total of 500 coins and/or valuables. But then nothing happened. In the meantime the counter is "Buy your freedom 670/500" and still counting. But nothing changed, even when a new day started. Did I do something wrong or miss something here?
+
+First, make sure you have the latest beta version from my beta testing thread.
+
+Once you reach the amount needed to buy your freedom, you still have to complete the amount of time needed to be released. Both limits are configurable in the menu.
+
+Even after you reach the limit of time and limit of gold to trigger a release, you have to get your master's overall trust up to a certain amount (also configurable in the menu). You get that by being a good slave for a few days.
+
 ### Q: I joined my Master's faction and now the game is too easy. How do I leave the faction?
 
 This is a known issue. The intent is to integrate a gameplay mechanic that makes slaver faction allegiances temporary (eg they will expire automatically) and/or allow the player to leave factions at will. For now, the only option is to leave all factions with a master command in the console
