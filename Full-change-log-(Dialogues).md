@@ -1,3 +1,19 @@
+Version 3.2 - 2018-12-20
+
+* Added: Disable dialogues topics about standing, kneeling and crawling 
+* Added: Make Master? dialogue conditional on kneeling or crawling 
+* Added: Player must now kneel or crawl before begging from their owner 
+* Added: Add a 'Cancel' option to the Fetch/Whine... and Submit/Resist dialogues 
+* Added: Update master hello dialogues to trigger some tasks if slots available 
+* Added: Add topic option for voluntary punishments 
+* Added: More granular options for ‘how may I entertain you’ 
+* Added: ‘how may I serve you’ / ‘stay close’ should be for master only
+* Added: Allow may I dance and sex at level 1 
+
+* Fixed: Check 'pc can be shaved' setting 
+* Fixed: Prevent sleep in torture furniture if punishments are disabled (creatures masters) 
+
+
 Version 3.1 - 2018-02-10
 
 - Added: Make state of debug options persist in MCM menu
