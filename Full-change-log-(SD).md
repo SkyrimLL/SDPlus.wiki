@@ -1,3 +1,75 @@
+v3.6.2 - 2018-12-20
+
+* Added: Detect available cages at new locations 
+* Added: Fix cage quest alias in dream destination and enslavement quests 
+* Added: Repurpose choking collar effect for new cage scene 
+* Added: When travel package stops, scan the area for new cages and update Cage alias. 
+* Added: Tweaks to the Thugs Slave travel package and handoff in Mistwatch 
+
+* Added: Tweaks to Dreamworld quest stages and dialogues 
+* Added: After first dragon soul absorbed, get 25% chance of going to Sanguine on sleep (until first visit) 
+* Added: Check issue with water flow in pond (moonshadow) 
+* Added: Add topic to Crassius to give keys from inventory as gift 
+* Added: Crassius Curio can help with Sanguine's drinks 
+* Added: Add new Sanguine Figurine mesh provided by Skitamine 
+* Added: Change Sanguine Artifact to slot 50 (DD vag piercing) 
+
+* Added: Set up new slavery task system (humanoid masters only for now) 
+* Added: Successful completion of punishment tasks should give a trust points boost 
+* Added: Suspend trust points decrease if player is engaged in a sexlab animation 
+* Added: Skip hourly trust loss if player is caged or sleeping while enslaved 
+* Added: Change Overall Disposition calculation to number of consecutive days with good disposition 
+* Added: Increase time before master follows Slave outside based on level 
+* Added: Don’t assign a new task if player is busy, on horse, crafting ... 
+* Added: 'why me' should grant +/- points after a day equal to slave level 
+* Added: Update slavery exposure and master trust after vampire feeding 
+
+* Added: Add devices from DD Extension as punishment 
+* Added: Make sure Chaurus and Web collar can be removed after enslavement 
+* Added: If player removes collar, owner should add it back on sight 
+* Added: Issue with armbinder effect from SD+ and DDi 4.0  
+
+* Added: Update surrender key menu to separate debug options (unstuck) 
+* Added: Add detection of ‘mer’ in race name for elves  
+* Added: Creatures/Animals should only attack/enslaved submissive players 
+* Added: Add warning to reload the game on first install 
+
+
+* Fixed: Abusive calls to EvaluatePackage() are causing stack dumps and save bloat bug
+* Fixed: "Payback's a Bitch" loops after hand off at Mistwatch 
+* Fixed: Thugs are friendly to player if player is already enslaved 
+
+* Fixed: Fix cages scene 
+* Fixed: Issue with updates for state 'caged' of slave alias 
+* Fixed: Investigate issues with Cages and days count not updated 
+
+* Fixed: Meadery Shipping manifest doesn't trigger a quest stage 
+* Fixed: No teleport to dreamworld on trap kill while enslaved 
+* Fixed: Prevent 'Last Place' in Sanguine dialogues if player is coming back from Moonshadow 
+* Fixed: Fixed missing trigger for Dreamworld related to mead bottles and 'pray to the gods' 
+* Fixed: Add safeguards to prevent reaching Moonshadow before main quest stages are completed 
+* Fixed: Prevent sanguine from sending player to Oblivion locations 
+
+* Fixed: Gold target in quest objective is not updated correctly when earning gold 
+* Fixed: Update objective for gold is incorrect 
+* Fixed: Make sure value of items brought to master increase Gold task even for weapons or ingredients 
+
+* Fixed: Removing armbinders items in ‘May I have my hands free?' is not working 
+* Fixed: RewardSlave mod event should clear device immediately 
+* Fixed: Player cannot change from standing to kneeling and crawling before first enslavement 
+* Fixed: Armbinders removed before dance and punishment scenes without updating queue 
+* Fixed: 'I need a strong hand...' doesn't register new races like the surrender key does 
+* Fixed: Check improper detection of collars for 'you are not wearing a collar' message 
+
+* Fixed: Fix chances of 'cowgirl' animation for female master 
+* Fixed: Player owned keys are lost when enslaved 
+* Fixed: Shaved head from YPS fashion never seems to happen anymore 
+* Fixed: Trolls 'speaks' when slave gives items ('good slave') 
+* Fixed: Reports of ghosts 'master' scripts after they die 
+* Fixed: Spriggan roots are not removed by Temple of Kynareth priests or hidden spring 
+* Fixed: Current owner should not trigger forced enslavement (you have to be mine!) 
+
+
 v3.6.1 - 2018-02-10
 
 - Added: Test Sanguine's main quest for male player characters 
