@@ -17,6 +17,7 @@ If that option is checked, some conditions will gives you a certain amount of ch
 * sleep in certain places where he is likely to visit (some inns, his secret shrine, Morvunskar fort, the temple of the Divines in Solitude, Haelga's basement, etc)
 * you get additional chance to visit him on sleep if you carry Honningbrew Mead with you, or if you have collected dragon souls, killed daedras or visited him previously.
 * also, some of my player starts as part of Content Consumer Alternate Starts give you a default chance of visit while sleeping anywhere (like starting as a Nord Queen, as a sex bot or in the Red Wave).
+* finally, you can increase your chances of going there by using the 'Pray' option from the surrender key  
 
 Some conditions prevent visits as well, such as being imprisoned and eventually, certain quests like visiting Solstheim or Sovengarde.
   
