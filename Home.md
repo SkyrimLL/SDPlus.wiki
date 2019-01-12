@@ -25,12 +25,10 @@ Manual and FAQ for version 2.0 - GrayElephant
 
 ### Useful links
 
-### [Sanguine debauchery +](http://www.loverslab.com/topic/24042-sd-sanguine-debauchery-enhanced-2014-08-31/)
-* [Next version - 3.4.2](https://github.com/SkyrimLL/SDPlus/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SD+3.4.2%22)
+### [Sanguine debauchery +](http://www.loverslab.com/topic/24042-sd-sanguine-debauchery-enhanced-2014-08-31/) 
 * [Backlog](https://github.com/SkyrimLL/SDPlus/issues?utf8=%E2%9C%93&q=is%3Aopen+-label%3ADialogues+no%3Amilestone+)
 * [Download link](http://www.loverslab.com/files/file/503-sd-sanguine-debauchery-enhanced-2014-08-31/)
 
-### [SexLab Dialogues](http://www.loverslab.com/topic/39870-sexlab-dialogues/)
-* [Next version - 2.3](https://github.com/SkyrimLL/SDPlus/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22SLD+2.3%22)
+### [SexLab Dialogues](http://www.loverslab.com/topic/39870-sexlab-dialogues/) 
 * [Backlog](https://github.com/SkyrimLL/SDPlus/issues?q=is%3Aopen+label%3ADialogues+no%3Amilestone)
 * [Download link](http://www.loverslab.com/files/file/1540-sexlab-dialogues-2015-06-13/)
