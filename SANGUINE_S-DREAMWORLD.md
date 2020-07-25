@@ -61,3 +61,45 @@ His ankle chains will slow you down and increase the chance other people will ta
 Finally, his genital piercing will get other people around you aroused to the point some will not resit the impulse to grope you (that's the Coveted effect).
 
 Sanguine's bindings won't just drop from your limbs because you want them to. Find a guard to help you, or seek out someone with the appropriate tools to set you free. For the collar, you will need someone with more power, such as a court wizard.
+
+## Dreamworld quest (draft)
+
+- go to dreamworld the first time and talk to Sanguine
+
+- he will enslave you and ask for a drink
+
+- bring him the right drink using 'I have a drink for you' (and NOT using the default 'I have something for you'
+
+- once he is happy with his drink, you can ask 'can i go now?' and he should free you on the spot.
+
+- ask to go away again and he will slap bondage gear and send you on your way
+
+- you will have to go back to dreamworld a few times (5 times total) to see the next dialogue unlock
+
+- he will first send you to a random place
+
+- then he will send you to Haelga's basement, where you can find a clue
+
+- that clue will take you to Whiterun for the next clue to his underground altar
+
+- back to dreamworld, you can ask him if he wants you to start a cult in his honor
+
+- he will send you back and you will have to go back to dreamworld to ask other Alicias about what Sanguine really wants
+
+- once you find out what you need from Alicias, Sanguine will tell you he is busy and send you to talk to Crassius Curio (in a cage next to his throne)
+
+- Crassius will tell you to go back to the world and ask scholars about The Truth (look for places with books or collectibles and notable people who owns them)
+
+- once you find out about the Truth, go back to Crassius and ask if Sanguine wants to be killed. He will send you to talk to his master and from there, you will have to find Sanguine's private chamber (somewhere in Dreamworld)
+
+- in the chamber, you can read some notes about Alicias
+
+- talk to Sanguine again and he will send you to one of Azura's garderns in Moonshadow to retrieve a piece of your soul
+
+- come back with it and Sanguine will offer you a choice:
+
+1- embrace your true nature and join him
+2- serve him and find a true Alicia for him
+3- pretend to serve him and betray him in the end
+
+( this is the end of the quest so far.. the next chapter will be about these three choices)
