@@ -60,14 +60,14 @@ Also, some NPCs (not too terribly many) are excluded from the enslavement list. 
 
 Another possibility is that you've (accidentally or intentionally) reduced the probability of SD enslavement kicking in upon death. The two OnBlackout SD events are defaulted to be highly probably (around 80%). If you look in DAYMOYL's OnBlackoutEvents menu and find that the SD options have low probabilities, bump them up to increase the likelihood that they will take precedence over the other DAYMOYL events.
 
-### Q. The "\" key doesn't do anything. What's going on?
-For players of previous versions of SD+, the "\" (or surrender) key has been retooled for SD+ 3.0. It's function is still the same in spirit, but its mechanics have changed. Now, when you hit "\" in combat, a dialogue will pop up with 3 options.
+### Q. The "\\" key doesn't do anything. What's going on?
+For players of previous versions of SD+, the "\\" (or surrender) key has been retooled for SD+ 3.0. It's function is still the same in spirit, but its mechanics have changed. Now, when you hit "\\" in combat, a dialogue will pop up with 3 options.
 
 Submit to your Aggressor - This option will either trigger the Blackout events that would trigger automatically or give you a quick health boost.
 Submit to Sanguine - This option will send you to the Dreamworld or give you a quick health boost.
 Resist - This option with reset the PCs status within the DAYMOYL framework. It may not always work.
 
-What's with the health boosts? The 3 options now provided by "\" are intended as a safety valve to keep the game moving along. Bleedout, Blackout, and enslavement, as well as the other DAYMOYL quests, should kick in (relatively) seamlessly. Occasionally, things go pear shaped, and you'll find yourself in a kind of limbo where nothing is happening or progressing. This is where "\" comes in. Using the different options available, you can try to kick-start the progress of the game.
+What's with the health boosts? The 3 options now provided by "\\" are intended as a safety valve to keep the game moving along. Bleedout, Blackout, and enslavement, as well as the other DAYMOYL quests, should kick in (relatively) seamlessly. Occasionally, things go pear shaped, and you'll find yourself in a kind of limbo where nothing is happening or progressing. This is where "\\" comes in. Using the different options available, you can try to kick-start the progress of the game.
 
 You may find that using the "Resist" option doesn't do anything. In that case, go into the DAYMOYL menu and reset your player state from there (found in the "Utility Settings" section).
 
