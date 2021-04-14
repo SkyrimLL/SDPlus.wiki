@@ -2,8 +2,9 @@
 
 SD+ provides integration with other mods in two ways:
 
-* Using Mod Events
+* Using Mod Events - A full list of mod events is [available in the 'player alias script'](https://github.com/SkyrimLL/SDPlus/blob/master/SanguineDebauchery/Data/scripts/source/_sdras_player.psc#L200).
 * Using StorageUtil variables
+
 
 ### ModEvents - In
 
@@ -64,11 +65,6 @@ Start Spriggan infection
 Start Spriggan punishment
 
      akActor.SendModEvent(“SDSprigganPunish") 
-
-Infect player with parasite
-
-     SendModEvent(“SDParasiteVag") 
-     SendModEvent(“SDParasiteAn") 
 
 Teleport to Dreamworld
 
