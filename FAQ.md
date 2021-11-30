@@ -46,6 +46,29 @@ if you don't have Death Alternative installed, you can use the surrender key ('/
 See this page for details about getting to Dreamworld:
 https://github.com/MinLL/SDPlus/wiki/SANGUINE_S-DREAMWORLD#getting-there 
 
+### Q: What do the percentage sliders in the MCM actually do?
+
+Death Alternative's MCM lets me alter the priority of the SD+ events and I'm fairly happy with where I've got everything on that end, at least theoretically. I'm just not sure what effect the settings in this mod's menu actually have on those chances
+
+
+DA sliders let you set the chance of a particular SD event happening relative to other DA events.
+
+For example: 40 percent chance of enslavement by humans on bleedout, or 20 percent chance of enslavement by falmers
+
+ 
+The slides in SD+ is an additional percent modifier for all values in DA.
+
+If you set it to 100% in SD+, you will get the full change from DA.
+
+If you set it to 50% in SD+, you will get 20 and 10 % chance from the example above (half of values set in DA)
+
+If you set it to 0% in SD+, you will effectively block enslavement across all SD+ scenarios in DA.
+
+
+I found this will useful to have to fine tune chances of enslavements, without messing about with all the sliders in DA.
+
+It is helpful when you want to stop enslavement for a difficult quest (in Sovengarde or the Mind of Madness for example) or if you want to tone it down and focus on quests for a change.
+
 
 ### Q: Why do I keep getting killed, or sent into a permanent black out state when I'm defeated?
 
